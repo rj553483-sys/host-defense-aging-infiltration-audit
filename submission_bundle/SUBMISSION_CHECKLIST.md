@@ -18,28 +18,28 @@
 
 ## Manuscript facts
 
-- Word count: **2,956 / 3,500** (abstract 194 + body 2,462 + table legends 124 + figure legends 176)
-- Abstract: **194 / 200** words
+- Word count: **3,338 / 3,500** (abstract 198 + body 2,821 + table legends 138 + figure legends 181)
+- Abstract: **198 / 200** words
 - Displays: 3 figures, 3 tables; 17 Vancouver references; British English
 - Keywords (6): human ageing, inflammaging, leukocyte infiltration, host defence, bulk transcriptomics, cross-platform audit
 
 ## Data links
 
-- GitHub: https://github.com/rj553483-sys/host-defense-aging-infiltration-audit (release v1.0.1)
+- GitHub: https://github.com/rj553483-sys/host-defense-aging-infiltration-audit (release v1.0.2)
 - Zenodo concept DOI (all versions): https://doi.org/10.5281/zenodo.25632262
-- Zenodo version 1.0.1 DOI: https://doi.org/10.5281/zenodo.25632489
+- Zenodo version 1.0.2 DOI: https://doi.org/10.5281/zenodo.25635104
 
 ## Bundle contents (SHA-256 prefix)
 
 | File | SHA-256 |
 |---|---|
-| `Cover_Letter_Biology_Letters.docx` | 9fa1542d039c7468... |
-| `Electronic_Supplementary_Material.zip` | ade9cea6fc725992... |
-| `Figure_1.pdf` | 416ea2c4583cf51b... |
-| `Figure_1.png` | ec3d4f4455f1feed... |
-| `Figure_2.pdf` | ba788ec79dbb2a92... |
+| `Cover_Letter_Biology_Letters.docx` | ef12fc036c4f23c5... |
+| `Electronic_Supplementary_Material.zip` | f284b581d60445ee... |
+| `Figure_1.pdf` | 256d0a45a566176d... |
+| `Figure_1.png` | b1ac52d6587d5c0f... |
+| `Figure_2.pdf` | e462f04d9397d345... |
 | `Figure_2.png` | fca7a272718c53e7... |
-| `Figure_3.pdf` | 594b088bde473d14... |
+| `Figure_3.pdf` | 77951faead738bae... |
 | `Figure_3.png` | 6a5fd5ca7556ceba... |
-| `Rasmussen_2026_Biology_Letters_Submission.docx` | 39487acfc17e820f... |
-| `Rasmussen_2026_Host_Defense_Aging_Preprint.pdf` | 6c69936457beb7ed... |
+| `Rasmussen_2026_Biology_Letters_Submission.docx` | 5f638d997d6bd8f9... |
+| `Rasmussen_2026_Host_Defense_Aging_Preprint.pdf` | 7679b53421149d8d... |

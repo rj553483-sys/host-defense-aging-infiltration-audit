@@ -111,26 +111,26 @@ def make_fig1(results_root: Path, fig_dir: Path) -> Path:
         att = r["solid28_ptprc_atten_pct"]
         if abs(zu) >= 2.0:
             if zp < 0 and zu > 0:
-                txt = f"inverts ({att:.0f}%)"
+                txt = f"inverts ({att:.1f}%)"
                 tcol = "#B22222"
             elif att < 0:
-                txt = f"+{abs(att):.0f}% stronger"
+                txt = f"{att:.1f}% (+{abs(att):.1f}% str.)"
                 tcol = "#007A5A"
             else:
-                txt = f"-{att:.0f}%"
+                txt = f"{att:.1f}% atten."
                 tcol = "#222222"
         else:
             txt = f"inverts (z={zp:+.2f})" if (p_sig and zp < 0) else "n.s."
             tcol = "#B22222" if (p_sig and zp < 0) else "#666666"
-        ax.text(15.0, y, txt, va="center", ha="left", fontsize=8.0, fontweight="bold" if tcol != "#666666" else "normal", color=tcol)
+        ax.text(15.0, y, txt, va="center", ha="left", fontsize=7.9, fontweight="bold" if tcol != "#666666" else "normal", color=tcol)
 
     ax.set_yticks(y_pos)
     ax.set_yticklabels(t1["pathway"].tolist())
-    ax.set_xlim(-6.5, 19.8)
+    ax.set_xlim(-6.5, 21.8)
     ax.set_ylim(-0.65, y_pos.max() + 1.25)
     ax.set_xlabel("Pathway Aging Rank-Enrichment z-score (28 Non-Blood Human Solid-Organ Cohorts, n = 5,927)")
     ax.set_title("Sample-Level Leukocyte Adjustment Separates Parenchymal-Intrinsic vs. Infiltration-Driven Aging", pad=12)
-    ax.text(15.0, y_pos.max() + 0.85, "PTPRC shift", fontsize=8.2, fontweight="bold", color="#222222", ha="left")
+    ax.text(15.0, y_pos.max() + 0.85, "PTPRC atten.", fontsize=8.2, fontweight="bold", color="#222222", ha="left")
 
     handles = [
         plt.Line2D([0], [0], marker="o", color="w", markerfacecolor=COL_UNADJ, markeredgecolor=COL_UNADJ, markersize=7, label="Unadjusted (age + base cov.)"),

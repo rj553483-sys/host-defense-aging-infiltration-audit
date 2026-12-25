@@ -26,39 +26,129 @@ BODY_COLOR = RGBColor(0x1A, 0x1A, 0x1A)
 MUTED = RGBColor(0x55, 0x55, 0x55)
 
 
-def add_formatted_runs(p, text: str, font_name: str = "Georgia", font_size: float = 10.5, base_color=BODY_COLOR, base_bold: bool = False, base_italic: bool = False):
-    """Parse **bold** and *italic* inline markdown into styled python-docx runs."""
-    # Tokenize **...** and *...*
-    pattern = re.compile(r"(\*\*[^*]+\*\*|\*[^*]+\*)")
+def _add_styled_run(p, text: str, font_name: str, font_size: float, color, bold: bool, italic: bool, sub: bool = False, sup: bool = False):
+    if not text:
+        return
+    r = p.add_run(text)
+    r.font.name = font_name
+    r.font.size = Pt(font_size)
+    r.font.color.rgb = color
+    r.bold = bold
+    r.italic = italic
+    if sub:
+        r.font.subscript = True
+    if sup:
+        r.font.superscript = True
+
+
+def _add_math_runs_to_docx(p, math_expr: str, font_name: str, font_size: float, color, base_bold: bool):
+    """Render an inline LaTeX math expression cleanly into python-docx runs with Unicode symbols and true sub/superscripts."""
+    s = math_expr.strip()
+    # Replace common LaTeX macros with clean Unicode / tokens
+    replacements = [
+        (r"\operatorname{arctanh}", "arctanh"),
+        (r"\boldsymbol{\gamma}", "§Bγ§"),
+        (r"\mathbf{X}", "§BX§"),
+        (r"\mathrm{Age}", "Age"),
+        (r"\mathrm{PTPRC}", "§IPTPRC§"),
+        (r"\mathrm{ImmuneIndex}", "ImmuneIndex"),
+        (r"\mathrm{age}", "age"),
+        (r"\mathrm{df}", "§Idf§"),
+        (r"\mathrm{adj}", "adj"),
+        (r"\mathrm{unadj}", "unadj"),
+        (r"\mathrm{count}", "count"),
+        (r"\beta", "β"),
+        (r"\gamma", "γ"),
+        (r"\delta", "δ"),
+        (r"\varepsilon", "ε"),
+        (r"\epsilon", "ε"),
+        (r"\rho", "ρ"),
+        (r"\Delta", "Δ"),
+        (r"\top", "T"),
+        (r"\times", "×"),
+        (r"\approx", "≈"),
+        (r"\le", "≤"),
+        (r"\ge", "≥"),
+        (r"\,", " "),
+        ("-", "−"),
+    ]
+    # Handle \sqrt{...} -> √(...)
+    s = re.sub(r"\\sqrt\{([^}]+)\}", r"√(\1)", s)
+    for k, v in replacements:
+        s = s.replace(k, v)
+    # Tokenize subscripts _{...} / _x, superscripts ^{...} / ^x, bold/italic markers §B...§ / §I...§
+    tok_pat = re.compile(r"(_\{[^}]+\}|_[A-Za-z0-9]+|\^\{[^}]+\}|\^[A-Za-z0-9T−\-]+|§B[^§]+§|§I[^§]+§)")
     pos = 0
-    for m in pattern.finditer(text):
+    for m in tok_pat.finditer(s):
         if m.start() > pos:
-            r = p.add_run(text[pos:m.start()])
-            r.font.name = font_name
-            r.font.size = Pt(font_size)
-            r.font.color.rgb = base_color
-            r.bold = base_bold
-            r.italic = base_italic
+            chunk = s[pos:m.start()]
+            # Italicise single Latin letters (y, r, t, z, v, p, q, B, X) cleanly
+            _add_math_plain_chunk(p, chunk, font_name, font_size, color, base_bold)
         tok = m.group(0)
-        if tok.startswith("**"):
-            r = p.add_run(tok[2:-2])
-            r.bold = True
-            r.italic = base_italic
-        else:
-            r = p.add_run(tok[1:-1])
-            r.bold = base_bold
-            r.italic = True
-        r.font.name = font_name
-        r.font.size = Pt(font_size)
-        r.font.color.rgb = base_color
+        if tok.startswith("_{"):
+            _add_styled_run(p, tok[2:-1], font_name, font_size, color, base_bold, italic=False, sub=True)
+        elif tok.startswith("_"):
+            _add_styled_run(p, tok[1:], font_name, font_size, color, base_bold, italic=True, sub=True)
+        elif tok.startswith("^{"):
+            _add_styled_run(p, tok[2:-1], font_name, font_size, color, base_bold, italic=False, sup=True)
+        elif tok.startswith("^"):
+            _add_styled_run(p, tok[1:], font_name, font_size, color, base_bold, italic=False, sup=True)
+        elif tok.startswith("§B"):
+            _add_styled_run(p, tok[2:-1], font_name, font_size, color, bold=True, italic=False)
+        elif tok.startswith("§I"):
+            _add_styled_run(p, tok[2:-1], font_name, font_size, color, base_bold, italic=True)
+        pos = m.end()
+    if pos < len(s):
+        _add_math_plain_chunk(p, s[pos:], font_name, font_size, color, base_bold)
+
+
+def _add_math_plain_chunk(p, chunk: str, font_name: str, font_size: float, color, base_bold: bool):
+    # Italicise standalone single-letter math variables (y, r, t, z, v, p, q, B) while keeping operators upright
+    parts = re.split(r"(\b[yrtzvpqB]\b)", chunk)
+    for part in parts:
+        if not part:
+            continue
+        is_var = bool(re.fullmatch(r"[yrtzvpqB]", part))
+        _add_styled_run(p, part, font_name, font_size, color, base_bold, italic=is_var)
+
+
+def _add_md_inline_runs(p, text: str, font_name: str, font_size: float, base_color, base_bold: bool, base_italic: bool):
+    """Parse **bold** (allowing nested *italic* inside) and *italic* into python-docx runs."""
+    # First split by **...** allowing single * inside
+    bold_pat = re.compile(r"\*\*((?:[^*]|\*(?!\*))+)\*\*")
+    pos = 0
+    for m in bold_pat.finditer(text):
+        if m.start() > pos:
+            _add_italic_runs(p, text[pos:m.start()], font_name, font_size, base_color, base_bold, base_italic)
+        _add_italic_runs(p, m.group(1), font_name, font_size, base_color, True, base_italic)
         pos = m.end()
     if pos < len(text):
-        r = p.add_run(text[pos:])
-        r.font.name = font_name
-        r.font.size = Pt(font_size)
-        r.font.color.rgb = base_color
-        r.bold = base_bold
-        r.italic = base_italic
+        _add_italic_runs(p, text[pos:], font_name, font_size, base_color, base_bold, base_italic)
+
+
+def _add_italic_runs(p, text: str, font_name: str, font_size: float, base_color, base_bold: bool, base_italic: bool):
+    ital_pat = re.compile(r"\*([^*]+)\*")
+    pos = 0
+    for m in ital_pat.finditer(text):
+        if m.start() > pos:
+            _add_styled_run(p, text[pos:m.start()], font_name, font_size, base_color, base_bold, base_italic)
+        _add_styled_run(p, m.group(1), font_name, font_size, base_color, base_bold, True)
+        pos = m.end()
+    if pos < len(text):
+        _add_styled_run(p, text[pos:], font_name, font_size, base_color, base_bold, base_italic)
+
+
+def add_formatted_runs(p, text: str, font_name: str = "Georgia", font_size: float = 10.5, base_color=BODY_COLOR, base_bold: bool = False, base_italic: bool = False):
+    """Parse inline LaTeX math ($...$), **bold** (with nested *italic*), and *italic* into styled python-docx runs."""
+    math_pat = re.compile(r"\$([^$]+)\$")
+    pos = 0
+    for m in math_pat.finditer(text):
+        if m.start() > pos:
+            _add_md_inline_runs(p, text[pos:m.start()], font_name, font_size, base_color, base_bold, base_italic)
+        _add_math_runs_to_docx(p, m.group(1), font_name, font_size, base_color, base_bold)
+        pos = m.end()
+    if pos < len(text):
+        _add_md_inline_runs(p, text[pos:], font_name, font_size, base_color, base_bold, base_italic)
 
 
 def set_cell_shading(cell, fill_hex: str):
@@ -183,24 +273,34 @@ def add_styled_table(doc: Document, rows: list[list[str]], col_widths_in: list[f
             p.paragraph_format.space_before = Pt(0)
             p.paragraph_format.space_after = Pt(0)
             p.paragraph_format.line_spacing = 1.1
-            p.alignment = WD_ALIGN_PARAGRAPH.LEFT if c_idx <= 1 and len(rows[0]) != 4 else (WD_ALIGN_PARAGRAPH.LEFT if c_idx in (0, 1, 3) and len(rows[0]) == 4 else WD_ALIGN_PARAGRAPH.CENTER)
+            p.alignment = (
+                WD_ALIGN_PARAGRAPH.LEFT
+                if c_idx <= 1 and len(rows[0]) != 4
+                else (
+                    WD_ALIGN_PARAGRAPH.LEFT
+                    if c_idx in (0, 1, 3) and len(rows[0]) == 4
+                    else WD_ALIGN_PARAGRAPH.CENTER
+                )
+            )
             if len(rows[0]) == 8 and c_idx == 0:
                 p.alignment = WD_ALIGN_PARAGRAPH.LEFT
             elif len(rows[0]) == 8 and c_idx > 0:
                 p.alignment = WD_ALIGN_PARAGRAPH.CENTER
             add_formatted_runs(
-                p, val, font_name="Georgia", font_size=font_size,
+                p,
+                val,
+                font_name="Georgia",
+                font_size=font_size,
                 base_color=RGBColor(0xFF, 0xFF, 0xFF) if r_idx == 0 else BODY_COLOR,
                 base_bold=(r_idx == 0),
             )
     return table
 
 
-
 def fix_zoom_percent(path):
     """python-docx 1.2.0 writes <w:zoom w:val="bestFit"/> without the schema-required
     w:percent attribute; restore it so the .docx passes strict OOXML validation."""
-    import zipfile, shutil, os
+    import zipfile, shutil
     path = str(path)
     tmp = path + ".tmp"
     with zipfile.ZipFile(path) as zin, zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zout:
@@ -218,7 +318,6 @@ def build_manuscript_docx():
     ms_text = (MS_DIR / "manuscript_biology_letters.md").read_text(encoding="utf-8")
     doc = Document()
 
-    # Core properties
     doc.core_properties.title = "Sample-level leukocyte adjustment separates parenchymal-intrinsic from infiltration-driven host-defence ageing across human solid organs"
     doc.core_properties.author = "Jacob J. Rasmussen"
 
@@ -231,7 +330,6 @@ def build_manuscript_docx():
     section.right_margin = Inches(0.95)
     enable_continuous_line_numbers(section)
 
-    # Running header & footer
     section.different_first_page_header_footer = True
     hdr_p = section.header.paragraphs[0]
     hdr_p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
@@ -248,8 +346,6 @@ def build_manuscript_docx():
     normal.font.color.rgb = BODY_COLOR
 
     lines = ms_text.splitlines()
-    i = 0
-    # Title
     title_text = lines[0].lstrip("# ").strip()
     p_title = doc.add_paragraph()
     p_title.paragraph_format.space_before = Pt(0)
@@ -258,18 +354,16 @@ def build_manuscript_docx():
     add_formatted_runs(p_title, title_text, font_size=15, base_color=NAVY, base_bold=True)
     i = 1
 
-    # Walk lines cleanly
     fig_map = {
         "**Figure 1.**": FIG_DIR / "fig1_infiltration_attenuation.png",
         "**Figure 2.**": FIG_DIR / "fig2_tissue_and_consortium_stability.png",
         "**Figure 3.**": FIG_DIR / "fig3_qc_and_2026_benchmark.png",
     }
     table_widths = {
-        9: [0.95, 1.35, 0.72, 0.72, 0.50, 0.72, 0.50, 0.52, 0.72],  # sum ~6.70 -> scale to 6.25
-        8: [1.35, 0.68, 0.68, 0.68, 0.68, 0.68, 0.68, 0.85],        # 6.28
-        4: [1.15, 1.55, 0.95, 2.60],                                # 6.25
+        9: [0.95, 1.35, 0.72, 0.72, 0.50, 0.72, 0.50, 0.52, 0.72],
+        8: [1.35, 0.68, 0.68, 0.68, 0.68, 0.68, 0.68, 0.85],
+        4: [1.15, 1.55, 0.95, 2.60],
     }
-    # Scale 9-col widths to 6.25
     s9 = sum(table_widths[9])
     table_widths[9] = [w * 6.25 / s9 for w in table_widths[9]]
 
@@ -281,8 +375,6 @@ def build_manuscript_docx():
             continue
         if s.startswith("## "):
             heading = s[3:].strip()
-            # Tables follow the Discussion directly (a forced break left a nearly
-            # blank page carrying only the closing Discussion lines).
             if heading == "Figure Legends":
                 doc.add_page_break()
             if heading == "References":
@@ -296,8 +388,6 @@ def build_manuscript_docx():
             continue
         if s.startswith("### "):
             sub = s[4:].strip()
-            # Keep Table 3 and its legend together on one page instead of
-            # splitting the table across a page boundary.
             if sub.startswith("Table 3."):
                 doc.add_page_break()
             p = doc.add_paragraph()
@@ -317,7 +407,6 @@ def build_manuscript_docx():
             fsize = 7.4 if ncols == 9 else (7.6 if ncols == 8 else 8.2)
             add_styled_table(doc, rows, table_widths[ncols], font_size=fsize)
             continue
-        # Embed figure right before its legend
         matched_fig = None
         for prefix, fpath in fig_map.items():
             if s.startswith(prefix):
@@ -337,7 +426,6 @@ def build_manuscript_docx():
             add_formatted_runs(p_leg, s, font_size=9.2, base_color=BODY_COLOR)
             i += 1
             continue
-        # Normal paragraph / metadata / list / reference
         p = doc.add_paragraph()
         if in_refs:
             p.paragraph_format.space_before = Pt(0)
@@ -409,7 +497,6 @@ def build_cover_letter_docx():
         if block.strip() == "Yours sincerely,":
             p.paragraph_format.space_before = Pt(2)
             p.paragraph_format.space_after = Pt(8)
-        # Handle soft line breaks inside address / signature blocks
         for idx_l, ln in enumerate(sublines):
             if idx_l > 0:
                 p.add_run().add_break()
@@ -421,19 +508,32 @@ def build_cover_letter_docx():
     print(f"Wrote {out_path}")
 
 
-def md_to_latex_inline(text: str) -> str:
-    # Escape LaTeX specials first (except * which we parse)
+def _escape_non_math_latex(text: str) -> str:
+    """Convert non-math markdown text to clean LaTeX, preserving nested *italic* inside **bold**."""
     s = text.replace("\\", "\\textbackslash{}")
     s = s.replace("&", "\\&").replace("%", "\\%").replace("#", "\\#").replace("_", "\\_")
-    s = s.replace("≥", "$\\geq$").replace("≤", "$\\leq$").replace("×", "$\\times$").replace("→", "$\\rightarrow$")
-    s = s.replace("γ", "$\\gamma$").replace("α", "$\\alpha$").replace("β", "$\\beta$").replace("δ", "$\\delta$").replace("ε", "$\\varepsilon$").replace("ρ", "$\\rho$").replace("Δ", "$\\Delta$").replace("√", "$\\sqrt{}$")
-    # Convert ^2, ^T, ^-107 etc. BEFORE replacing standalone minus signs
-    s = re.sub(r"\^([0-9\-−T]+)", lambda m: f"$^{{{m.group(1).replace('−', '-')}}}$", s)
+    s = s.replace("≥", "$\\geq$").replace("≤", "$\\leq$").replace("×", "$\\times$").replace("→", "$\\rightarrow$").replace("≈", "$\\approx$")
+    s = s.replace("γ", "$\\gamma$").replace("α", "$\\alpha$").replace("β", "$\\beta$").replace("δ", "$\\delta$").replace("ε", "$\\varepsilon$").replace("ρ", "$\\rho$").replace("Δ", "$\\Delta$")
     s = s.replace("−", "$-$").replace("–", "--").replace("—", "---")
-    # Bold then italic
-    s = re.sub(r"\*\*([^*]+)\*\*", r"\\textbf{\1}", s)
+    # Convert **bold** allowing single *italic* inside, BEFORE converting *italic*
+    s = re.sub(r"\*\*((?:[^*]|\*(?!\*))+)\*\*", lambda m: "\\textbf{" + re.sub(r"\*([^*]+)\*", r"\\textit{\1}", m.group(1)) + "}", s)
     s = re.sub(r"\*([^*]+)\*", r"\\textit{\1}", s)
     return s
+
+
+def md_to_latex_inline(text: str) -> str:
+    """Pass inline LaTeX math ($...$) verbatim and convert surrounding Markdown cleanly."""
+    parts = []
+    math_pat = re.compile(r"\$([^$]+)\$")
+    pos = 0
+    for m in math_pat.finditer(text):
+        if m.start() > pos:
+            parts.append(_escape_non_math_latex(text[pos:m.start()]))
+        parts.append("$" + m.group(1) + "$")
+        pos = m.end()
+    if pos < len(text):
+        parts.append(_escape_non_math_latex(text[pos:]))
+    return "".join(parts)
 
 
 def build_preprint_pdf():
@@ -441,27 +541,26 @@ def build_preprint_pdf():
     lines = ms_text.splitlines()
     title = md_to_latex_inline(lines[0].lstrip("# ").strip())
 
-    # Parse sections cleanly for LaTeX
-    body_blocks = []
     i = 1
     in_meta = True
     in_refs = False
     fig_map = {
-        "**Figure 1.**": ("figures/fig1_infiltration_attenuation.png", "fig1"),
-        "**Figure 2.**": ("figures/fig2_tissue_and_consortium_stability.png", "fig2"),
-        "**Figure 3.**": ("figures/fig3_qc_and_2026_benchmark.png", "fig3"),
+        "**Figure 1.**": ("figures/fig1_infiltration_attenuation.pdf", "fig1"),
+        "**Figure 2.**": ("figures/fig2_tissue_and_consortium_stability.pdf", "fig2"),
+        "**Figure 3.**": ("figures/fig3_qc_and_2026_benchmark.pdf", "fig3"),
     }
 
     tex_parts = [
         r"\documentclass[10pt,a4paper]{article}",
-        r"\usepackage[margin=2.1cm,top=2.2cm,bottom=2.2cm]{geometry}",
+        r"\usepackage[margin=2.0cm,top=2.2cm,bottom=2.2cm]{geometry}",
         r"\usepackage[T1]{fontenc}",
         r"\usepackage[utf8]{inputenc}",
         r"\usepackage{lmodern}",
         r"\usepackage{microtype}",
-        r"\usepackage{amsmath,amssymb}",
+        r"\usepackage{amsmath,amssymb,bm}",
         r"\usepackage{graphicx}",
         r"\usepackage{booktabs}",
+        r"\usepackage{makecell}",
         r"\usepackage{tabularx}",
         r"\usepackage{array}",
         r"\usepackage{xcolor}",
@@ -484,10 +583,11 @@ def build_preprint_pdf():
         f"{{\\Large\\bfseries\\color{{navy}} {title}}}\\par\\vspace{{6pt}}",
         r"{\normalsize\bfseries Jacob J. Rasmussen}\par",
         r"{\small Independent Researcher, Wisconsin, USA \quad $|$ \quad ORCID: 0009-0009-7084-6523 \quad $|$ \quad \texttt{rj553483@gmail.com}}\par",
-        r"{\small\itshape Target Venue: Biology Letters (Royal Society) \quad $|$ \quad Preprint Companion, 25 December 2026}\par",
+        r"{\small\itshape Target Venue: Biology Letters (Royal Society) \quad $|$ \quad Preprint Companion (v1.0.2), 25 December 2026}\par",
         r"\vspace{4pt}\hrule\vspace{8pt}",
     ]
 
+    fig_count = 0
     while i < len(lines):
         s = lines[i].strip()
         if not s or s == "---":
@@ -503,18 +603,24 @@ def build_preprint_pdf():
             h = s[3:].strip()
             if h == "References":
                 in_refs = True
-                tex_parts.append(r"\section*{References}")
+                tex_parts.append(r"\clearpage\section*{References}")
                 tex_parts.append(r"\begin{small}\begin{enumerate}\setlength{\itemsep}{2pt}")
             elif h == "Tables":
-                tex_parts.append(r"\clearpage\section*{Tables}")
+                tex_parts.append(r"\vspace{8pt}\needspace{22\baselineskip}\section*{Tables}")
             elif h == "Figure Legends":
                 tex_parts.append(r"\clearpage\section*{Figures}")
+            elif h == "End Matter":
+                tex_parts.append(r"\clearpage\section*{End Matter}")
             else:
                 tex_parts.append(f"\\needspace{{5\\baselineskip}}\\section*{{{md_to_latex_inline(h)}}}")
             i += 1
             continue
         if s.startswith("### "):
             sub = s[4:].strip()
+            if sub.startswith("Table 2."):
+                tex_parts.append(r"\clearpage")
+            elif sub.startswith("Table 3."):
+                tex_parts.append(r"\vspace{12pt}\needspace{20\baselineskip}")
             tex_parts.append(f"\\subsection*{{{md_to_latex_inline(sub)}}}")
             i += 1
             continue
@@ -528,16 +634,25 @@ def build_preprint_pdf():
             if ncols == 9:
                 colspec = "llccccccc"
                 fsize = r"\scriptsize"
+                tabsep = "3.5pt"
             elif ncols == 8:
                 colspec = "lccccccc"
                 fsize = r"\scriptsize"
+                tabsep = "3.5pt"
             else:
-                colspec = "llcl"
+                colspec = r"llcp{6.4cm}"
                 fsize = r"\footnotesize"
-            tex_parts.append(r"\begin{center}" + fsize + r"\setlength{\tabcolsep}{3.5pt}")
+                tabsep = "5pt"
+            tex_parts.append(r"\begin{center}" + fsize + f"\\renewcommand{{\\arraystretch}}{{1.18}}\\setlength{{\\tabcolsep}}{{{tabsep}}}")
             tex_parts.append(f"\\resizebox{{\\textwidth}}{{!}}{{\\begin{{tabular}}{{{colspec}}}")
             tex_parts.append(r"\toprule")
-            tex_parts.append(" & ".join(f"\\textbf{{{md_to_latex_inline(c)}}}" for c in rows[0]) + r" \\")
+            def _fmt_hdr(c: str, nc: int) -> str:
+                if nc == 8:
+                    c2 = c.replace(" unadj. ", "||unadj. ").replace(" +*PTPRC* ", "||+*PTPRC* ").replace(" +*PTPRC*", "||+*PTPRC*").replace(" unadj. →", "||unadj. →")
+                    parts_h = [f"\\textbf{{{md_to_latex_inline(p)}}}" for p in c2.split("||")]
+                    return "\\makecell{" + "\\\\".join(parts_h) + "}" if len(parts_h) > 1 else parts_h[0]
+                return f"\\textbf{{{md_to_latex_inline(c)}}}"
+            tex_parts.append(" & ".join(_fmt_hdr(c, ncols) for c in rows[0]) + r" \\")
             tex_parts.append(r"\midrule")
             for r in rows[1:]:
                 tex_parts.append(" & ".join(md_to_latex_inline(c) for c in r) + r" \\")
@@ -551,10 +666,13 @@ def build_preprint_pdf():
                 break
         if matched_fig is not None:
             rel_path, _ = matched_fig
+            fig_count += 1
+            if fig_count > 1:
+                tex_parts.append(r"\clearpage")
             tex_parts.append(r"\begin{center}")
-            tex_parts.append(f"\\includegraphics[width=0.96\\textwidth]{{{ROOT / rel_path}}}")
-            tex_parts.append(r"\end{center}\vspace{-4pt}")
-            tex_parts.append(f"{{\\footnotesize {md_to_latex_inline(s)}}}\\par\\vspace{{10pt}}")
+            tex_parts.append(f"\\includegraphics[width=0.96\\textwidth,height=0.72\\textheight,keepaspectratio]{{{ROOT / rel_path}}}")
+            tex_parts.append(r"\end{center}\vspace{4pt}")
+            tex_parts.append(f"{{\\small {md_to_latex_inline(s)}}}\\par\\vspace{{10pt}}")
             i += 1
             continue
         if in_refs:
@@ -563,7 +681,7 @@ def build_preprint_pdf():
             i += 1
             continue
         if s.startswith("*Table ") and "legend.*" in s:
-            tex_parts.append(f"{{\\footnotesize {md_to_latex_inline(s)}}}\\par\\vspace{{8pt}}")
+            tex_parts.append(f"{{\\footnotesize {md_to_latex_inline(s)}}}\\par\\vspace{{10pt}}")
             i += 1
             continue
         tex_parts.append(md_to_latex_inline(s) + r"\par")
@@ -575,6 +693,7 @@ def build_preprint_pdf():
 
     tex_path = MS_DIR / "Rasmussen_2026_Host_Defense_Aging_Preprint.tex"
     tex_path.write_text("\n".join(tex_parts) + "\n", encoding="utf-8")
+    log_path = tex_path.with_suffix(".log")
     for pass_num in (1, 2):
         res = subprocess.run(
             ["pdflatex", "-interaction=nonstopmode", "-output-directory", str(MS_DIR), str(tex_path)],
@@ -583,12 +702,15 @@ def build_preprint_pdf():
         if res.returncode != 0:
             print(res.stdout[-2500:])
             raise RuntimeError(f"pdflatex failed on pass {pass_num}")
-    # Clean aux files
+    log_txt = log_path.read_text(encoding="utf-8", errors="replace") if log_path.exists() else ""
+    missing_chars = [ln for ln in log_txt.splitlines() if "Missing character" in ln]
+    if missing_chars:
+        raise RuntimeError(f"pdflatex reported missing characters: {missing_chars[:5]}")
     for ext in (".aux", ".log", ".out"):
         p = tex_path.with_suffix(ext)
         if p.exists():
             p.unlink()
-    print(f"Wrote {tex_path.with_suffix('.pdf')}")
+    print(f"Wrote {tex_path.with_suffix('.pdf')} (0 missing characters)")
 
 
 if __name__ == "__main__":
