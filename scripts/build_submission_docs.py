@@ -72,10 +72,12 @@ def _add_math_runs_to_docx(p, math_expr: str, font_name: str, font_size: float, 
         (r"\,", " "),
         ("-", "−"),
     ]
-    # Handle \sqrt{...} -> √(...)
-    s = re.sub(r"\\sqrt\{([^}]+)\}", r"√(\1)", s)
     for k, v in replacements:
         s = s.replace(k, v)
+    # Handle \sqrt{...} -> √(...) with nested braces (e.g. \sqrt{t^{2} + df})
+    s = re.sub(r"\^\{([A-Za-z0-9])\}", r"^\1", s)
+    s = re.sub(r"_\{([A-Za-z0-9])\}", r"_\1", s)
+    s = re.sub(r"\\sqrt\{([^}]+)\}", r"√(\1)", s)
     # Tokenize subscripts _{...} / _x, superscripts ^{...} / ^x, bold/italic markers §B...§ / §I...§
     tok_pat = re.compile(r"(_\{[^}]+\}|_[A-Za-z0-9]+|\^\{[^}]+\}|\^[A-Za-z0-9T−\-]+|§B[^§]+§|§I[^§]+§)")
     pos = 0
@@ -360,7 +362,7 @@ def build_manuscript_docx():
         "**Figure 3.**": FIG_DIR / "fig3_qc_and_2026_benchmark.png",
     }
     table_widths = {
-        9: [0.95, 1.35, 0.72, 0.72, 0.50, 0.72, 0.50, 0.52, 0.72],
+        9: [0.90, 1.32, 0.72, 0.72, 0.49, 0.72, 0.49, 0.64, 0.70],
         8: [1.35, 0.68, 0.68, 0.68, 0.68, 0.68, 0.68, 0.85],
         4: [1.15, 1.55, 0.95, 2.60],
     }
@@ -388,7 +390,7 @@ def build_manuscript_docx():
             continue
         if s.startswith("### "):
             sub = s[4:].strip()
-            if sub.startswith("Table 3."):
+            if sub.startswith(("Table 2.", "Table 3.")):
                 doc.add_page_break()
             p = doc.add_paragraph()
             p.paragraph_format.space_before = Pt(9)
@@ -413,17 +415,12 @@ def build_manuscript_docx():
                 matched_fig = fpath
                 break
         if matched_fig is not None:
-            p_img = doc.add_paragraph()
-            p_img.alignment = WD_ALIGN_PARAGRAPH.CENTER
-            p_img.paragraph_format.space_before = Pt(6)
-            p_img.paragraph_format.space_after = Pt(4)
-            p_img.paragraph_format.keep_with_next = True
-            p_img.add_run().add_picture(str(matched_fig), width=Inches(6.05))
+            # Separate vector Figure_1-3.pdf files are uploaded to ScholarOne; keep only crisp Figure Legends in .docx
             p_leg = doc.add_paragraph()
-            p_leg.paragraph_format.space_before = Pt(0)
-            p_leg.paragraph_format.space_after = Pt(12)
-            p_leg.paragraph_format.line_spacing = 1.25
-            add_formatted_runs(p_leg, s, font_size=9.2, base_color=BODY_COLOR)
+            p_leg.paragraph_format.space_before = Pt(4)
+            p_leg.paragraph_format.space_after = Pt(10)
+            p_leg.paragraph_format.line_spacing = 1.3
+            add_formatted_runs(p_leg, s, font_size=9.8, base_color=BODY_COLOR)
             i += 1
             continue
         p = doc.add_paragraph()
