@@ -1,0 +1,555 @@
+#!/usr/bin/env python3
+"""Build Biology Letters .docx submission (with continuous line numbers),
+Cover Letter .docx, and publication-grade LaTeX companion PDF preprint.
+Author: Jacob J. Rasmussen (Independent Researcher, Wisconsin, USA; ORCID: 0009-0009-7084-6523)
+"""
+from __future__ import annotations
+
+import re
+import subprocess
+from pathlib import Path
+
+from docx import Document
+from docx.enum.table import WD_TABLE_ALIGNMENT, WD_ALIGN_VERTICAL
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
+from docx.shared import Inches, Mm, Pt, RGBColor
+
+ROOT = Path(__file__).resolve().parent.parent
+MS_DIR = ROOT / "manuscript"
+FIG_DIR = ROOT / "figures"
+
+NAVY = RGBColor(0x1B, 0x36, 0x5D)
+SLATE = RGBColor(0x33, 0x4E, 0x68)
+BODY_COLOR = RGBColor(0x1A, 0x1A, 0x1A)
+MUTED = RGBColor(0x55, 0x55, 0x55)
+
+
+def add_formatted_runs(p, text: str, font_name: str = "Georgia", font_size: float = 10.5, base_color=BODY_COLOR, base_bold: bool = False, base_italic: bool = False):
+    """Parse **bold** and *italic* inline markdown into styled python-docx runs."""
+    # Tokenize **...** and *...*
+    pattern = re.compile(r"(\*\*[^*]+\*\*|\*[^*]+\*)")
+    pos = 0
+    for m in pattern.finditer(text):
+        if m.start() > pos:
+            r = p.add_run(text[pos:m.start()])
+            r.font.name = font_name
+            r.font.size = Pt(font_size)
+            r.font.color.rgb = base_color
+            r.bold = base_bold
+            r.italic = base_italic
+        tok = m.group(0)
+        if tok.startswith("**"):
+            r = p.add_run(tok[2:-2])
+            r.bold = True
+            r.italic = base_italic
+        else:
+            r = p.add_run(tok[1:-1])
+            r.bold = base_bold
+            r.italic = True
+        r.font.name = font_name
+        r.font.size = Pt(font_size)
+        r.font.color.rgb = base_color
+        pos = m.end()
+    if pos < len(text):
+        r = p.add_run(text[pos:])
+        r.font.name = font_name
+        r.font.size = Pt(font_size)
+        r.font.color.rgb = base_color
+        r.bold = base_bold
+        r.italic = base_italic
+
+
+def set_cell_shading(cell, fill_hex: str):
+    tcPr = cell._tc.get_or_add_tcPr()
+    shd = OxmlElement("w:shd")
+    shd.set(qn("w:val"), "clear")
+    shd.set(qn("w:color"), "auto")
+    shd.set(qn("w:fill"), fill_hex)
+    tcPr.append(shd)
+
+
+def set_cell_margins(cell, top=60, bottom=60, left=80, right=80):
+    tcPr = cell._tc.get_or_add_tcPr()
+    tcMar = OxmlElement("w:tcMar")
+    for side, val in [("top", top), ("left", left), ("bottom", bottom), ("right", right)]:
+        el = OxmlElement(f"w:{side}")
+        el.set(qn("w:w"), str(val))
+        el.set(qn("w:type"), "dxa")
+        tcMar.append(el)
+    tcPr.append(tcMar)
+
+
+def set_table_booktabs_borders(table):
+    tblPr = table._tbl.tblPr
+    borders = OxmlElement("w:tblBorders")
+    for side, val, sz, color in [
+        ("top", "single", "12", "1B365D"),
+        ("left", "none", "0", "auto"),
+        ("bottom", "single", "12", "1B365D"),
+        ("right", "none", "0", "auto"),
+        ("insideH", "single", "4", "D9E2EC"),
+        ("insideV", "none", "0", "auto"),
+    ]:
+        el = OxmlElement(f"w:{side}")
+        el.set(qn("w:val"), val)
+        if sz != "0":
+            el.set(qn("w:sz"), sz)
+            el.set(qn("w:space"), "0")
+            el.set(qn("w:color"), color)
+        borders.append(el)
+    anchor = tblPr.find(qn("w:tblLayout"))
+    if anchor is None:
+        anchor = tblPr.find(qn("w:tblLook"))
+    if anchor is not None:
+        tblPr.insert(list(tblPr).index(anchor), borders)
+    else:
+        tblPr.append(borders)
+
+
+def add_page_number_footer(section, left_text: str):
+    footer = section.footer
+    p = footer.paragraphs[0]
+    p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+    r1 = p.add_run(f"{left_text}   |   Page ")
+    r1.font.name = "Georgia"
+    r1.font.size = Pt(8.5)
+    r1.font.color.rgb = MUTED
+    run = p.add_run()
+    run.font.name = "Georgia"
+    run.font.size = Pt(8.5)
+    run.font.color.rgb = MUTED
+    fld_begin = OxmlElement("w:fldChar")
+    fld_begin.set(qn("w:fldCharType"), "begin")
+    run._r.append(fld_begin)
+    instr = OxmlElement("w:instrText")
+    instr.set(qn("xml:space"), "preserve")
+    instr.text = " PAGE "
+    run._r.append(instr)
+    fld_end = OxmlElement("w:fldChar")
+    fld_end.set(qn("w:fldCharType"), "end")
+    run._r.append(fld_end)
+
+
+def enable_continuous_line_numbers(section):
+    """Enable continuous Word line numbering: <w:lnNumType w:countBy="1" w:restart="continuous"/>."""
+    sectPr = section._sectPr
+    for existing in sectPr.findall(qn("w:lnNumType")):
+        sectPr.remove(existing)
+    ln = OxmlElement("w:lnNumType")
+    ln.set(qn("w:countBy"), "1")
+    ln.set(qn("w:restart"), "continuous")
+    pgMar = sectPr.find(qn("w:pgMar"))
+    if pgMar is not None:
+        sectPr.insert(list(sectPr).index(pgMar) + 1, ln)
+    else:
+        sectPr.append(ln)
+
+
+def parse_md_table(lines: list[str]) -> list[list[str]]:
+    rows = []
+    for line in lines:
+        s = line.strip()
+        if not s.startswith("|"):
+            continue
+        if re.match(r"^\|[\s:\-|]+\|$", s):
+            continue
+        rows.append([c.strip() for c in s.strip("|").split("|")])
+    return rows
+
+
+def add_styled_table(doc: Document, rows: list[list[str]], col_widths_in: list[float], font_size: float = 8.0):
+    table = doc.add_table(rows=len(rows), cols=len(rows[0]))
+    table.alignment = WD_TABLE_ALIGNMENT.CENTER
+    table.autofit = False
+    set_table_booktabs_borders(table)
+    for r_idx, row_data in enumerate(rows):
+        tr = table.rows[r_idx]
+        trPr = tr._tr.get_or_add_trPr()
+        trPr.append(OxmlElement("w:cantSplit"))
+        if r_idx == 0:
+            trPr.append(OxmlElement("w:tblHeader"))
+        for c_idx, val in enumerate(row_data):
+            cell = tr.cells[c_idx]
+            cell.width = Inches(col_widths_in[c_idx])
+            if r_idx == 0:
+                set_cell_shading(cell, "1B365D")
+            elif r_idx % 2 == 0:
+                set_cell_shading(cell, "F4F7FA")
+            set_cell_margins(cell, top=55, bottom=55, left=60, right=60)
+            cell.vertical_alignment = WD_ALIGN_VERTICAL.CENTER
+            p = cell.paragraphs[0]
+            p.paragraph_format.space_before = Pt(0)
+            p.paragraph_format.space_after = Pt(0)
+            p.paragraph_format.line_spacing = 1.1
+            p.alignment = WD_ALIGN_PARAGRAPH.LEFT if c_idx <= 1 and len(rows[0]) != 4 else (WD_ALIGN_PARAGRAPH.LEFT if c_idx in (0, 1, 3) and len(rows[0]) == 4 else WD_ALIGN_PARAGRAPH.CENTER)
+            if len(rows[0]) == 8 and c_idx == 0:
+                p.alignment = WD_ALIGN_PARAGRAPH.LEFT
+            elif len(rows[0]) == 8 and c_idx > 0:
+                p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            add_formatted_runs(
+                p, val, font_name="Georgia", font_size=font_size,
+                base_color=RGBColor(0xFF, 0xFF, 0xFF) if r_idx == 0 else BODY_COLOR,
+                base_bold=(r_idx == 0),
+            )
+    return table
+
+
+def build_manuscript_docx():
+    ms_text = (MS_DIR / "manuscript_biology_letters.md").read_text(encoding="utf-8")
+    doc = Document()
+
+    # Core properties
+    doc.core_properties.title = "Sample-level leukocyte adjustment separates parenchymal-intrinsic from infiltration-driven host-defence ageing across human solid organs"
+    doc.core_properties.author = "Jacob J. Rasmussen"
+
+    section = doc.sections[0]
+    section.page_width = Mm(210)
+    section.page_height = Mm(297)
+    section.top_margin = Inches(0.95)
+    section.bottom_margin = Inches(0.95)
+    section.left_margin = Inches(1.0)
+    section.right_margin = Inches(0.95)
+    enable_continuous_line_numbers(section)
+
+    # Running header & footer
+    section.different_first_page_header_footer = True
+    hdr_p = section.header.paragraphs[0]
+    hdr_p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+    hr = hdr_p.add_run("Rasmussen (2026)  —  Leukocyte adjustment in human host-defence ageing")
+    hr.font.name = "Georgia"
+    hr.font.size = Pt(8.5)
+    hr.font.italic = True
+    hr.font.color.rgb = MUTED
+    add_page_number_footer(section, "Biology Letters Submission")
+
+    normal = doc.styles["Normal"]
+    normal.font.name = "Georgia"
+    normal.font.size = Pt(10.5)
+    normal.font.color.rgb = BODY_COLOR
+
+    lines = ms_text.splitlines()
+    i = 0
+    # Title
+    title_text = lines[0].lstrip("# ").strip()
+    p_title = doc.add_paragraph()
+    p_title.paragraph_format.space_before = Pt(0)
+    p_title.paragraph_format.space_after = Pt(10)
+    p_title.paragraph_format.line_spacing = 1.2
+    add_formatted_runs(p_title, title_text, font_size=15, base_color=NAVY, base_bold=True)
+    i = 1
+
+    # Walk lines cleanly
+    fig_map = {
+        "**Figure 1.**": FIG_DIR / "fig1_infiltration_attenuation.png",
+        "**Figure 2.**": FIG_DIR / "fig2_tissue_and_consortium_stability.png",
+        "**Figure 3.**": FIG_DIR / "fig3_qc_and_2026_benchmark.png",
+    }
+    table_widths = {
+        9: [0.95, 1.35, 0.72, 0.72, 0.50, 0.72, 0.50, 0.52, 0.72],  # sum ~6.70 -> scale to 6.25
+        8: [1.35, 0.68, 0.68, 0.68, 0.68, 0.68, 0.68, 0.85],        # 6.28
+        4: [1.15, 1.55, 0.95, 2.60],                                # 6.25
+    }
+    # Scale 9-col widths to 6.25
+    s9 = sum(table_widths[9])
+    table_widths[9] = [w * 6.25 / s9 for w in table_widths[9]]
+
+    in_refs = False
+    while i < len(lines):
+        s = lines[i].strip()
+        if not s or s == "---":
+            i += 1
+            continue
+        if s.startswith("## "):
+            heading = s[3:].strip()
+            if heading in ("Tables", "Figure Legends"):
+                doc.add_page_break()
+            if heading == "References":
+                in_refs = True
+            p = doc.add_paragraph()
+            p.paragraph_format.space_before = Pt(12)
+            p.paragraph_format.space_after = Pt(5)
+            p.paragraph_format.keep_with_next = True
+            add_formatted_runs(p, heading, font_size=12, base_color=NAVY, base_bold=True)
+            i += 1
+            continue
+        if s.startswith("### "):
+            sub = s[4:].strip()
+            p = doc.add_paragraph()
+            p.paragraph_format.space_before = Pt(9)
+            p.paragraph_format.space_after = Pt(4)
+            p.paragraph_format.keep_with_next = True
+            add_formatted_runs(p, sub, font_size=10.5, base_color=SLATE, base_bold=True)
+            i += 1
+            continue
+        if s.startswith("|"):
+            tbl_lines = []
+            while i < len(lines) and lines[i].strip().startswith("|"):
+                tbl_lines.append(lines[i])
+                i += 1
+            rows = parse_md_table(tbl_lines)
+            ncols = len(rows[0])
+            fsize = 7.4 if ncols == 9 else (7.6 if ncols == 8 else 8.2)
+            add_styled_table(doc, rows, table_widths[ncols], font_size=fsize)
+            continue
+        # Embed figure right before its legend
+        matched_fig = None
+        for prefix, fpath in fig_map.items():
+            if s.startswith(prefix):
+                matched_fig = fpath
+                break
+        if matched_fig is not None:
+            p_img = doc.add_paragraph()
+            p_img.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            p_img.paragraph_format.space_before = Pt(6)
+            p_img.paragraph_format.space_after = Pt(4)
+            p_img.paragraph_format.keep_with_next = True
+            p_img.add_run().add_picture(str(matched_fig), width=Inches(6.05))
+            p_leg = doc.add_paragraph()
+            p_leg.paragraph_format.space_before = Pt(0)
+            p_leg.paragraph_format.space_after = Pt(12)
+            p_leg.paragraph_format.line_spacing = 1.25
+            add_formatted_runs(p_leg, s, font_size=9.2, base_color=BODY_COLOR)
+            i += 1
+            continue
+        # Normal paragraph / metadata / list / reference
+        p = doc.add_paragraph()
+        if in_refs:
+            p.paragraph_format.space_before = Pt(0)
+            p.paragraph_format.space_after = Pt(3)
+            p.paragraph_format.line_spacing = 1.15
+            p.paragraph_format.left_indent = Inches(0.28)
+            p.paragraph_format.first_line_indent = Inches(-0.28)
+            add_formatted_runs(p, s, font_size=9.0)
+        elif s.startswith("*Table ") and "legend.*" in s:
+            p.paragraph_format.space_before = Pt(4)
+            p.paragraph_format.space_after = Pt(10)
+            p.paragraph_format.line_spacing = 1.2
+            add_formatted_runs(p, s, font_size=9.0, base_color=MUTED)
+        elif s.startswith(("**Author:**", "**Affiliation:**", "**ORCID:**", "**Correspondence:**", "**Target Journal:**", "**Article Type:**", "**Subject Area:**")):
+            p.paragraph_format.space_before = Pt(0)
+            p.paragraph_format.space_after = Pt(2)
+            p.paragraph_format.line_spacing = 1.15
+            add_formatted_runs(p, s, font_size=9.8)
+        else:
+            p.paragraph_format.space_before = Pt(0)
+            p.paragraph_format.space_after = Pt(6)
+            p.paragraph_format.line_spacing = 1.45
+            add_formatted_runs(p, s, font_size=10.3)
+        i += 1
+
+    out_path = MS_DIR / "Rasmussen_2026_Biology_Letters_Submission.docx"
+    doc.save(str(out_path))
+    print(f"Wrote {out_path}")
+
+
+def build_cover_letter_docx():
+    cl_text = (MS_DIR / "Cover_Letter_Biology_Letters.md").read_text(encoding="utf-8")
+    doc = Document()
+    doc.core_properties.title = "Cover Letter — Biology Letters Submission"
+    doc.core_properties.author = "Jacob J. Rasmussen"
+
+    section = doc.sections[0]
+    section.page_width = Mm(210)
+    section.page_height = Mm(297)
+    section.top_margin = Inches(1.0)
+    section.bottom_margin = Inches(1.0)
+    section.left_margin = Inches(1.0)
+    section.right_margin = Inches(1.0)
+
+    normal = doc.styles["Normal"]
+    normal.font.name = "Georgia"
+    normal.font.size = Pt(10.5)
+
+    for block in cl_text.strip().split("\n\n"):
+        p = doc.add_paragraph()
+        p.paragraph_format.space_before = Pt(0)
+        p.paragraph_format.space_after = Pt(7)
+        p.paragraph_format.line_spacing = 1.25
+        # Handle soft line breaks inside address / signature blocks
+        sublines = [ln.rstrip() for ln in block.splitlines()]
+        for idx_l, ln in enumerate(sublines):
+            if idx_l > 0:
+                p.add_run().add_break()
+            add_formatted_runs(p, ln, font_size=10.5)
+
+    out_path = MS_DIR / "Cover_Letter_Biology_Letters.docx"
+    doc.save(str(out_path))
+    print(f"Wrote {out_path}")
+
+
+def md_to_latex_inline(text: str) -> str:
+    # Escape LaTeX specials first (except * which we parse)
+    s = text.replace("\\", "\\textbackslash{}")
+    s = s.replace("&", "\\&").replace("%", "\\%").replace("#", "\\#").replace("_", "\\_")
+    s = s.replace("≥", "$\\geq$").replace("≤", "$\\leq$").replace("×", "$\\times$").replace("→", "$\\rightarrow$")
+    s = s.replace("γ", "$\\gamma$").replace("α", "$\\alpha$").replace("β", "$\\beta$").replace("δ", "$\\delta$").replace("ε", "$\\varepsilon$").replace("ρ", "$\\rho$").replace("Δ", "$\\Delta$").replace("√", "$\\sqrt{}$")
+    # Convert ^2, ^T, ^-107 etc. BEFORE replacing standalone minus signs
+    s = re.sub(r"\^([0-9\-−T]+)", lambda m: f"$^{{{m.group(1).replace('−', '-')}}}$", s)
+    s = s.replace("−", "$-$").replace("–", "--").replace("—", "---")
+    # Bold then italic
+    s = re.sub(r"\*\*([^*]+)\*\*", r"\\textbf{\1}", s)
+    s = re.sub(r"\*([^*]+)\*", r"\\textit{\1}", s)
+    return s
+
+
+def build_preprint_pdf():
+    ms_text = (MS_DIR / "manuscript_biology_letters.md").read_text(encoding="utf-8")
+    lines = ms_text.splitlines()
+    title = md_to_latex_inline(lines[0].lstrip("# ").strip())
+
+    # Parse sections cleanly for LaTeX
+    body_blocks = []
+    i = 1
+    in_meta = True
+    in_refs = False
+    fig_map = {
+        "**Figure 1.**": ("figures/fig1_infiltration_attenuation.png", "fig1"),
+        "**Figure 2.**": ("figures/fig2_tissue_and_consortium_stability.png", "fig2"),
+        "**Figure 3.**": ("figures/fig3_qc_and_2026_benchmark.png", "fig3"),
+    }
+
+    tex_parts = [
+        r"\documentclass[10pt,a4paper]{article}",
+        r"\usepackage[margin=2.1cm,top=2.2cm,bottom=2.2cm]{geometry}",
+        r"\usepackage[T1]{fontenc}",
+        r"\usepackage[utf8]{inputenc}",
+        r"\usepackage{lmodern}",
+        r"\usepackage{microtype}",
+        r"\usepackage{amsmath,amssymb}",
+        r"\usepackage{graphicx}",
+        r"\usepackage{booktabs}",
+        r"\usepackage{tabularx}",
+        r"\usepackage{array}",
+        r"\usepackage{xcolor}",
+        r"\usepackage[hidelinks]{hyperref}",
+        r"\usepackage{fancyhdr}",
+        r"\usepackage{titlesec}",
+        r"\usepackage{parskip}",
+        r"\usepackage{needspace}",
+        r"\definecolor{navy}{HTML}{1B365D}",
+        r"\definecolor{slate}{HTML}{334E68}",
+        r"\titleformat{\section}{\large\bfseries\color{navy}}{}{0em}{}",
+        r"\titleformat{\subsection}{\normalsize\bfseries\color{slate}}{}{0em}{}",
+        r"\pagestyle{fancy}",
+        r"\fancyhf{}",
+        r"\fancyhead[R]{\small\itshape\color{slate} Rasmussen (2026) --- Leukocyte adjustment in human host-defence ageing}",
+        r"\fancyfoot[C]{\small\thepage}",
+        r"\renewcommand{\headrulewidth}{0.4pt}",
+        r"\begin{document}",
+        r"\thispagestyle{plain}",
+        f"{{\\Large\\bfseries\\color{{navy}} {title}}}\\par\\vspace{{6pt}}",
+        r"{\normalsize\bfseries Jacob J. Rasmussen}\par",
+        r"{\small Independent Researcher, Wisconsin, USA \quad $|$ \quad ORCID: 0009-0009-7084-6523 \quad $|$ \quad \texttt{rj553483@gmail.com}}\par",
+        r"{\small\itshape Target Venue: Biology Letters (Royal Society) \quad $|$ \quad Preprint Companion, 25 December 2026}\par",
+        r"\vspace{4pt}\hrule\vspace{8pt}",
+    ]
+
+    while i < len(lines):
+        s = lines[i].strip()
+        if not s or s == "---":
+            i += 1
+            continue
+        if in_meta:
+            if s.startswith("## Abstract"):
+                in_meta = False
+            else:
+                i += 1
+                continue
+        if s.startswith("## "):
+            h = s[3:].strip()
+            if h == "References":
+                in_refs = True
+                tex_parts.append(r"\section*{References}")
+                tex_parts.append(r"\begin{small}\begin{enumerate}\setlength{\itemsep}{2pt}")
+            elif h == "Tables":
+                tex_parts.append(r"\clearpage\section*{Tables}")
+            elif h == "Figure Legends":
+                tex_parts.append(r"\clearpage\section*{Figures}")
+            else:
+                tex_parts.append(f"\\needspace{{5\\baselineskip}}\\section*{{{md_to_latex_inline(h)}}}")
+            i += 1
+            continue
+        if s.startswith("### "):
+            sub = s[4:].strip()
+            tex_parts.append(f"\\subsection*{{{md_to_latex_inline(sub)}}}")
+            i += 1
+            continue
+        if s.startswith("|"):
+            tbl_lines = []
+            while i < len(lines) and lines[i].strip().startswith("|"):
+                tbl_lines.append(lines[i])
+                i += 1
+            rows = parse_md_table(tbl_lines)
+            ncols = len(rows[0])
+            if ncols == 9:
+                colspec = "llccccccc"
+                fsize = r"\scriptsize"
+            elif ncols == 8:
+                colspec = "lccccccc"
+                fsize = r"\scriptsize"
+            else:
+                colspec = "llcl"
+                fsize = r"\footnotesize"
+            tex_parts.append(r"\begin{center}" + fsize + r"\setlength{\tabcolsep}{3.5pt}")
+            tex_parts.append(f"\\resizebox{{\\textwidth}}{{!}}{{\\begin{{tabular}}{{{colspec}}}")
+            tex_parts.append(r"\toprule")
+            tex_parts.append(" & ".join(f"\\textbf{{{md_to_latex_inline(c)}}}" for c in rows[0]) + r" \\")
+            tex_parts.append(r"\midrule")
+            for r in rows[1:]:
+                tex_parts.append(" & ".join(md_to_latex_inline(c) for c in r) + r" \\")
+            tex_parts.append(r"\bottomrule\end{tabular}}")
+            tex_parts.append(r"\end{center}\vspace{2pt}")
+            continue
+        matched_fig = None
+        for prefix, info in fig_map.items():
+            if s.startswith(prefix):
+                matched_fig = info
+                break
+        if matched_fig is not None:
+            rel_path, _ = matched_fig
+            tex_parts.append(r"\begin{center}")
+            tex_parts.append(f"\\includegraphics[width=0.96\\textwidth]{{{ROOT / rel_path}}}")
+            tex_parts.append(r"\end{center}\vspace{-4pt}")
+            tex_parts.append(f"{{\\footnotesize {md_to_latex_inline(s)}}}\\par\\vspace{{10pt}}")
+            i += 1
+            continue
+        if in_refs:
+            ref_txt = re.sub(r"^\d+\.\s*", "", s)
+            tex_parts.append(f"\\item {md_to_latex_inline(ref_txt)}")
+            i += 1
+            continue
+        if s.startswith("*Table ") and "legend.*" in s:
+            tex_parts.append(f"{{\\footnotesize {md_to_latex_inline(s)}}}\\par\\vspace{{8pt}}")
+            i += 1
+            continue
+        tex_parts.append(md_to_latex_inline(s) + r"\par")
+        i += 1
+
+    if in_refs:
+        tex_parts.append(r"\end{enumerate}\end{small}")
+    tex_parts.append(r"\end{document}")
+
+    tex_path = MS_DIR / "Rasmussen_2026_Host_Defense_Aging_Preprint.tex"
+    tex_path.write_text("\n".join(tex_parts) + "\n", encoding="utf-8")
+    for pass_num in (1, 2):
+        res = subprocess.run(
+            ["pdflatex", "-interaction=nonstopmode", "-output-directory", str(MS_DIR), str(tex_path)],
+            capture_output=True, text=True, check=False
+        )
+        if res.returncode != 0:
+            print(res.stdout[-2500:])
+            raise RuntimeError(f"pdflatex failed on pass {pass_num}")
+    # Clean aux files
+    for ext in (".aux", ".log", ".out"):
+        p = tex_path.with_suffix(ext)
+        if p.exists():
+            p.unlink()
+    print(f"Wrote {tex_path.with_suffix('.pdf')}")
+
+
+if __name__ == "__main__":
+    build_manuscript_docx()
+    build_cover_letter_docx()
+    build_preprint_pdf()

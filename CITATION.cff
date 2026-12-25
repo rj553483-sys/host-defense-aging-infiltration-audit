@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this analysis pipeline or derived tables, please cite this work."
+title: "Sample-Level Leukocyte Infiltration vs. Parenchymal-Intrinsic Host-Defense Aging Across Human Solid Organs"
+authors:
+  - family-names: "Rasmussen"
+    given-names: "Jacob J."
+    affiliation: "Independent Researcher, Wisconsin, USA"
+    orcid: "https://orcid.org/0009-0009-7084-6523"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: "MIT"
+repository-code: "https://github.com/rj553483-sys/host-defense-aging-infiltration-audit"
+doi: "10.5281/zenodo.25632263"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25632262"
+    description: "Concept DOI representing all versions"
+  - type: doi
+    value: "10.5281/zenodo.25632263"
+    description: "Version DOI for v1.0.0"

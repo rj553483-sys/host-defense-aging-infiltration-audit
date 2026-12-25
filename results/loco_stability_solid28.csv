@@ -1,0 +1,1177 @@
+left_out_cohort,model,pathway,rank_z
+GSE106940,unadj,IFN-gamma Response,13.8058
+GSE106940,unadj,IFN-alpha Response,10.2346
+GSE106940,unadj,Inflammatory Response,10.2240
+GSE106940,unadj,IL-6/JAK/STAT3 Signaling,7.8535
+GSE106940,unadj,Complement,5.6951
+GSE106940,unadj,Defense Resp. to Bacterium,5.9366
+GSE106940,unadj,Antimicrobial Humoral Resp.,4.4902
+GSE106940,unadj,Antimicrobial Peptides,2.5336
+GSE106940,unadj,Innate Immune System,4.4930
+GSE106940,unadj,Neutrophil Degranulation,4.4715
+GSE106940,unadj,Inflammasomes,2.6604
+GSE106940,unadj,NLR Signaling Pathways,1.6670
+GSE106940,unadj,Toll-like Receptor Cascades,1.4496
+GSE106940,unadj,Defensins,1.0575
+GSE106940,ptprc,IFN-gamma Response,7.1409
+GSE106940,ptprc,IFN-alpha Response,5.8761
+GSE106940,ptprc,Inflammatory Response,5.2809
+GSE106940,ptprc,IL-6/JAK/STAT3 Signaling,4.1256
+GSE106940,ptprc,Complement,1.2384
+GSE106940,ptprc,Defense Resp. to Bacterium,4.8509
+GSE106940,ptprc,Antimicrobial Humoral Resp.,5.5020
+GSE106940,ptprc,Antimicrobial Peptides,2.4087
+GSE106940,ptprc,Innate Immune System,-4.2241
+GSE106940,ptprc,Neutrophil Degranulation,-3.7120
+GSE106940,ptprc,Inflammasomes,1.3553
+GSE106940,ptprc,NLR Signaling Pathways,-0.7314
+GSE106940,ptprc,Toll-like Receptor Cascades,-3.1855
+GSE106940,ptprc,Defensins,1.2518
+GSE106940,comp,IFN-gamma Response,10.1592
+GSE106940,comp,IFN-alpha Response,7.7908
+GSE106940,comp,Inflammatory Response,7.4052
+GSE106940,comp,IL-6/JAK/STAT3 Signaling,5.3642
+GSE106940,comp,Complement,3.2832
+GSE106940,comp,Defense Resp. to Bacterium,4.2027
+GSE106940,comp,Antimicrobial Humoral Resp.,3.9149
+GSE106940,comp,Antimicrobial Peptides,1.6283
+GSE106940,comp,Innate Immune System,-0.5955
+GSE106940,comp,Neutrophil Degranulation,-0.9475
+GSE106940,comp,Inflammasomes,1.8817
+GSE106940,comp,NLR Signaling Pathways,0.5040
+GSE106940,comp,Toll-like Receptor Cascades,-1.3515
+GSE106940,comp,Defensins,1.3004
+GSE107037,unadj,IFN-gamma Response,13.6383
+GSE107037,unadj,IFN-alpha Response,10.2134
+GSE107037,unadj,Inflammatory Response,10.1527
+GSE107037,unadj,IL-6/JAK/STAT3 Signaling,7.8456
+GSE107037,unadj,Complement,5.4845
+GSE107037,unadj,Defense Resp. to Bacterium,6.0017
+GSE107037,unadj,Antimicrobial Humoral Resp.,4.2496
+GSE107037,unadj,Antimicrobial Peptides,2.2616
+GSE107037,unadj,Innate Immune System,3.9358
+GSE107037,unadj,Neutrophil Degranulation,3.9183
+GSE107037,unadj,Inflammasomes,2.5023
+GSE107037,unadj,NLR Signaling Pathways,1.5832
+GSE107037,unadj,Toll-like Receptor Cascades,1.1111
+GSE107037,unadj,Defensins,0.9650
+GSE107037,ptprc,IFN-gamma Response,7.0830
+GSE107037,ptprc,IFN-alpha Response,5.8979
+GSE107037,ptprc,Inflammatory Response,5.1392
+GSE107037,ptprc,IL-6/JAK/STAT3 Signaling,4.1928
+GSE107037,ptprc,Complement,1.1901
+GSE107037,ptprc,Defense Resp. to Bacterium,4.8208
+GSE107037,ptprc,Antimicrobial Humoral Resp.,5.1836
+GSE107037,ptprc,Antimicrobial Peptides,2.0614
+GSE107037,ptprc,Innate Immune System,-4.4199
+GSE107037,ptprc,Neutrophil Degranulation,-3.9266
+GSE107037,ptprc,Inflammasomes,1.2168
+GSE107037,ptprc,NLR Signaling Pathways,-0.7253
+GSE107037,ptprc,Toll-like Receptor Cascades,-3.2971
+GSE107037,ptprc,Defensins,1.0314
+GSE107037,comp,IFN-gamma Response,9.9774
+GSE107037,comp,IFN-alpha Response,7.7375
+GSE107037,comp,Inflammatory Response,7.2400
+GSE107037,comp,IL-6/JAK/STAT3 Signaling,5.3483
+GSE107037,comp,Complement,3.1177
+GSE107037,comp,Defense Resp. to Bacterium,4.2254
+GSE107037,comp,Antimicrobial Humoral Resp.,3.7231
+GSE107037,comp,Antimicrobial Peptides,1.4221
+GSE107037,comp,Innate Immune System,-0.9611
+GSE107037,comp,Neutrophil Degranulation,-1.3580
+GSE107037,comp,Inflammasomes,1.7243
+GSE107037,comp,NLR Signaling Pathways,0.4692
+GSE107037,comp,Toll-like Receptor Cascades,-1.5801
+GSE107037,comp,Defensins,1.1538
+GSE11882_individual_level,unadj,IFN-gamma Response,13.0993
+GSE11882_individual_level,unadj,IFN-alpha Response,9.7301
+GSE11882_individual_level,unadj,Inflammatory Response,10.1124
+GSE11882_individual_level,unadj,IL-6/JAK/STAT3 Signaling,7.6923
+GSE11882_individual_level,unadj,Complement,5.1512
+GSE11882_individual_level,unadj,Defense Resp. to Bacterium,6.3666
+GSE11882_individual_level,unadj,Antimicrobial Humoral Resp.,5.1986
+GSE11882_individual_level,unadj,Antimicrobial Peptides,3.3117
+GSE11882_individual_level,unadj,Innate Immune System,3.6084
+GSE11882_individual_level,unadj,Neutrophil Degranulation,3.0286
+GSE11882_individual_level,unadj,Inflammasomes,2.4534
+GSE11882_individual_level,unadj,NLR Signaling Pathways,1.5088
+GSE11882_individual_level,unadj,Toll-like Receptor Cascades,0.6194
+GSE11882_individual_level,unadj,Defensins,1.7080
+GSE11882_individual_level,ptprc,IFN-gamma Response,5.9757
+GSE11882_individual_level,ptprc,IFN-alpha Response,4.9682
+GSE11882_individual_level,ptprc,Inflammatory Response,4.6704
+GSE11882_individual_level,ptprc,IL-6/JAK/STAT3 Signaling,3.6035
+GSE11882_individual_level,ptprc,Complement,0.5792
+GSE11882_individual_level,ptprc,Defense Resp. to Bacterium,4.9129
+GSE11882_individual_level,ptprc,Antimicrobial Humoral Resp.,5.7946
+GSE11882_individual_level,ptprc,Antimicrobial Peptides,2.7567
+GSE11882_individual_level,ptprc,Innate Immune System,-5.5278
+GSE11882_individual_level,ptprc,Neutrophil Degranulation,-5.4091
+GSE11882_individual_level,ptprc,Inflammasomes,1.0326
+GSE11882_individual_level,ptprc,NLR Signaling Pathways,-0.9459
+GSE11882_individual_level,ptprc,Toll-like Receptor Cascades,-4.0231
+GSE11882_individual_level,ptprc,Defensins,1.7842
+GSE11882_individual_level,comp,IFN-gamma Response,9.5521
+GSE11882_individual_level,comp,IFN-alpha Response,7.3284
+GSE11882_individual_level,comp,Inflammatory Response,7.2046
+GSE11882_individual_level,comp,IL-6/JAK/STAT3 Signaling,5.2420
+GSE11882_individual_level,comp,Complement,2.9360
+GSE11882_individual_level,comp,Defense Resp. to Bacterium,4.5074
+GSE11882_individual_level,comp,Antimicrobial Humoral Resp.,4.2252
+GSE11882_individual_level,comp,Antimicrobial Peptides,2.0505
+GSE11882_individual_level,comp,Innate Immune System,-1.2390
+GSE11882_individual_level,comp,Neutrophil Degranulation,-1.9395
+GSE11882_individual_level,comp,Inflammasomes,1.7486
+GSE11882_individual_level,comp,NLR Signaling Pathways,0.4201
+GSE11882_individual_level,comp,Toll-like Receptor Cascades,-1.8184
+GSE11882_individual_level,comp,Defensins,1.7695
+GSE133815,unadj,IFN-gamma Response,13.3902
+GSE133815,unadj,IFN-alpha Response,10.1223
+GSE133815,unadj,Inflammatory Response,9.6815
+GSE133815,unadj,IL-6/JAK/STAT3 Signaling,7.7533
+GSE133815,unadj,Complement,4.9557
+GSE133815,unadj,Defense Resp. to Bacterium,5.9514
+GSE133815,unadj,Antimicrobial Humoral Resp.,4.2663
+GSE133815,unadj,Antimicrobial Peptides,2.2740
+GSE133815,unadj,Innate Immune System,3.2832
+GSE133815,unadj,Neutrophil Degranulation,3.3298
+GSE133815,unadj,Inflammasomes,2.4474
+GSE133815,unadj,NLR Signaling Pathways,1.3828
+GSE133815,unadj,Toll-like Receptor Cascades,0.8455
+GSE133815,unadj,Defensins,0.9559
+GSE133815,ptprc,IFN-gamma Response,6.8835
+GSE133815,ptprc,IFN-alpha Response,5.8154
+GSE133815,ptprc,Inflammatory Response,4.8844
+GSE133815,ptprc,IL-6/JAK/STAT3 Signaling,4.1108
+GSE133815,ptprc,Complement,0.8132
+GSE133815,ptprc,Defense Resp. to Bacterium,4.7918
+GSE133815,ptprc,Antimicrobial Humoral Resp.,5.1231
+GSE133815,ptprc,Antimicrobial Peptides,2.1121
+GSE133815,ptprc,Innate Immune System,-4.8281
+GSE133815,ptprc,Neutrophil Degranulation,-4.3978
+GSE133815,ptprc,Inflammasomes,1.2183
+GSE133815,ptprc,NLR Signaling Pathways,-0.8025
+GSE133815,ptprc,Toll-like Receptor Cascades,-3.4165
+GSE133815,ptprc,Defensins,1.0925
+GSE133815,comp,IFN-gamma Response,9.8913
+GSE133815,comp,IFN-alpha Response,7.7344
+GSE133815,comp,Inflammatory Response,6.9961
+GSE133815,comp,IL-6/JAK/STAT3 Signaling,5.4073
+GSE133815,comp,Complement,2.8348
+GSE133815,comp,Defense Resp. to Bacterium,4.2586
+GSE133815,comp,Antimicrobial Humoral Resp.,3.6921
+GSE133815,comp,Antimicrobial Peptides,1.4142
+GSE133815,comp,Innate Immune System,-1.1164
+GSE133815,comp,Neutrophil Degranulation,-1.4975
+GSE133815,comp,Inflammasomes,1.8039
+GSE133815,comp,NLR Signaling Pathways,0.4029
+GSE133815,comp,Toll-like Receptor Cascades,-1.6425
+GSE133815,comp,Defensins,1.1743
+GSE152738,unadj,IFN-gamma Response,14.0229
+GSE152738,unadj,IFN-alpha Response,10.3914
+GSE152738,unadj,Inflammatory Response,10.4484
+GSE152738,unadj,IL-6/JAK/STAT3 Signaling,7.9353
+GSE152738,unadj,Complement,5.5963
+GSE152738,unadj,Defense Resp. to Bacterium,6.1421
+GSE152738,unadj,Antimicrobial Humoral Resp.,4.4382
+GSE152738,unadj,Antimicrobial Peptides,2.4749
+GSE152738,unadj,Innate Immune System,3.9557
+GSE152738,unadj,Neutrophil Degranulation,3.8877
+GSE152738,unadj,Inflammasomes,2.5652
+GSE152738,unadj,NLR Signaling Pathways,1.5278
+GSE152738,unadj,Toll-like Receptor Cascades,1.1432
+GSE152738,unadj,Defensins,0.6673
+GSE152738,ptprc,IFN-gamma Response,6.8496
+GSE152738,ptprc,IFN-alpha Response,5.6820
+GSE152738,ptprc,Inflammatory Response,5.0217
+GSE152738,ptprc,IL-6/JAK/STAT3 Signaling,3.8838
+GSE152738,ptprc,Complement,0.8016
+GSE152738,ptprc,Defense Resp. to Bacterium,4.9215
+GSE152738,ptprc,Antimicrobial Humoral Resp.,5.2878
+GSE152738,ptprc,Antimicrobial Peptides,2.7429
+GSE152738,ptprc,Innate Immune System,-4.9332
+GSE152738,ptprc,Neutrophil Degranulation,-4.7756
+GSE152738,ptprc,Inflammasomes,1.1514
+GSE152738,ptprc,NLR Signaling Pathways,-0.9700
+GSE152738,ptprc,Toll-like Receptor Cascades,-3.6885
+GSE152738,ptprc,Defensins,1.3048
+GSE152738,comp,IFN-gamma Response,10.1207
+GSE152738,comp,IFN-alpha Response,7.7823
+GSE152738,comp,Inflammatory Response,7.2804
+GSE152738,comp,IL-6/JAK/STAT3 Signaling,5.2622
+GSE152738,comp,Complement,2.9249
+GSE152738,comp,Defense Resp. to Bacterium,4.2503
+GSE152738,comp,Antimicrobial Humoral Resp.,3.7146
+GSE152738,comp,Antimicrobial Peptides,1.8875
+GSE152738,comp,Innate Immune System,-1.2110
+GSE152738,comp,Neutrophil Degranulation,-1.8623
+GSE152738,comp,Inflammasomes,1.7448
+GSE152738,comp,NLR Signaling Pathways,0.3359
+GSE152738,comp,Toll-like Receptor Cascades,-1.7684
+GSE152738,comp,Defensins,1.1819
+GSE165192,unadj,IFN-gamma Response,13.9100
+GSE165192,unadj,IFN-alpha Response,10.3203
+GSE165192,unadj,Inflammatory Response,10.6314
+GSE165192,unadj,IL-6/JAK/STAT3 Signaling,8.2442
+GSE165192,unadj,Complement,5.5376
+GSE165192,unadj,Defense Resp. to Bacterium,6.2320
+GSE165192,unadj,Antimicrobial Humoral Resp.,4.5353
+GSE165192,unadj,Antimicrobial Peptides,2.4916
+GSE165192,unadj,Innate Immune System,3.9954
+GSE165192,unadj,Neutrophil Degranulation,3.7919
+GSE165192,unadj,Inflammasomes,2.5876
+GSE165192,unadj,NLR Signaling Pathways,1.7214
+GSE165192,unadj,Toll-like Receptor Cascades,1.2775
+GSE165192,unadj,Defensins,0.6214
+GSE165192,ptprc,IFN-gamma Response,6.7488
+GSE165192,ptprc,IFN-alpha Response,5.6057
+GSE165192,ptprc,Inflammatory Response,5.3924
+GSE165192,ptprc,IL-6/JAK/STAT3 Signaling,4.3734
+GSE165192,ptprc,Complement,0.8460
+GSE165192,ptprc,Defense Resp. to Bacterium,5.0637
+GSE165192,ptprc,Antimicrobial Humoral Resp.,5.4697
+GSE165192,ptprc,Antimicrobial Peptides,2.7339
+GSE165192,ptprc,Innate Immune System,-4.8385
+GSE165192,ptprc,Neutrophil Degranulation,-4.7800
+GSE165192,ptprc,Inflammasomes,1.2244
+GSE165192,ptprc,NLR Signaling Pathways,-0.6981
+GSE165192,ptprc,Toll-like Receptor Cascades,-3.5117
+GSE165192,ptprc,Defensins,1.2922
+GSE165192,comp,IFN-gamma Response,10.2362
+GSE165192,comp,IFN-alpha Response,7.8592
+GSE165192,comp,Inflammatory Response,7.8865
+GSE165192,comp,IL-6/JAK/STAT3 Signaling,5.8464
+GSE165192,comp,Complement,3.1885
+GSE165192,comp,Defense Resp. to Bacterium,4.5468
+GSE165192,comp,Antimicrobial Humoral Resp.,4.0148
+GSE165192,comp,Antimicrobial Peptides,1.9648
+GSE165192,comp,Innate Immune System,-0.6826
+GSE165192,comp,Neutrophil Degranulation,-1.4437
+GSE165192,comp,Inflammasomes,1.8560
+GSE165192,comp,NLR Signaling Pathways,0.6422
+GSE165192,comp,Toll-like Receptor Cascades,-1.4150
+GSE165192,comp,Defensins,1.2326
+GSE175495,unadj,IFN-gamma Response,13.5688
+GSE175495,unadj,IFN-alpha Response,10.2743
+GSE175495,unadj,Inflammatory Response,9.9416
+GSE175495,unadj,IL-6/JAK/STAT3 Signaling,7.8389
+GSE175495,unadj,Complement,5.0802
+GSE175495,unadj,Defense Resp. to Bacterium,6.0264
+GSE175495,unadj,Antimicrobial Humoral Resp.,4.3361
+GSE175495,unadj,Antimicrobial Peptides,2.3351
+GSE175495,unadj,Innate Immune System,3.2541
+GSE175495,unadj,Neutrophil Degranulation,3.1817
+GSE175495,unadj,Inflammasomes,2.3502
+GSE175495,unadj,NLR Signaling Pathways,1.3367
+GSE175495,unadj,Toll-like Receptor Cascades,0.9517
+GSE175495,unadj,Defensins,0.5542
+GSE175495,ptprc,IFN-gamma Response,7.2015
+GSE175495,ptprc,IFN-alpha Response,6.1445
+GSE175495,ptprc,Inflammatory Response,5.0658
+GSE175495,ptprc,IL-6/JAK/STAT3 Signaling,4.1324
+GSE175495,ptprc,Complement,0.8561
+GSE175495,ptprc,Defense Resp. to Bacterium,4.9714
+GSE175495,ptprc,Antimicrobial Humoral Resp.,5.3491
+GSE175495,ptprc,Antimicrobial Peptides,2.7183
+GSE175495,ptprc,Innate Immune System,-4.8381
+GSE175495,ptprc,Neutrophil Degranulation,-4.7446
+GSE175495,ptprc,Inflammasomes,1.1845
+GSE175495,ptprc,NLR Signaling Pathways,-0.9428
+GSE175495,ptprc,Toll-like Receptor Cascades,-3.5901
+GSE175495,ptprc,Defensins,1.2916
+GSE175495,comp,IFN-gamma Response,10.4865
+GSE175495,comp,IFN-alpha Response,8.2168
+GSE175495,comp,Inflammatory Response,7.5292
+GSE175495,comp,IL-6/JAK/STAT3 Signaling,5.6020
+GSE175495,comp,Complement,3.0305
+GSE175495,comp,Defense Resp. to Bacterium,4.3621
+GSE175495,comp,Antimicrobial Humoral Resp.,3.8552
+GSE175495,comp,Antimicrobial Peptides,1.8736
+GSE175495,comp,Innate Immune System,-0.9497
+GSE175495,comp,Neutrophil Degranulation,-1.6384
+GSE175495,comp,Inflammasomes,1.8020
+GSE175495,comp,NLR Signaling Pathways,0.3768
+GSE175495,comp,Toll-like Receptor Cascades,-1.5999
+GSE175495,comp,Defensins,1.1434
+GSE18876,unadj,IFN-gamma Response,13.4919
+GSE18876,unadj,IFN-alpha Response,10.1036
+GSE18876,unadj,Inflammatory Response,10.1114
+GSE18876,unadj,IL-6/JAK/STAT3 Signaling,7.7722
+GSE18876,unadj,Complement,5.1429
+GSE18876,unadj,Defense Resp. to Bacterium,6.3675
+GSE18876,unadj,Antimicrobial Humoral Resp.,4.6647
+GSE18876,unadj,Antimicrobial Peptides,2.6935
+GSE18876,unadj,Innate Immune System,3.3552
+GSE18876,unadj,Neutrophil Degranulation,3.4150
+GSE18876,unadj,Inflammasomes,2.5609
+GSE18876,unadj,NLR Signaling Pathways,1.3604
+GSE18876,unadj,Toll-like Receptor Cascades,0.7705
+GSE18876,unadj,Defensins,1.3501
+GSE18876,ptprc,IFN-gamma Response,6.7141
+GSE18876,ptprc,IFN-alpha Response,5.7489
+GSE18876,ptprc,Inflammatory Response,4.7761
+GSE18876,ptprc,IL-6/JAK/STAT3 Signaling,3.8186
+GSE18876,ptprc,Complement,0.5055
+GSE18876,ptprc,Defense Resp. to Bacterium,4.6310
+GSE18876,ptprc,Antimicrobial Humoral Resp.,5.0967
+GSE18876,ptprc,Antimicrobial Peptides,2.5160
+GSE18876,ptprc,Innate Immune System,-5.2408
+GSE18876,ptprc,Neutrophil Degranulation,-4.6806
+GSE18876,ptprc,Inflammasomes,1.2628
+GSE18876,ptprc,NLR Signaling Pathways,-0.9562
+GSE18876,ptprc,Toll-like Receptor Cascades,-3.7706
+GSE18876,ptprc,Defensins,1.4510
+GSE18876,comp,IFN-gamma Response,9.5694
+GSE18876,comp,IFN-alpha Response,7.4961
+GSE18876,comp,Inflammatory Response,7.0427
+GSE18876,comp,IL-6/JAK/STAT3 Signaling,5.1366
+GSE18876,comp,Complement,2.6028
+GSE18876,comp,Defense Resp. to Bacterium,4.5319
+GSE18876,comp,Antimicrobial Humoral Resp.,4.0772
+GSE18876,comp,Antimicrobial Peptides,2.0236
+GSE18876,comp,Innate Immune System,-1.6924
+GSE18876,comp,Neutrophil Degranulation,-2.0581
+GSE18876,comp,Inflammasomes,1.8069
+GSE18876,comp,NLR Signaling Pathways,0.2117
+GSE18876,comp,Toll-like Receptor Cascades,-2.1091
+GSE18876,comp,Defensins,1.6718
+GSE214476,unadj,IFN-gamma Response,13.4377
+GSE214476,unadj,IFN-alpha Response,9.8748
+GSE214476,unadj,Inflammatory Response,9.9525
+GSE214476,unadj,IL-6/JAK/STAT3 Signaling,7.6519
+GSE214476,unadj,Complement,5.3326
+GSE214476,unadj,Defense Resp. to Bacterium,5.8528
+GSE214476,unadj,Antimicrobial Humoral Resp.,3.9947
+GSE214476,unadj,Antimicrobial Peptides,2.1932
+GSE214476,unadj,Innate Immune System,3.1798
+GSE214476,unadj,Neutrophil Degranulation,3.1311
+GSE214476,unadj,Inflammasomes,2.3969
+GSE214476,unadj,NLR Signaling Pathways,1.3278
+GSE214476,unadj,Toll-like Receptor Cascades,0.9254
+GSE214476,unadj,Defensins,0.4534
+GSE214476,ptprc,IFN-gamma Response,6.7463
+GSE214476,ptprc,IFN-alpha Response,5.5845
+GSE214476,ptprc,Inflammatory Response,4.9986
+GSE214476,ptprc,IL-6/JAK/STAT3 Signaling,4.0134
+GSE214476,ptprc,Complement,0.7577
+GSE214476,ptprc,Defense Resp. to Bacterium,4.8241
+GSE214476,ptprc,Antimicrobial Humoral Resp.,5.2105
+GSE214476,ptprc,Antimicrobial Peptides,2.6369
+GSE214476,ptprc,Innate Immune System,-4.9907
+GSE214476,ptprc,Neutrophil Degranulation,-4.7983
+GSE214476,ptprc,Inflammasomes,1.1780
+GSE214476,ptprc,NLR Signaling Pathways,-0.9580
+GSE214476,ptprc,Toll-like Receptor Cascades,-3.6863
+GSE214476,ptprc,Defensins,1.2542
+GSE214476,comp,IFN-gamma Response,10.0720
+GSE214476,comp,IFN-alpha Response,7.7321
+GSE214476,comp,Inflammatory Response,7.3566
+GSE214476,comp,IL-6/JAK/STAT3 Signaling,5.4365
+GSE214476,comp,Complement,2.9655
+GSE214476,comp,Defense Resp. to Bacterium,4.2299
+GSE214476,comp,Antimicrobial Humoral Resp.,3.6883
+GSE214476,comp,Antimicrobial Peptides,1.8167
+GSE214476,comp,Innate Immune System,-1.1524
+GSE214476,comp,Neutrophil Degranulation,-1.7573
+GSE214476,comp,Inflammasomes,1.7809
+GSE214476,comp,NLR Signaling Pathways,0.3580
+GSE214476,comp,Toll-like Receptor Cascades,-1.7157
+GSE214476,comp,Defensins,1.1453
+GSE263566,unadj,IFN-gamma Response,14.1789
+GSE263566,unadj,IFN-alpha Response,10.5801
+GSE263566,unadj,Inflammatory Response,10.5925
+GSE263566,unadj,IL-6/JAK/STAT3 Signaling,8.1581
+GSE263566,unadj,Complement,5.7852
+GSE263566,unadj,Defense Resp. to Bacterium,6.0932
+GSE263566,unadj,Antimicrobial Humoral Resp.,4.2689
+GSE263566,unadj,Antimicrobial Peptides,2.2859
+GSE263566,unadj,Innate Immune System,4.5366
+GSE263566,unadj,Neutrophil Degranulation,4.3631
+GSE263566,unadj,Inflammasomes,2.6907
+GSE263566,unadj,NLR Signaling Pathways,1.7645
+GSE263566,unadj,Toll-like Receptor Cascades,1.4808
+GSE263566,unadj,Defensins,0.5310
+GSE263566,ptprc,IFN-gamma Response,7.0216
+GSE263566,ptprc,IFN-alpha Response,5.8284
+GSE263566,ptprc,Inflammatory Response,5.2427
+GSE263566,ptprc,IL-6/JAK/STAT3 Signaling,4.1918
+GSE263566,ptprc,Complement,1.0275
+GSE263566,ptprc,Defense Resp. to Bacterium,4.9307
+GSE263566,ptprc,Antimicrobial Humoral Resp.,5.2359
+GSE263566,ptprc,Antimicrobial Peptides,2.6592
+GSE263566,ptprc,Innate Immune System,-4.3624
+GSE263566,ptprc,Neutrophil Degranulation,-4.2666
+GSE263566,ptprc,Inflammasomes,1.2613
+GSE263566,ptprc,NLR Signaling Pathways,-0.8069
+GSE263566,ptprc,Toll-like Receptor Cascades,-3.4118
+GSE263566,ptprc,Defensins,1.2599
+GSE263566,comp,IFN-gamma Response,10.3115
+GSE263566,comp,IFN-alpha Response,7.9660
+GSE263566,comp,Inflammatory Response,7.5151
+GSE263566,comp,IL-6/JAK/STAT3 Signaling,5.5462
+GSE263566,comp,Complement,3.1745
+GSE263566,comp,Defense Resp. to Bacterium,4.3239
+GSE263566,comp,Antimicrobial Humoral Resp.,3.7304
+GSE263566,comp,Antimicrobial Peptides,1.8244
+GSE263566,comp,Innate Immune System,-0.7365
+GSE263566,comp,Neutrophil Degranulation,-1.3911
+GSE263566,comp,Inflammasomes,1.8164
+GSE263566,comp,NLR Signaling Pathways,0.4577
+GSE263566,comp,Toll-like Receptor Cascades,-1.5317
+GSE263566,comp,Defensins,1.1410
+GSE32719,unadj,IFN-gamma Response,13.5558
+GSE32719,unadj,IFN-alpha Response,10.1350
+GSE32719,unadj,Inflammatory Response,10.2458
+GSE32719,unadj,IL-6/JAK/STAT3 Signaling,7.8853
+GSE32719,unadj,Complement,5.2176
+GSE32719,unadj,Defense Resp. to Bacterium,6.1439
+GSE32719,unadj,Antimicrobial Humoral Resp.,4.6113
+GSE32719,unadj,Antimicrobial Peptides,2.6119
+GSE32719,unadj,Innate Immune System,3.5218
+GSE32719,unadj,Neutrophil Degranulation,3.3299
+GSE32719,unadj,Inflammasomes,2.5004
+GSE32719,unadj,NLR Signaling Pathways,1.3742
+GSE32719,unadj,Toll-like Receptor Cascades,0.8813
+GSE32719,unadj,Defensins,1.2603
+GSE32719,ptprc,IFN-gamma Response,6.7054
+GSE32719,ptprc,IFN-alpha Response,5.6034
+GSE32719,ptprc,Inflammatory Response,5.0669
+GSE32719,ptprc,IL-6/JAK/STAT3 Signaling,4.0296
+GSE32719,ptprc,Complement,0.8383
+GSE32719,ptprc,Defense Resp. to Bacterium,4.8426
+GSE32719,ptprc,Antimicrobial Humoral Resp.,5.4186
+GSE32719,ptprc,Antimicrobial Peptides,2.3999
+GSE32719,ptprc,Innate Immune System,-4.9726
+GSE32719,ptprc,Neutrophil Degranulation,-4.5496
+GSE32719,ptprc,Inflammasomes,1.1842
+GSE32719,ptprc,NLR Signaling Pathways,-0.9655
+GSE32719,ptprc,Toll-like Receptor Cascades,-3.6569
+GSE32719,ptprc,Defensins,1.4120
+GSE32719,comp,IFN-gamma Response,9.8035
+GSE32719,comp,IFN-alpha Response,7.5627
+GSE32719,comp,Inflammatory Response,7.4090
+GSE32719,comp,IL-6/JAK/STAT3 Signaling,5.3842
+GSE32719,comp,Complement,2.9299
+GSE32719,comp,Defense Resp. to Bacterium,4.4466
+GSE32719,comp,Antimicrobial Humoral Resp.,4.1430
+GSE32719,comp,Antimicrobial Peptides,1.8308
+GSE32719,comp,Innate Immune System,-1.3011
+GSE32719,comp,Neutrophil Degranulation,-1.8096
+GSE32719,comp,Inflammasomes,1.7868
+GSE32719,comp,NLR Signaling Pathways,0.2305
+GSE32719,comp,Toll-like Receptor Cascades,-1.8787
+GSE32719,comp,Defensins,1.5549
+GSE38718,unadj,IFN-gamma Response,13.8749
+GSE38718,unadj,IFN-alpha Response,10.2643
+GSE38718,unadj,Inflammatory Response,10.3218
+GSE38718,unadj,IL-6/JAK/STAT3 Signaling,7.9897
+GSE38718,unadj,Complement,5.5357
+GSE38718,unadj,Defense Resp. to Bacterium,5.8341
+GSE38718,unadj,Antimicrobial Humoral Resp.,4.4552
+GSE38718,unadj,Antimicrobial Peptides,2.4222
+GSE38718,unadj,Innate Immune System,3.9730
+GSE38718,unadj,Neutrophil Degranulation,3.9664
+GSE38718,unadj,Inflammasomes,2.7075
+GSE38718,unadj,NLR Signaling Pathways,1.7299
+GSE38718,unadj,Toll-like Receptor Cascades,1.5523
+GSE38718,unadj,Defensins,1.1266
+GSE38718,ptprc,IFN-gamma Response,6.9388
+GSE38718,ptprc,IFN-alpha Response,5.6443
+GSE38718,ptprc,Inflammatory Response,5.1202
+GSE38718,ptprc,IL-6/JAK/STAT3 Signaling,4.0787
+GSE38718,ptprc,Complement,0.9196
+GSE38718,ptprc,Defense Resp. to Bacterium,4.6660
+GSE38718,ptprc,Antimicrobial Humoral Resp.,5.3928
+GSE38718,ptprc,Antimicrobial Peptides,2.2632
+GSE38718,ptprc,Innate Immune System,-4.9906
+GSE38718,ptprc,Neutrophil Degranulation,-4.4027
+GSE38718,ptprc,Inflammasomes,1.2824
+GSE38718,ptprc,NLR Signaling Pathways,-0.7393
+GSE38718,ptprc,Toll-like Receptor Cascades,-3.2306
+GSE38718,ptprc,Defensins,1.3372
+GSE38718,comp,IFN-gamma Response,9.9689
+GSE38718,comp,IFN-alpha Response,7.6438
+GSE38718,comp,Inflammatory Response,7.1540
+GSE38718,comp,IL-6/JAK/STAT3 Signaling,5.1942
+GSE38718,comp,Complement,2.9372
+GSE38718,comp,Defense Resp. to Bacterium,3.8612
+GSE38718,comp,Antimicrobial Humoral Resp.,3.7437
+GSE38718,comp,Antimicrobial Peptides,1.3493
+GSE38718,comp,Innate Immune System,-1.5094
+GSE38718,comp,Neutrophil Degranulation,-1.7870
+GSE38718,comp,Inflammasomes,1.8316
+GSE38718,comp,NLR Signaling Pathways,0.4970
+GSE38718,comp,Toll-like Receptor Cascades,-1.5023
+GSE38718,comp,Defensins,1.2107
+GSE53890,unadj,IFN-gamma Response,13.7070
+GSE53890,unadj,IFN-alpha Response,10.1876
+GSE53890,unadj,Inflammatory Response,9.9739
+GSE53890,unadj,IL-6/JAK/STAT3 Signaling,7.6212
+GSE53890,unadj,Complement,5.3102
+GSE53890,unadj,Defense Resp. to Bacterium,5.6636
+GSE53890,unadj,Antimicrobial Humoral Resp.,4.1953
+GSE53890,unadj,Antimicrobial Peptides,2.3584
+GSE53890,unadj,Innate Immune System,3.6917
+GSE53890,unadj,Neutrophil Degranulation,3.4853
+GSE53890,unadj,Inflammasomes,2.5078
+GSE53890,unadj,NLR Signaling Pathways,1.5675
+GSE53890,unadj,Toll-like Receptor Cascades,1.0808
+GSE53890,unadj,Defensins,1.0150
+GSE53890,ptprc,IFN-gamma Response,7.1932
+GSE53890,ptprc,IFN-alpha Response,5.8380
+GSE53890,ptprc,Inflammatory Response,5.1830
+GSE53890,ptprc,IL-6/JAK/STAT3 Signaling,3.9990
+GSE53890,ptprc,Complement,1.0820
+GSE53890,ptprc,Defense Resp. to Bacterium,4.5989
+GSE53890,ptprc,Antimicrobial Humoral Resp.,5.1961
+GSE53890,ptprc,Antimicrobial Peptides,2.1289
+GSE53890,ptprc,Innate Immune System,-4.9042
+GSE53890,ptprc,Neutrophil Degranulation,-4.4431
+GSE53890,ptprc,Inflammasomes,1.2928
+GSE53890,ptprc,NLR Signaling Pathways,-0.7818
+GSE53890,ptprc,Toll-like Receptor Cascades,-3.3832
+GSE53890,ptprc,Defensins,1.0257
+GSE53890,comp,IFN-gamma Response,10.3450
+GSE53890,comp,IFN-alpha Response,7.8639
+GSE53890,comp,Inflammatory Response,7.3039
+GSE53890,comp,IL-6/JAK/STAT3 Signaling,5.2978
+GSE53890,comp,Complement,3.1646
+GSE53890,comp,Defense Resp. to Bacterium,3.9127
+GSE53890,comp,Antimicrobial Humoral Resp.,3.5955
+GSE53890,comp,Antimicrobial Peptides,1.4699
+GSE53890,comp,Innate Immune System,-0.9769
+GSE53890,comp,Neutrophil Degranulation,-1.4387
+GSE53890,comp,Inflammasomes,1.8396
+GSE53890,comp,NLR Signaling Pathways,0.5520
+GSE53890,comp,Toll-like Receptor Cascades,-1.4491
+GSE53890,comp,Defensins,1.1462
+GSE67098,unadj,IFN-gamma Response,13.6767
+GSE67098,unadj,IFN-alpha Response,10.2495
+GSE67098,unadj,Inflammatory Response,9.9908
+GSE67098,unadj,IL-6/JAK/STAT3 Signaling,7.7284
+GSE67098,unadj,Complement,5.2705
+GSE67098,unadj,Defense Resp. to Bacterium,5.9414
+GSE67098,unadj,Antimicrobial Humoral Resp.,4.3220
+GSE67098,unadj,Antimicrobial Peptides,2.2807
+GSE67098,unadj,Innate Immune System,3.5838
+GSE67098,unadj,Neutrophil Degranulation,3.6326
+GSE67098,unadj,Inflammasomes,2.4966
+GSE67098,unadj,NLR Signaling Pathways,1.4988
+GSE67098,unadj,Toll-like Receptor Cascades,0.9811
+GSE67098,unadj,Defensins,0.9002
+GSE67098,ptprc,IFN-gamma Response,6.8989
+GSE67098,ptprc,IFN-alpha Response,5.7390
+GSE67098,ptprc,Inflammatory Response,4.9175
+GSE67098,ptprc,IL-6/JAK/STAT3 Signaling,3.9596
+GSE67098,ptprc,Complement,0.8269
+GSE67098,ptprc,Defense Resp. to Bacterium,4.8737
+GSE67098,ptprc,Antimicrobial Humoral Resp.,5.2883
+GSE67098,ptprc,Antimicrobial Peptides,2.1830
+GSE67098,ptprc,Innate Immune System,-5.1681
+GSE67098,ptprc,Neutrophil Degranulation,-4.5995
+GSE67098,ptprc,Inflammasomes,1.1344
+GSE67098,ptprc,NLR Signaling Pathways,-0.9167
+GSE67098,ptprc,Toll-like Receptor Cascades,-3.6026
+GSE67098,ptprc,Defensins,1.0824
+GSE67098,comp,IFN-gamma Response,10.0419
+GSE67098,comp,IFN-alpha Response,7.7689
+GSE67098,comp,Inflammatory Response,7.1277
+GSE67098,comp,IL-6/JAK/STAT3 Signaling,5.2819
+GSE67098,comp,Complement,2.9294
+GSE67098,comp,Defense Resp. to Bacterium,4.2272
+GSE67098,comp,Antimicrobial Humoral Resp.,3.7528
+GSE67098,comp,Antimicrobial Peptides,1.4432
+GSE67098,comp,Innate Immune System,-1.4364
+GSE67098,comp,Neutrophil Degranulation,-1.7340
+GSE67098,comp,Inflammasomes,1.7015
+GSE67098,comp,NLR Signaling Pathways,0.3496
+GSE67098,comp,Toll-like Receptor Cascades,-1.7745
+GSE67098,comp,Defensins,1.1449
+GSE96750_age_ge18,unadj,IFN-gamma Response,13.8893
+GSE96750_age_ge18,unadj,IFN-alpha Response,10.4045
+GSE96750_age_ge18,unadj,Inflammatory Response,10.3358
+GSE96750_age_ge18,unadj,IL-6/JAK/STAT3 Signaling,7.9530
+GSE96750_age_ge18,unadj,Complement,5.6524
+GSE96750_age_ge18,unadj,Defense Resp. to Bacterium,6.1780
+GSE96750_age_ge18,unadj,Antimicrobial Humoral Resp.,4.3345
+GSE96750_age_ge18,unadj,Antimicrobial Peptides,2.4016
+GSE96750_age_ge18,unadj,Innate Immune System,4.0090
+GSE96750_age_ge18,unadj,Neutrophil Degranulation,4.0273
+GSE96750_age_ge18,unadj,Inflammasomes,2.4280
+GSE96750_age_ge18,unadj,NLR Signaling Pathways,1.4809
+GSE96750_age_ge18,unadj,Toll-like Receptor Cascades,1.2228
+GSE96750_age_ge18,unadj,Defensins,0.6613
+GSE96750_age_ge18,ptprc,IFN-gamma Response,6.8379
+GSE96750_age_ge18,ptprc,IFN-alpha Response,5.7538
+GSE96750_age_ge18,ptprc,Inflammatory Response,5.0350
+GSE96750_age_ge18,ptprc,IL-6/JAK/STAT3 Signaling,3.8910
+GSE96750_age_ge18,ptprc,Complement,0.9544
+GSE96750_age_ge18,ptprc,Defense Resp. to Bacterium,4.9045
+GSE96750_age_ge18,ptprc,Antimicrobial Humoral Resp.,5.2808
+GSE96750_age_ge18,ptprc,Antimicrobial Peptides,2.6360
+GSE96750_age_ge18,ptprc,Innate Immune System,-4.9210
+GSE96750_age_ge18,ptprc,Neutrophil Degranulation,-4.5243
+GSE96750_age_ge18,ptprc,Inflammasomes,1.0653
+GSE96750_age_ge18,ptprc,NLR Signaling Pathways,-0.9603
+GSE96750_age_ge18,ptprc,Toll-like Receptor Cascades,-3.6017
+GSE96750_age_ge18,ptprc,Defensins,1.2130
+GSE96750_age_ge18,comp,IFN-gamma Response,10.1487
+GSE96750_age_ge18,comp,IFN-alpha Response,7.9047
+GSE96750_age_ge18,comp,Inflammatory Response,7.4125
+GSE96750_age_ge18,comp,IL-6/JAK/STAT3 Signaling,5.4203
+GSE96750_age_ge18,comp,Complement,3.0626
+GSE96750_age_ge18,comp,Defense Resp. to Bacterium,4.3052
+GSE96750_age_ge18,comp,Antimicrobial Humoral Resp.,3.6835
+GSE96750_age_ge18,comp,Antimicrobial Peptides,1.7907
+GSE96750_age_ge18,comp,Innate Immune System,-1.1073
+GSE96750_age_ge18,comp,Neutrophil Degranulation,-1.5628
+GSE96750_age_ge18,comp,Inflammasomes,1.6401
+GSE96750_age_ge18,comp,NLR Signaling Pathways,0.3416
+GSE96750_age_ge18,comp,Toll-like Receptor Cascades,-1.6402
+GSE96750_age_ge18,comp,Defensins,1.1549
+GTEx_v8_Adipose_Subcutaneous,unadj,IFN-gamma Response,13.9235
+GTEx_v8_Adipose_Subcutaneous,unadj,IFN-alpha Response,10.2059
+GTEx_v8_Adipose_Subcutaneous,unadj,Inflammatory Response,10.6280
+GTEx_v8_Adipose_Subcutaneous,unadj,IL-6/JAK/STAT3 Signaling,8.4394
+GTEx_v8_Adipose_Subcutaneous,unadj,Complement,5.7696
+GTEx_v8_Adipose_Subcutaneous,unadj,Defense Resp. to Bacterium,6.7307
+GTEx_v8_Adipose_Subcutaneous,unadj,Antimicrobial Humoral Resp.,4.7241
+GTEx_v8_Adipose_Subcutaneous,unadj,Antimicrobial Peptides,2.9040
+GTEx_v8_Adipose_Subcutaneous,unadj,Innate Immune System,4.3983
+GTEx_v8_Adipose_Subcutaneous,unadj,Neutrophil Degranulation,4.1992
+GTEx_v8_Adipose_Subcutaneous,unadj,Inflammasomes,2.5559
+GTEx_v8_Adipose_Subcutaneous,unadj,NLR Signaling Pathways,1.4446
+GTEx_v8_Adipose_Subcutaneous,unadj,Toll-like Receptor Cascades,1.2033
+GTEx_v8_Adipose_Subcutaneous,unadj,Defensins,1.0062
+GTEx_v8_Adipose_Subcutaneous,ptprc,IFN-gamma Response,6.6920
+GTEx_v8_Adipose_Subcutaneous,ptprc,IFN-alpha Response,5.4522
+GTEx_v8_Adipose_Subcutaneous,ptprc,Inflammatory Response,5.2138
+GTEx_v8_Adipose_Subcutaneous,ptprc,IL-6/JAK/STAT3 Signaling,4.3868
+GTEx_v8_Adipose_Subcutaneous,ptprc,Complement,1.1510
+GTEx_v8_Adipose_Subcutaneous,ptprc,Defense Resp. to Bacterium,5.5030
+GTEx_v8_Adipose_Subcutaneous,ptprc,Antimicrobial Humoral Resp.,5.5452
+GTEx_v8_Adipose_Subcutaneous,ptprc,Antimicrobial Peptides,3.1451
+GTEx_v8_Adipose_Subcutaneous,ptprc,Innate Immune System,-4.3779
+GTEx_v8_Adipose_Subcutaneous,ptprc,Neutrophil Degranulation,-4.2300
+GTEx_v8_Adipose_Subcutaneous,ptprc,Inflammasomes,1.0707
+GTEx_v8_Adipose_Subcutaneous,ptprc,NLR Signaling Pathways,-1.0935
+GTEx_v8_Adipose_Subcutaneous,ptprc,Toll-like Receptor Cascades,-3.6475
+GTEx_v8_Adipose_Subcutaneous,ptprc,Defensins,1.6799
+GTEx_v8_Adipose_Subcutaneous,comp,IFN-gamma Response,10.0217
+GTEx_v8_Adipose_Subcutaneous,comp,IFN-alpha Response,7.5237
+GTEx_v8_Adipose_Subcutaneous,comp,Inflammatory Response,7.6358
+GTEx_v8_Adipose_Subcutaneous,comp,IL-6/JAK/STAT3 Signaling,5.8775
+GTEx_v8_Adipose_Subcutaneous,comp,Complement,3.3346
+GTEx_v8_Adipose_Subcutaneous,comp,Defense Resp. to Bacterium,5.0040
+GTEx_v8_Adipose_Subcutaneous,comp,Antimicrobial Humoral Resp.,4.1464
+GTEx_v8_Adipose_Subcutaneous,comp,Antimicrobial Peptides,2.4347
+GTEx_v8_Adipose_Subcutaneous,comp,Innate Immune System,-0.4967
+GTEx_v8_Adipose_Subcutaneous,comp,Neutrophil Degranulation,-1.2051
+GTEx_v8_Adipose_Subcutaneous,comp,Inflammasomes,1.7254
+GTEx_v8_Adipose_Subcutaneous,comp,NLR Signaling Pathways,0.2296
+GTEx_v8_Adipose_Subcutaneous,comp,Toll-like Receptor Cascades,-1.6573
+GTEx_v8_Adipose_Subcutaneous,comp,Defensins,1.6419
+GTEx_v8_Artery_Aorta,unadj,IFN-gamma Response,14.5959
+GTEx_v8_Artery_Aorta,unadj,IFN-alpha Response,10.6718
+GTEx_v8_Artery_Aorta,unadj,Inflammatory Response,10.7665
+GTEx_v8_Artery_Aorta,unadj,IL-6/JAK/STAT3 Signaling,8.6096
+GTEx_v8_Artery_Aorta,unadj,Complement,5.7397
+GTEx_v8_Artery_Aorta,unadj,Defense Resp. to Bacterium,6.1894
+GTEx_v8_Artery_Aorta,unadj,Antimicrobial Humoral Resp.,4.0900
+GTEx_v8_Artery_Aorta,unadj,Antimicrobial Peptides,2.4383
+GTEx_v8_Artery_Aorta,unadj,Innate Immune System,4.1036
+GTEx_v8_Artery_Aorta,unadj,Neutrophil Degranulation,3.6395
+GTEx_v8_Artery_Aorta,unadj,Inflammasomes,2.5446
+GTEx_v8_Artery_Aorta,unadj,NLR Signaling Pathways,1.6747
+GTEx_v8_Artery_Aorta,unadj,Toll-like Receptor Cascades,1.6638
+GTEx_v8_Artery_Aorta,unadj,Defensins,0.6350
+GTEx_v8_Artery_Aorta,ptprc,IFN-gamma Response,7.8217
+GTEx_v8_Artery_Aorta,ptprc,IFN-alpha Response,6.0049
+GTEx_v8_Artery_Aorta,ptprc,Inflammatory Response,5.7127
+GTEx_v8_Artery_Aorta,ptprc,IL-6/JAK/STAT3 Signaling,4.9593
+GTEx_v8_Artery_Aorta,ptprc,Complement,1.1807
+GTEx_v8_Artery_Aorta,ptprc,Defense Resp. to Bacterium,5.2247
+GTEx_v8_Artery_Aorta,ptprc,Antimicrobial Humoral Resp.,4.9791
+GTEx_v8_Artery_Aorta,ptprc,Antimicrobial Peptides,2.8797
+GTEx_v8_Artery_Aorta,ptprc,Innate Immune System,-4.4323
+GTEx_v8_Artery_Aorta,ptprc,Neutrophil Degranulation,-4.8764
+GTEx_v8_Artery_Aorta,ptprc,Inflammasomes,1.1042
+GTEx_v8_Artery_Aorta,ptprc,NLR Signaling Pathways,-0.7573
+GTEx_v8_Artery_Aorta,ptprc,Toll-like Receptor Cascades,-2.9753
+GTEx_v8_Artery_Aorta,ptprc,Defensins,1.3948
+GTEx_v8_Artery_Aorta,comp,IFN-gamma Response,10.8467
+GTEx_v8_Artery_Aorta,comp,IFN-alpha Response,8.0295
+GTEx_v8_Artery_Aorta,comp,Inflammatory Response,7.7791
+GTEx_v8_Artery_Aorta,comp,IL-6/JAK/STAT3 Signaling,6.1840
+GTEx_v8_Artery_Aorta,comp,Complement,3.1512
+GTEx_v8_Artery_Aorta,comp,Defense Resp. to Bacterium,4.3389
+GTEx_v8_Artery_Aorta,comp,Antimicrobial Humoral Resp.,3.3195
+GTEx_v8_Artery_Aorta,comp,Antimicrobial Peptides,1.9773
+GTEx_v8_Artery_Aorta,comp,Innate Immune System,-0.9495
+GTEx_v8_Artery_Aorta,comp,Neutrophil Degranulation,-2.1231
+GTEx_v8_Artery_Aorta,comp,Inflammasomes,1.6640
+GTEx_v8_Artery_Aorta,comp,NLR Signaling Pathways,0.4734
+GTEx_v8_Artery_Aorta,comp,Toll-like Receptor Cascades,-1.0838
+GTEx_v8_Artery_Aorta,comp,Defensins,1.3108
+GTEx_v8_Artery_Tibial,unadj,IFN-gamma Response,13.5670
+GTEx_v8_Artery_Tibial,unadj,IFN-alpha Response,10.1299
+GTEx_v8_Artery_Tibial,unadj,Inflammatory Response,10.4321
+GTEx_v8_Artery_Tibial,unadj,IL-6/JAK/STAT3 Signaling,7.9442
+GTEx_v8_Artery_Tibial,unadj,Complement,5.4581
+GTEx_v8_Artery_Tibial,unadj,Defense Resp. to Bacterium,6.2239
+GTEx_v8_Artery_Tibial,unadj,Antimicrobial Humoral Resp.,4.5547
+GTEx_v8_Artery_Tibial,unadj,Antimicrobial Peptides,2.4794
+GTEx_v8_Artery_Tibial,unadj,Innate Immune System,4.1821
+GTEx_v8_Artery_Tibial,unadj,Neutrophil Degranulation,3.7084
+GTEx_v8_Artery_Tibial,unadj,Inflammasomes,2.5415
+GTEx_v8_Artery_Tibial,unadj,NLR Signaling Pathways,1.4323
+GTEx_v8_Artery_Tibial,unadj,Toll-like Receptor Cascades,1.2540
+GTEx_v8_Artery_Tibial,unadj,Defensins,0.6343
+GTEx_v8_Artery_Tibial,ptprc,IFN-gamma Response,7.0605
+GTEx_v8_Artery_Tibial,ptprc,IFN-alpha Response,5.7418
+GTEx_v8_Artery_Tibial,ptprc,Inflammatory Response,5.9344
+GTEx_v8_Artery_Tibial,ptprc,IL-6/JAK/STAT3 Signaling,4.5403
+GTEx_v8_Artery_Tibial,ptprc,Complement,1.2648
+GTEx_v8_Artery_Tibial,ptprc,Defense Resp. to Bacterium,5.6226
+GTEx_v8_Artery_Tibial,ptprc,Antimicrobial Humoral Resp.,5.6769
+GTEx_v8_Artery_Tibial,ptprc,Antimicrobial Peptides,3.0946
+GTEx_v8_Artery_Tibial,ptprc,Innate Immune System,-3.7579
+GTEx_v8_Artery_Tibial,ptprc,Neutrophil Degranulation,-4.0128
+GTEx_v8_Artery_Tibial,ptprc,Inflammasomes,1.3647
+GTEx_v8_Artery_Tibial,ptprc,NLR Signaling Pathways,-0.7603
+GTEx_v8_Artery_Tibial,ptprc,Toll-like Receptor Cascades,-3.0723
+GTEx_v8_Artery_Tibial,ptprc,Defensins,1.4548
+GTEx_v8_Artery_Tibial,comp,IFN-gamma Response,9.7868
+GTEx_v8_Artery_Tibial,comp,IFN-alpha Response,7.5614
+GTEx_v8_Artery_Tibial,comp,Inflammatory Response,7.6114
+GTEx_v8_Artery_Tibial,comp,IL-6/JAK/STAT3 Signaling,5.5391
+GTEx_v8_Artery_Tibial,comp,Complement,3.0517
+GTEx_v8_Artery_Tibial,comp,Defense Resp. to Bacterium,4.7978
+GTEx_v8_Artery_Tibial,comp,Antimicrobial Humoral Resp.,4.2275
+GTEx_v8_Artery_Tibial,comp,Antimicrobial Peptides,2.2670
+GTEx_v8_Artery_Tibial,comp,Innate Immune System,-0.6032
+GTEx_v8_Artery_Tibial,comp,Neutrophil Degranulation,-1.5481
+GTEx_v8_Artery_Tibial,comp,Inflammasomes,1.8796
+GTEx_v8_Artery_Tibial,comp,NLR Signaling Pathways,0.3963
+GTEx_v8_Artery_Tibial,comp,Toll-like Receptor Cascades,-1.4645
+GTEx_v8_Artery_Tibial,comp,Defensins,1.2793
+GTEx_v8_Brain_Cortex,unadj,IFN-gamma Response,13.8487
+GTEx_v8_Brain_Cortex,unadj,IFN-alpha Response,10.3193
+GTEx_v8_Brain_Cortex,unadj,Inflammatory Response,10.2861
+GTEx_v8_Brain_Cortex,unadj,IL-6/JAK/STAT3 Signaling,7.7766
+GTEx_v8_Brain_Cortex,unadj,Complement,5.4409
+GTEx_v8_Brain_Cortex,unadj,Defense Resp. to Bacterium,5.5690
+GTEx_v8_Brain_Cortex,unadj,Antimicrobial Humoral Resp.,4.0079
+GTEx_v8_Brain_Cortex,unadj,Antimicrobial Peptides,2.0645
+GTEx_v8_Brain_Cortex,unadj,Innate Immune System,3.6122
+GTEx_v8_Brain_Cortex,unadj,Neutrophil Degranulation,3.6739
+GTEx_v8_Brain_Cortex,unadj,Inflammasomes,2.6113
+GTEx_v8_Brain_Cortex,unadj,NLR Signaling Pathways,1.6255
+GTEx_v8_Brain_Cortex,unadj,Toll-like Receptor Cascades,1.0720
+GTEx_v8_Brain_Cortex,unadj,Defensins,0.3814
+GTEx_v8_Brain_Cortex,ptprc,IFN-gamma Response,6.2736
+GTEx_v8_Brain_Cortex,ptprc,IFN-alpha Response,5.2291
+GTEx_v8_Brain_Cortex,ptprc,Inflammatory Response,4.6850
+GTEx_v8_Brain_Cortex,ptprc,IL-6/JAK/STAT3 Signaling,3.3842
+GTEx_v8_Brain_Cortex,ptprc,Complement,0.4678
+GTEx_v8_Brain_Cortex,ptprc,Defense Resp. to Bacterium,4.1363
+GTEx_v8_Brain_Cortex,ptprc,Antimicrobial Humoral Resp.,4.9192
+GTEx_v8_Brain_Cortex,ptprc,Antimicrobial Peptides,2.3535
+GTEx_v8_Brain_Cortex,ptprc,Innate Immune System,-5.8655
+GTEx_v8_Brain_Cortex,ptprc,Neutrophil Degranulation,-5.5524
+GTEx_v8_Brain_Cortex,ptprc,Inflammasomes,1.0837
+GTEx_v8_Brain_Cortex,ptprc,NLR Signaling Pathways,-1.0163
+GTEx_v8_Brain_Cortex,ptprc,Toll-like Receptor Cascades,-4.0519
+GTEx_v8_Brain_Cortex,ptprc,Defensins,1.0240
+GTEx_v8_Brain_Cortex,comp,IFN-gamma Response,10.0497
+GTEx_v8_Brain_Cortex,comp,IFN-alpha Response,7.6613
+GTEx_v8_Brain_Cortex,comp,Inflammatory Response,7.3907
+GTEx_v8_Brain_Cortex,comp,IL-6/JAK/STAT3 Signaling,5.1692
+GTEx_v8_Brain_Cortex,comp,Complement,3.0092
+GTEx_v8_Brain_Cortex,comp,Defense Resp. to Bacterium,3.6682
+GTEx_v8_Brain_Cortex,comp,Antimicrobial Humoral Resp.,3.3768
+GTEx_v8_Brain_Cortex,comp,Antimicrobial Peptides,1.5560
+GTEx_v8_Brain_Cortex,comp,Innate Immune System,-1.4096
+GTEx_v8_Brain_Cortex,comp,Neutrophil Degranulation,-1.9384
+GTEx_v8_Brain_Cortex,comp,Inflammasomes,1.7739
+GTEx_v8_Brain_Cortex,comp,NLR Signaling Pathways,0.4743
+GTEx_v8_Brain_Cortex,comp,Toll-like Receptor Cascades,-1.7712
+GTEx_v8_Brain_Cortex,comp,Defensins,0.9161
+GTEx_v8_Brain_Frontal_Cortex_BA9,unadj,IFN-gamma Response,13.4964
+GTEx_v8_Brain_Frontal_Cortex_BA9,unadj,IFN-alpha Response,9.9439
+GTEx_v8_Brain_Frontal_Cortex_BA9,unadj,Inflammatory Response,9.8062
+GTEx_v8_Brain_Frontal_Cortex_BA9,unadj,IL-6/JAK/STAT3 Signaling,7.5315
+GTEx_v8_Brain_Frontal_Cortex_BA9,unadj,Complement,5.1684
+GTEx_v8_Brain_Frontal_Cortex_BA9,unadj,Defense Resp. to Bacterium,5.2194
+GTEx_v8_Brain_Frontal_Cortex_BA9,unadj,Antimicrobial Humoral Resp.,3.6132
+GTEx_v8_Brain_Frontal_Cortex_BA9,unadj,Antimicrobial Peptides,1.7887
+GTEx_v8_Brain_Frontal_Cortex_BA9,unadj,Innate Immune System,3.1976
+GTEx_v8_Brain_Frontal_Cortex_BA9,unadj,Neutrophil Degranulation,3.3674
+GTEx_v8_Brain_Frontal_Cortex_BA9,unadj,Inflammasomes,2.5044
+GTEx_v8_Brain_Frontal_Cortex_BA9,unadj,NLR Signaling Pathways,1.6107
+GTEx_v8_Brain_Frontal_Cortex_BA9,unadj,Toll-like Receptor Cascades,0.9825
+GTEx_v8_Brain_Frontal_Cortex_BA9,unadj,Defensins,0.2568
+GTEx_v8_Brain_Frontal_Cortex_BA9,ptprc,IFN-gamma Response,6.0341
+GTEx_v8_Brain_Frontal_Cortex_BA9,ptprc,IFN-alpha Response,4.8854
+GTEx_v8_Brain_Frontal_Cortex_BA9,ptprc,Inflammatory Response,4.1974
+GTEx_v8_Brain_Frontal_Cortex_BA9,ptprc,IL-6/JAK/STAT3 Signaling,3.2786
+GTEx_v8_Brain_Frontal_Cortex_BA9,ptprc,Complement,0.2537
+GTEx_v8_Brain_Frontal_Cortex_BA9,ptprc,Defense Resp. to Bacterium,3.8356
+GTEx_v8_Brain_Frontal_Cortex_BA9,ptprc,Antimicrobial Humoral Resp.,4.4676
+GTEx_v8_Brain_Frontal_Cortex_BA9,ptprc,Antimicrobial Peptides,2.0850
+GTEx_v8_Brain_Frontal_Cortex_BA9,ptprc,Innate Immune System,-6.0693
+GTEx_v8_Brain_Frontal_Cortex_BA9,ptprc,Neutrophil Degranulation,-5.6798
+GTEx_v8_Brain_Frontal_Cortex_BA9,ptprc,Inflammasomes,1.0439
+GTEx_v8_Brain_Frontal_Cortex_BA9,ptprc,NLR Signaling Pathways,-1.0049
+GTEx_v8_Brain_Frontal_Cortex_BA9,ptprc,Toll-like Receptor Cascades,-4.0103
+GTEx_v8_Brain_Frontal_Cortex_BA9,ptprc,Defensins,0.9235
+GTEx_v8_Brain_Frontal_Cortex_BA9,comp,IFN-gamma Response,9.6907
+GTEx_v8_Brain_Frontal_Cortex_BA9,comp,IFN-alpha Response,7.3042
+GTEx_v8_Brain_Frontal_Cortex_BA9,comp,Inflammatory Response,6.8081
+GTEx_v8_Brain_Frontal_Cortex_BA9,comp,IL-6/JAK/STAT3 Signaling,4.9272
+GTEx_v8_Brain_Frontal_Cortex_BA9,comp,Complement,2.6804
+GTEx_v8_Brain_Frontal_Cortex_BA9,comp,Defense Resp. to Bacterium,3.3440
+GTEx_v8_Brain_Frontal_Cortex_BA9,comp,Antimicrobial Humoral Resp.,2.9011
+GTEx_v8_Brain_Frontal_Cortex_BA9,comp,Antimicrobial Peptides,1.2682
+GTEx_v8_Brain_Frontal_Cortex_BA9,comp,Innate Immune System,-1.8163
+GTEx_v8_Brain_Frontal_Cortex_BA9,comp,Neutrophil Degranulation,-2.2475
+GTEx_v8_Brain_Frontal_Cortex_BA9,comp,Inflammasomes,1.6855
+GTEx_v8_Brain_Frontal_Cortex_BA9,comp,NLR Signaling Pathways,0.4434
+GTEx_v8_Brain_Frontal_Cortex_BA9,comp,Toll-like Receptor Cascades,-1.8251
+GTEx_v8_Brain_Frontal_Cortex_BA9,comp,Defensins,0.8255
+GTEx_v8_Brain_Hippocampus,unadj,IFN-gamma Response,13.6066
+GTEx_v8_Brain_Hippocampus,unadj,IFN-alpha Response,10.1397
+GTEx_v8_Brain_Hippocampus,unadj,Inflammatory Response,9.7441
+GTEx_v8_Brain_Hippocampus,unadj,IL-6/JAK/STAT3 Signaling,7.5666
+GTEx_v8_Brain_Hippocampus,unadj,Complement,5.1332
+GTEx_v8_Brain_Hippocampus,unadj,Defense Resp. to Bacterium,5.3130
+GTEx_v8_Brain_Hippocampus,unadj,Antimicrobial Humoral Resp.,3.7101
+GTEx_v8_Brain_Hippocampus,unadj,Antimicrobial Peptides,1.6805
+GTEx_v8_Brain_Hippocampus,unadj,Innate Immune System,3.3463
+GTEx_v8_Brain_Hippocampus,unadj,Neutrophil Degranulation,3.4815
+GTEx_v8_Brain_Hippocampus,unadj,Inflammasomes,2.4938
+GTEx_v8_Brain_Hippocampus,unadj,NLR Signaling Pathways,1.5162
+GTEx_v8_Brain_Hippocampus,unadj,Toll-like Receptor Cascades,1.0059
+GTEx_v8_Brain_Hippocampus,unadj,Defensins,0.1276
+GTEx_v8_Brain_Hippocampus,ptprc,IFN-gamma Response,6.2408
+GTEx_v8_Brain_Hippocampus,ptprc,IFN-alpha Response,5.2415
+GTEx_v8_Brain_Hippocampus,ptprc,Inflammatory Response,3.9026
+GTEx_v8_Brain_Hippocampus,ptprc,IL-6/JAK/STAT3 Signaling,3.2686
+GTEx_v8_Brain_Hippocampus,ptprc,Complement,0.1765
+GTEx_v8_Brain_Hippocampus,ptprc,Defense Resp. to Bacterium,3.6741
+GTEx_v8_Brain_Hippocampus,ptprc,Antimicrobial Humoral Resp.,4.4087
+GTEx_v8_Brain_Hippocampus,ptprc,Antimicrobial Peptides,1.6659
+GTEx_v8_Brain_Hippocampus,ptprc,Innate Immune System,-6.0444
+GTEx_v8_Brain_Hippocampus,ptprc,Neutrophil Degranulation,-5.5547
+GTEx_v8_Brain_Hippocampus,ptprc,Inflammasomes,1.0122
+GTEx_v8_Brain_Hippocampus,ptprc,NLR Signaling Pathways,-1.0418
+GTEx_v8_Brain_Hippocampus,ptprc,Toll-like Receptor Cascades,-3.9051
+GTEx_v8_Brain_Hippocampus,ptprc,Defensins,0.5965
+GTEx_v8_Brain_Hippocampus,comp,IFN-gamma Response,9.7222
+GTEx_v8_Brain_Hippocampus,comp,IFN-alpha Response,7.4658
+GTEx_v8_Brain_Hippocampus,comp,Inflammatory Response,6.5311
+GTEx_v8_Brain_Hippocampus,comp,IL-6/JAK/STAT3 Signaling,4.8385
+GTEx_v8_Brain_Hippocampus,comp,Complement,2.5503
+GTEx_v8_Brain_Hippocampus,comp,Defense Resp. to Bacterium,3.2644
+GTEx_v8_Brain_Hippocampus,comp,Antimicrobial Humoral Resp.,2.9654
+GTEx_v8_Brain_Hippocampus,comp,Antimicrobial Peptides,0.9337
+GTEx_v8_Brain_Hippocampus,comp,Innate Immune System,-1.9095
+GTEx_v8_Brain_Hippocampus,comp,Neutrophil Degranulation,-2.2863
+GTEx_v8_Brain_Hippocampus,comp,Inflammasomes,1.6551
+GTEx_v8_Brain_Hippocampus,comp,NLR Signaling Pathways,0.3526
+GTEx_v8_Brain_Hippocampus,comp,Toll-like Receptor Cascades,-1.8735
+GTEx_v8_Brain_Hippocampus,comp,Defensins,0.5878
+GTEx_v8_Heart_Left_Ventricle,unadj,IFN-gamma Response,14.1749
+GTEx_v8_Heart_Left_Ventricle,unadj,IFN-alpha Response,10.6493
+GTEx_v8_Heart_Left_Ventricle,unadj,Inflammatory Response,10.2509
+GTEx_v8_Heart_Left_Ventricle,unadj,IL-6/JAK/STAT3 Signaling,7.8644
+GTEx_v8_Heart_Left_Ventricle,unadj,Complement,5.3881
+GTEx_v8_Heart_Left_Ventricle,unadj,Defense Resp. to Bacterium,5.7757
+GTEx_v8_Heart_Left_Ventricle,unadj,Antimicrobial Humoral Resp.,4.0623
+GTEx_v8_Heart_Left_Ventricle,unadj,Antimicrobial Peptides,2.1331
+GTEx_v8_Heart_Left_Ventricle,unadj,Innate Immune System,3.8147
+GTEx_v8_Heart_Left_Ventricle,unadj,Neutrophil Degranulation,3.8382
+GTEx_v8_Heart_Left_Ventricle,unadj,Inflammasomes,2.5787
+GTEx_v8_Heart_Left_Ventricle,unadj,NLR Signaling Pathways,1.6010
+GTEx_v8_Heart_Left_Ventricle,unadj,Toll-like Receptor Cascades,1.1783
+GTEx_v8_Heart_Left_Ventricle,unadj,Defensins,0.4169
+GTEx_v8_Heart_Left_Ventricle,ptprc,IFN-gamma Response,7.3371
+GTEx_v8_Heart_Left_Ventricle,ptprc,IFN-alpha Response,6.1985
+GTEx_v8_Heart_Left_Ventricle,ptprc,Inflammatory Response,4.7861
+GTEx_v8_Heart_Left_Ventricle,ptprc,IL-6/JAK/STAT3 Signaling,3.8052
+GTEx_v8_Heart_Left_Ventricle,ptprc,Complement,0.5551
+GTEx_v8_Heart_Left_Ventricle,ptprc,Defense Resp. to Bacterium,4.5838
+GTEx_v8_Heart_Left_Ventricle,ptprc,Antimicrobial Humoral Resp.,4.9537
+GTEx_v8_Heart_Left_Ventricle,ptprc,Antimicrobial Peptides,2.4102
+GTEx_v8_Heart_Left_Ventricle,ptprc,Innate Immune System,-5.1109
+GTEx_v8_Heart_Left_Ventricle,ptprc,Neutrophil Degranulation,-4.8378
+GTEx_v8_Heart_Left_Ventricle,ptprc,Inflammasomes,1.2213
+GTEx_v8_Heart_Left_Ventricle,ptprc,NLR Signaling Pathways,-0.8756
+GTEx_v8_Heart_Left_Ventricle,ptprc,Toll-like Receptor Cascades,-3.7308
+GTEx_v8_Heart_Left_Ventricle,ptprc,Defensins,1.0284
+GTEx_v8_Heart_Left_Ventricle,comp,IFN-gamma Response,10.6789
+GTEx_v8_Heart_Left_Ventricle,comp,IFN-alpha Response,8.3078
+GTEx_v8_Heart_Left_Ventricle,comp,Inflammatory Response,7.2732
+GTEx_v8_Heart_Left_Ventricle,comp,IL-6/JAK/STAT3 Signaling,5.2897
+GTEx_v8_Heart_Left_Ventricle,comp,Complement,2.9071
+GTEx_v8_Heart_Left_Ventricle,comp,Defense Resp. to Bacterium,3.8913
+GTEx_v8_Heart_Left_Ventricle,comp,Antimicrobial Humoral Resp.,3.3228
+GTEx_v8_Heart_Left_Ventricle,comp,Antimicrobial Peptides,1.5044
+GTEx_v8_Heart_Left_Ventricle,comp,Innate Immune System,-1.0553
+GTEx_v8_Heart_Left_Ventricle,comp,Neutrophil Degranulation,-1.5833
+GTEx_v8_Heart_Left_Ventricle,comp,Inflammasomes,1.8216
+GTEx_v8_Heart_Left_Ventricle,comp,NLR Signaling Pathways,0.5334
+GTEx_v8_Heart_Left_Ventricle,comp,Toll-like Receptor Cascades,-1.6285
+GTEx_v8_Heart_Left_Ventricle,comp,Defensins,0.8628
+GTEx_v8_Kidney_Cortex,unadj,IFN-gamma Response,13.9296
+GTEx_v8_Kidney_Cortex,unadj,IFN-alpha Response,10.4014
+GTEx_v8_Kidney_Cortex,unadj,Inflammatory Response,10.1932
+GTEx_v8_Kidney_Cortex,unadj,IL-6/JAK/STAT3 Signaling,7.9714
+GTEx_v8_Kidney_Cortex,unadj,Complement,5.3462
+GTEx_v8_Kidney_Cortex,unadj,Defense Resp. to Bacterium,6.1223
+GTEx_v8_Kidney_Cortex,unadj,Antimicrobial Humoral Resp.,4.3126
+GTEx_v8_Kidney_Cortex,unadj,Antimicrobial Peptides,2.3904
+GTEx_v8_Kidney_Cortex,unadj,Innate Immune System,3.8338
+GTEx_v8_Kidney_Cortex,unadj,Neutrophil Degranulation,3.7685
+GTEx_v8_Kidney_Cortex,unadj,Inflammasomes,2.5483
+GTEx_v8_Kidney_Cortex,unadj,NLR Signaling Pathways,1.4774
+GTEx_v8_Kidney_Cortex,unadj,Toll-like Receptor Cascades,1.0781
+GTEx_v8_Kidney_Cortex,unadj,Defensins,0.6771
+GTEx_v8_Kidney_Cortex,ptprc,IFN-gamma Response,6.9806
+GTEx_v8_Kidney_Cortex,ptprc,IFN-alpha Response,5.7916
+GTEx_v8_Kidney_Cortex,ptprc,Inflammatory Response,4.8963
+GTEx_v8_Kidney_Cortex,ptprc,IL-6/JAK/STAT3 Signaling,4.0805
+GTEx_v8_Kidney_Cortex,ptprc,Complement,0.6655
+GTEx_v8_Kidney_Cortex,ptprc,Defense Resp. to Bacterium,4.8509
+GTEx_v8_Kidney_Cortex,ptprc,Antimicrobial Humoral Resp.,5.0586
+GTEx_v8_Kidney_Cortex,ptprc,Antimicrobial Peptides,2.5611
+GTEx_v8_Kidney_Cortex,ptprc,Innate Immune System,-4.7145
+GTEx_v8_Kidney_Cortex,ptprc,Neutrophil Degranulation,-4.5969
+GTEx_v8_Kidney_Cortex,ptprc,Inflammasomes,1.2583
+GTEx_v8_Kidney_Cortex,ptprc,NLR Signaling Pathways,-0.8859
+GTEx_v8_Kidney_Cortex,ptprc,Toll-like Receptor Cascades,-3.5995
+GTEx_v8_Kidney_Cortex,ptprc,Defensins,1.2984
+GTEx_v8_Kidney_Cortex,comp,IFN-gamma Response,10.3568
+GTEx_v8_Kidney_Cortex,comp,IFN-alpha Response,7.9644
+GTEx_v8_Kidney_Cortex,comp,Inflammatory Response,7.3582
+GTEx_v8_Kidney_Cortex,comp,IL-6/JAK/STAT3 Signaling,5.5568
+GTEx_v8_Kidney_Cortex,comp,Complement,2.9214
+GTEx_v8_Kidney_Cortex,comp,Defense Resp. to Bacterium,4.3411
+GTEx_v8_Kidney_Cortex,comp,Antimicrobial Humoral Resp.,3.6036
+GTEx_v8_Kidney_Cortex,comp,Antimicrobial Peptides,1.7745
+GTEx_v8_Kidney_Cortex,comp,Innate Immune System,-0.7679
+GTEx_v8_Kidney_Cortex,comp,Neutrophil Degranulation,-1.4205
+GTEx_v8_Kidney_Cortex,comp,Inflammasomes,1.8489
+GTEx_v8_Kidney_Cortex,comp,NLR Signaling Pathways,0.4520
+GTEx_v8_Kidney_Cortex,comp,Toll-like Receptor Cascades,-1.5795
+GTEx_v8_Kidney_Cortex,comp,Defensins,1.1706
+GTEx_v8_Liver,unadj,IFN-gamma Response,14.6665
+GTEx_v8_Liver,unadj,IFN-alpha Response,10.7616
+GTEx_v8_Liver,unadj,Inflammatory Response,11.0388
+GTEx_v8_Liver,unadj,IL-6/JAK/STAT3 Signaling,8.5649
+GTEx_v8_Liver,unadj,Complement,6.1391
+GTEx_v8_Liver,unadj,Defense Resp. to Bacterium,6.6364
+GTEx_v8_Liver,unadj,Antimicrobial Humoral Resp.,4.6770
+GTEx_v8_Liver,unadj,Antimicrobial Peptides,2.7815
+GTEx_v8_Liver,unadj,Innate Immune System,5.2180
+GTEx_v8_Liver,unadj,Neutrophil Degranulation,4.9176
+GTEx_v8_Liver,unadj,Inflammasomes,2.8723
+GTEx_v8_Liver,unadj,NLR Signaling Pathways,1.9124
+GTEx_v8_Liver,unadj,Toll-like Receptor Cascades,1.6565
+GTEx_v8_Liver,unadj,Defensins,0.8118
+GTEx_v8_Liver,ptprc,IFN-gamma Response,7.6928
+GTEx_v8_Liver,ptprc,IFN-alpha Response,6.0589
+GTEx_v8_Liver,ptprc,Inflammatory Response,5.8671
+GTEx_v8_Liver,ptprc,IL-6/JAK/STAT3 Signaling,4.6860
+GTEx_v8_Liver,ptprc,Complement,1.4426
+GTEx_v8_Liver,ptprc,Defense Resp. to Bacterium,5.5740
+GTEx_v8_Liver,ptprc,Antimicrobial Humoral Resp.,5.6325
+GTEx_v8_Liver,ptprc,Antimicrobial Peptides,3.1401
+GTEx_v8_Liver,ptprc,Innate Immune System,-3.5943
+GTEx_v8_Liver,ptprc,Neutrophil Degranulation,-3.5846
+GTEx_v8_Liver,ptprc,Inflammasomes,1.4360
+GTEx_v8_Liver,ptprc,NLR Signaling Pathways,-0.6345
+GTEx_v8_Liver,ptprc,Toll-like Receptor Cascades,-3.2340
+GTEx_v8_Liver,ptprc,Defensins,1.5513
+GTEx_v8_Liver,comp,IFN-gamma Response,10.7925
+GTEx_v8_Liver,comp,IFN-alpha Response,8.0943
+GTEx_v8_Liver,comp,Inflammatory Response,8.0037
+GTEx_v8_Liver,comp,IL-6/JAK/STAT3 Signaling,5.8855
+GTEx_v8_Liver,comp,Complement,3.4577
+GTEx_v8_Liver,comp,Defense Resp. to Bacterium,4.7724
+GTEx_v8_Liver,comp,Antimicrobial Humoral Resp.,3.9365
+GTEx_v8_Liver,comp,Antimicrobial Peptides,2.2038
+GTEx_v8_Liver,comp,Innate Immune System,-0.2793
+GTEx_v8_Liver,comp,Neutrophil Degranulation,-1.0001
+GTEx_v8_Liver,comp,Inflammasomes,1.9232
+GTEx_v8_Liver,comp,NLR Signaling Pathways,0.5338
+GTEx_v8_Liver,comp,Toll-like Receptor Cascades,-1.5325
+GTEx_v8_Liver,comp,Defensins,1.4563
+GTEx_v8_Lung,unadj,IFN-gamma Response,14.1262
+GTEx_v8_Lung,unadj,IFN-alpha Response,10.4972
+GTEx_v8_Lung,unadj,Inflammatory Response,10.7657
+GTEx_v8_Lung,unadj,IL-6/JAK/STAT3 Signaling,8.2348
+GTEx_v8_Lung,unadj,Complement,5.5642
+GTEx_v8_Lung,unadj,Defense Resp. to Bacterium,6.3368
+GTEx_v8_Lung,unadj,Antimicrobial Humoral Resp.,4.5561
+GTEx_v8_Lung,unadj,Antimicrobial Peptides,2.3018
+GTEx_v8_Lung,unadj,Innate Immune System,4.4055
+GTEx_v8_Lung,unadj,Neutrophil Degranulation,4.3550
+GTEx_v8_Lung,unadj,Inflammasomes,2.6086
+GTEx_v8_Lung,unadj,NLR Signaling Pathways,1.4551
+GTEx_v8_Lung,unadj,Toll-like Receptor Cascades,1.2228
+GTEx_v8_Lung,unadj,Defensins,0.5179
+GTEx_v8_Lung,ptprc,IFN-gamma Response,7.3690
+GTEx_v8_Lung,ptprc,IFN-alpha Response,5.8959
+GTEx_v8_Lung,ptprc,Inflammatory Response,5.9991
+GTEx_v8_Lung,ptprc,IL-6/JAK/STAT3 Signaling,4.5222
+GTEx_v8_Lung,ptprc,Complement,1.0894
+GTEx_v8_Lung,ptprc,Defense Resp. to Bacterium,5.2731
+GTEx_v8_Lung,ptprc,Antimicrobial Humoral Resp.,5.5854
+GTEx_v8_Lung,ptprc,Antimicrobial Peptides,2.8020
+GTEx_v8_Lung,ptprc,Innate Immune System,-3.9942
+GTEx_v8_Lung,ptprc,Neutrophil Degranulation,-3.8876
+GTEx_v8_Lung,ptprc,Inflammasomes,1.2480
+GTEx_v8_Lung,ptprc,NLR Signaling Pathways,-0.8898
+GTEx_v8_Lung,ptprc,Toll-like Receptor Cascades,-3.4024
+GTEx_v8_Lung,ptprc,Defensins,1.3721
+GTEx_v8_Lung,comp,IFN-gamma Response,10.4271
+GTEx_v8_Lung,comp,IFN-alpha Response,7.9584
+GTEx_v8_Lung,comp,Inflammatory Response,8.1574
+GTEx_v8_Lung,comp,IL-6/JAK/STAT3 Signaling,5.8778
+GTEx_v8_Lung,comp,Complement,3.2376
+GTEx_v8_Lung,comp,Defense Resp. to Bacterium,4.5918
+GTEx_v8_Lung,comp,Antimicrobial Humoral Resp.,3.9308
+GTEx_v8_Lung,comp,Antimicrobial Peptides,1.9221
+GTEx_v8_Lung,comp,Innate Immune System,-0.3147
+GTEx_v8_Lung,comp,Neutrophil Degranulation,-0.9305
+GTEx_v8_Lung,comp,Inflammasomes,1.8163
+GTEx_v8_Lung,comp,NLR Signaling Pathways,0.2805
+GTEx_v8_Lung,comp,Toll-like Receptor Cascades,-1.5432
+GTEx_v8_Lung,comp,Defensins,1.2868
+GTEx_v8_Muscle_Skeletal,unadj,IFN-gamma Response,13.6873
+GTEx_v8_Muscle_Skeletal,unadj,IFN-alpha Response,10.0587
+GTEx_v8_Muscle_Skeletal,unadj,Inflammatory Response,10.4560
+GTEx_v8_Muscle_Skeletal,unadj,IL-6/JAK/STAT3 Signaling,8.0764
+GTEx_v8_Muscle_Skeletal,unadj,Complement,5.4500
+GTEx_v8_Muscle_Skeletal,unadj,Defense Resp. to Bacterium,6.3352
+GTEx_v8_Muscle_Skeletal,unadj,Antimicrobial Humoral Resp.,4.7211
+GTEx_v8_Muscle_Skeletal,unadj,Antimicrobial Peptides,2.6767
+GTEx_v8_Muscle_Skeletal,unadj,Innate Immune System,3.8283
+GTEx_v8_Muscle_Skeletal,unadj,Neutrophil Degranulation,3.4384
+GTEx_v8_Muscle_Skeletal,unadj,Inflammasomes,2.5908
+GTEx_v8_Muscle_Skeletal,unadj,NLR Signaling Pathways,1.5649
+GTEx_v8_Muscle_Skeletal,unadj,Toll-like Receptor Cascades,1.2761
+GTEx_v8_Muscle_Skeletal,unadj,Defensins,0.8358
+GTEx_v8_Muscle_Skeletal,ptprc,IFN-gamma Response,6.2808
+GTEx_v8_Muscle_Skeletal,ptprc,IFN-alpha Response,5.2030
+GTEx_v8_Muscle_Skeletal,ptprc,Inflammatory Response,4.9469
+GTEx_v8_Muscle_Skeletal,ptprc,IL-6/JAK/STAT3 Signaling,4.0293
+GTEx_v8_Muscle_Skeletal,ptprc,Complement,0.5866
+GTEx_v8_Muscle_Skeletal,ptprc,Defense Resp. to Bacterium,5.0019
+GTEx_v8_Muscle_Skeletal,ptprc,Antimicrobial Humoral Resp.,5.5288
+GTEx_v8_Muscle_Skeletal,ptprc,Antimicrobial Peptides,2.9334
+GTEx_v8_Muscle_Skeletal,ptprc,Innate Immune System,-4.9622
+GTEx_v8_Muscle_Skeletal,ptprc,Neutrophil Degranulation,-4.9991
+GTEx_v8_Muscle_Skeletal,ptprc,Inflammasomes,1.1908
+GTEx_v8_Muscle_Skeletal,ptprc,NLR Signaling Pathways,-0.9849
+GTEx_v8_Muscle_Skeletal,ptprc,Toll-like Receptor Cascades,-3.6532
+GTEx_v8_Muscle_Skeletal,ptprc,Defensins,1.4121
+GTEx_v8_Muscle_Skeletal,comp,IFN-gamma Response,9.5029
+GTEx_v8_Muscle_Skeletal,comp,IFN-alpha Response,7.2700
+GTEx_v8_Muscle_Skeletal,comp,Inflammatory Response,7.1940
+GTEx_v8_Muscle_Skeletal,comp,IL-6/JAK/STAT3 Signaling,5.3313
+GTEx_v8_Muscle_Skeletal,comp,Complement,2.7802
+GTEx_v8_Muscle_Skeletal,comp,Defense Resp. to Bacterium,4.3768
+GTEx_v8_Muscle_Skeletal,comp,Antimicrobial Humoral Resp.,4.0417
+GTEx_v8_Muscle_Skeletal,comp,Antimicrobial Peptides,2.1727
+GTEx_v8_Muscle_Skeletal,comp,Innate Immune System,-1.3303
+GTEx_v8_Muscle_Skeletal,comp,Neutrophil Degranulation,-2.2582
+GTEx_v8_Muscle_Skeletal,comp,Inflammasomes,1.8245
+GTEx_v8_Muscle_Skeletal,comp,NLR Signaling Pathways,0.3605
+GTEx_v8_Muscle_Skeletal,comp,Toll-like Receptor Cascades,-1.7016
+GTEx_v8_Muscle_Skeletal,comp,Defensins,1.4009
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,unadj,IFN-gamma Response,13.8321
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,unadj,IFN-alpha Response,10.2881
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,unadj,Inflammatory Response,10.6346
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,unadj,IL-6/JAK/STAT3 Signaling,8.2622
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,unadj,Complement,5.8044
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,unadj,Defense Resp. to Bacterium,6.5876
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,unadj,Antimicrobial Humoral Resp.,4.6240
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,unadj,Antimicrobial Peptides,2.6971
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,unadj,Innate Immune System,4.3869
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,unadj,Neutrophil Degranulation,4.3382
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,unadj,Inflammasomes,2.6101
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,unadj,NLR Signaling Pathways,1.4084
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,unadj,Toll-like Receptor Cascades,1.1817
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,unadj,Defensins,0.7731
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,ptprc,IFN-gamma Response,6.5295
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,ptprc,IFN-alpha Response,5.3026
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,ptprc,Inflammatory Response,5.3284
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,ptprc,IL-6/JAK/STAT3 Signaling,4.2845
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,ptprc,Complement,1.2211
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,ptprc,Defense Resp. to Bacterium,5.3217
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,ptprc,Antimicrobial Humoral Resp.,5.4062
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,ptprc,Antimicrobial Peptides,3.0221
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,ptprc,Innate Immune System,-4.1509
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,ptprc,Neutrophil Degranulation,-3.9431
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,ptprc,Inflammasomes,1.1547
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,ptprc,NLR Signaling Pathways,-1.1466
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,ptprc,Toll-like Receptor Cascades,-3.5656
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,ptprc,Defensins,1.4703
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,comp,IFN-gamma Response,9.7963
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,comp,IFN-alpha Response,7.5234
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,comp,Inflammatory Response,7.5228
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,comp,IL-6/JAK/STAT3 Signaling,5.6514
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,comp,Complement,3.2981
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,comp,Defense Resp. to Bacterium,4.7862
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,comp,Antimicrobial Humoral Resp.,3.8929
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,comp,Antimicrobial Peptides,2.1811
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,comp,Innate Immune System,-0.5915
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,comp,Neutrophil Degranulation,-1.1664
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,comp,Inflammasomes,1.7963
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,comp,NLR Signaling Pathways,0.1691
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,comp,Toll-like Receptor Cascades,-1.7108
+GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic,comp,Defensins,1.2987
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,unadj,IFN-gamma Response,13.5723
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,unadj,IFN-alpha Response,9.9968
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,unadj,Inflammatory Response,10.4813
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,unadj,IL-6/JAK/STAT3 Signaling,8.0914
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,unadj,Complement,5.5735
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,unadj,Defense Resp. to Bacterium,6.4831
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,unadj,Antimicrobial Humoral Resp.,4.7038
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,unadj,Antimicrobial Peptides,2.6004
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,unadj,Innate Immune System,3.9853
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,unadj,Neutrophil Degranulation,3.7387
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,unadj,Inflammasomes,2.6262
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,unadj,NLR Signaling Pathways,1.4762
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,unadj,Toll-like Receptor Cascades,1.1421
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,unadj,Defensins,0.7942
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,ptprc,IFN-gamma Response,5.9721
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,ptprc,IFN-alpha Response,4.9357
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,ptprc,Inflammatory Response,4.7619
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,ptprc,IL-6/JAK/STAT3 Signaling,3.9138
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,ptprc,Complement,0.8028
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,ptprc,Defense Resp. to Bacterium,4.9829
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,ptprc,Antimicrobial Humoral Resp.,5.2759
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,ptprc,Antimicrobial Peptides,2.7109
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,ptprc,Innate Immune System,-4.9687
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,ptprc,Neutrophil Degranulation,-4.9237
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,ptprc,Inflammasomes,1.1460
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,ptprc,NLR Signaling Pathways,-1.0549
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,ptprc,Toll-like Receptor Cascades,-3.6699
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,ptprc,Defensins,1.4368
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,comp,IFN-gamma Response,9.5185
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,comp,IFN-alpha Response,7.2458
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,comp,Inflammatory Response,7.3020
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,comp,IL-6/JAK/STAT3 Signaling,5.4143
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,comp,Complement,3.0300
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,comp,Defense Resp. to Bacterium,4.6244
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,comp,Antimicrobial Humoral Resp.,4.0287
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,comp,Antimicrobial Peptides,2.1213
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,comp,Innate Immune System,-1.0534
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,comp,Neutrophil Degranulation,-1.8549
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,comp,Inflammasomes,1.8207
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,comp,NLR Signaling Pathways,0.2953
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,comp,Toll-like Receptor Cascades,-1.7312
+GTEx_v8_Skin_Sun_Exposed_Lower_leg,comp,Defensins,1.3606

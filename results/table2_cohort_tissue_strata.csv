@@ -1,0 +1,337 @@
+stratum,family,pathway,n_genes,unadj_z,ptprc_z,comp_z,ptprc_atten_pct,comp_atten_pct
+solid28,A_Interferon_Inflammation,IFN-gamma Response,198,13.8897,7.0984,10.2310,48.8943,26.3414
+solid28,A_Interferon_Inflammation,IFN-alpha Response,95,10.3202,5.8135,7.8376,43.6685,24.0556
+solid28,A_Interferon_Inflammation,Inflammatory Response,199,10.4108,5.3257,7.5432,48.8438,27.5441
+solid28,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,87,8.0191,4.2305,5.5462,47.2446,30.8373
+solid28,B_Complement_Antimicrobial,Complement,200,5.5619,1.1179,3.1920,79.9005,42.6102
+solid28,B_Complement_Antimicrobial,Defense Resp. to Bacterium,165,6.2724,5.0636,4.4885,19.2716,28.4403
+solid28,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,88,4.5675,5.4705,3.9858,-19.7719,12.7346
+solid28,B_Complement_Antimicrobial,Antimicrobial Peptides,55,2.6232,2.4409,1.7355,6.9486,33.8409
+solid28,C_Myeloid_Sensing_Split,Innate Immune System,962,4.1391,-4.5260,-0.8088,209.3471,119.5396
+solid28,C_Myeloid_Sensing_Split,Neutrophil Degranulation,453,3.9251,-4.1999,-1.3788,207.0019,135.1292
+solid28,C_Myeloid_Sensing_Split,Inflammasomes,21,2.5879,1.2564,1.8279,51.4506,29.3658
+solid28,C_Myeloid_Sensing_Split,NLR Signaling Pathways,53,1.5912,-0.7660,0.4828,148.1380,69.6606
+solid28,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,159,1.2397,-3.3192,-1.4882,367.7494,220.0486
+solid28,C_Myeloid_Sensing_Split,Defensins,18,1.1956,1.3476,1.4114,-12.7145,-18.0472
+geo_solid15,A_Interferon_Inflammation,IFN-gamma Response,197,13.7324,4.2283,7.6362,69.2090,44.3927
+geo_solid15,A_Interferon_Inflammation,IFN-alpha Response,95,8.9019,0.3338,2.9972,96.2503,66.3305
+geo_solid15,A_Interferon_Inflammation,Inflammatory Response,199,11.0237,4.1698,6.1978,62.1743,43.7773
+geo_solid15,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,87,8.9686,3.9238,5.9670,56.2501,33.4678
+geo_solid15,B_Complement_Antimicrobial,Complement,200,6.5147,0.4707,2.8629,92.7750,56.0545
+geo_solid15,B_Complement_Antimicrobial,Defense Resp. to Bacterium,169,6.1445,4.1794,3.6735,31.9824,40.2160
+geo_solid15,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,87,3.3497,2.6229,1.4436,21.6979,56.9030
+geo_solid15,B_Complement_Antimicrobial,Antimicrobial Peptides,66,2.4404,2.4976,1.9729,-2.3439,19.1557
+geo_solid15,C_Myeloid_Sensing_Split,Innate Immune System,983,6.9749,-3.5644,-0.0713,151.1033,101.0223
+geo_solid15,C_Myeloid_Sensing_Split,Neutrophil Degranulation,453,6.1106,-4.2005,-1.7679,168.7403,128.9317
+geo_solid15,C_Myeloid_Sensing_Split,Inflammasomes,21,3.2152,0.7638,1.6765,76.2431,47.8573
+geo_solid15,C_Myeloid_Sensing_Split,NLR Signaling Pathways,53,2.0467,-1.1547,0.2378,156.4164,88.3811
+geo_solid15,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,160,2.4433,-3.0718,-0.9719,225.7249,139.7781
+geo_solid15,C_Myeloid_Sensing_Split,Defensins,24,0.7607,1.2270,1.1684,-61.2876,-53.5951
+gtex_solid13,A_Interferon_Inflammation,IFN-gamma Response,194,11.1895,6.4704,8.8857,42.1742,20.5888
+gtex_solid13,A_Interferon_Inflammation,IFN-alpha Response,94,8.9243,6.3386,7.8016,28.9733,12.5804
+gtex_solid13,A_Interferon_Inflammation,Inflammatory Response,181,8.3625,3.7909,6.1568,54.6678,26.3759
+gtex_solid13,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,80,6.0813,2.8144,4.0619,53.7199,33.2074
+gtex_solid13,B_Complement_Antimicrobial,Complement,180,4.0053,0.2624,2.2379,93.4493,44.1265
+gtex_solid13,B_Complement_Antimicrobial,Defense Resp. to Bacterium,121,6.3642,3.6853,4.1780,42.0930,34.3509
+gtex_solid13,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,63,5.3429,5.0137,4.1459,6.1602,22.4036
+gtex_solid13,B_Complement_Antimicrobial,Antimicrobial Peptides,36,2.4699,0.7265,0.8460,70.5843,65.7495
+gtex_solid13,C_Myeloid_Sensing_Split,Innate Immune System,863,1.0051,-6.0803,-2.6927,704.9372,367.9043
+gtex_solid13,C_Myeloid_Sensing_Split,Neutrophil Degranulation,421,1.6058,-4.5093,-1.8574,380.8174,215.6676
+gtex_solid13,C_Myeloid_Sensing_Split,Inflammasomes,20,1.4798,0.7512,1.0627,49.2332,28.1859
+gtex_solid13,C_Myeloid_Sensing_Split,NLR Signaling Pathways,51,1.0716,-0.5861,0.2182,154.6961,79.6375
+gtex_solid13,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,154,-0.0248,-3.1918,-1.8488,-12761.6580,-7349.6550
+gtex_solid13,C_Myeloid_Sensing_Split,Defensins,10,1.8958,0.7386,1.6110,61.0386,15.0220
+geo_microarray12,A_Interferon_Inflammation,IFN-gamma Response,196,12.5467,5.6936,9.2557,54.6203,26.2300
+geo_microarray12,A_Interferon_Inflammation,IFN-alpha Response,93,8.0281,2.1399,5.1332,73.3454,36.0594
+geo_microarray12,A_Interferon_Inflammation,Inflammatory Response,199,11.1036,6.7300,8.9936,39.3895,19.0030
+geo_microarray12,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,87,9.4711,6.2722,7.5540,33.7756,20.2418
+geo_microarray12,B_Complement_Antimicrobial,Complement,197,6.9321,2.1669,4.3707,68.7409,36.9498
+geo_microarray12,B_Complement_Antimicrobial,Defense Resp. to Bacterium,169,6.3110,5.6700,4.1720,10.1564,33.8928
+geo_microarray12,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,87,3.5402,4.2037,2.4295,-18.7407,31.3744
+geo_microarray12,B_Complement_Antimicrobial,Antimicrobial Peptides,66,3.0269,3.7581,2.7007,-24.1576,10.7772
+geo_microarray12,C_Myeloid_Sensing_Split,Innate Immune System,966,6.7182,-0.5859,1.7063,108.7205,74.6022
+geo_microarray12,C_Myeloid_Sensing_Split,Neutrophil Degranulation,443,5.9542,-1.2807,-0.3951,121.5092,106.6351
+geo_microarray12,C_Myeloid_Sensing_Split,Inflammasomes,21,2.9837,1.4455,1.7006,51.5516,43.0028
+geo_microarray12,C_Myeloid_Sensing_Split,NLR Signaling Pathways,51,2.3600,-0.2691,0.9646,111.4008,59.1278
+geo_microarray12,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,158,2.4386,-1.5221,0.0455,162.4170,98.1352
+geo_microarray12,C_Myeloid_Sensing_Split,Defensins,24,0.6660,1.8520,1.0836,-178.0697,-62.7063
+geo_rnaseq5,A_Interferon_Inflammation,IFN-gamma Response,192,8.9006,1.5150,1.0741,82.9785,87.9325
+geo_rnaseq5,A_Interferon_Inflammation,IFN-alpha Response,94,5.5661,-1.4951,-2.3968,126.8605,143.0599
+geo_rnaseq5,A_Interferon_Inflammation,Inflammatory Response,177,5.2562,-0.1429,-0.2422,102.7188,104.6082
+geo_rnaseq5,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,76,2.7924,-1.2954,-1.2508,146.3913,144.7948
+geo_rnaseq5,B_Complement_Antimicrobial,Complement,179,4.1239,-0.0105,1.1895,100.2551,71.1556
+geo_rnaseq5,B_Complement_Antimicrobial,Defense Resp. to Bacterium,99,3.1719,0.7045,0.8428,77.7894,73.4297
+geo_rnaseq5,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,36,2.5125,-0.2364,-0.3129,109.4097,112.4527
+geo_rnaseq5,B_Complement_Antimicrobial,Antimicrobial Peptides,22,1.7119,-0.4484,-0.1346,126.1918,107.8605
+geo_rnaseq5,C_Myeloid_Sensing_Split,Innate Immune System,830,6.6672,-4.3018,-1.1649,164.5223,117.4721
+geo_rnaseq5,C_Myeloid_Sensing_Split,Neutrophil Degranulation,402,5.3004,-3.8538,-0.4837,172.7082,109.1259
+geo_rnaseq5,C_Myeloid_Sensing_Split,Inflammasomes,21,2.0526,0.8623,0.9474,57.9897,53.8448
+geo_rnaseq5,C_Myeloid_Sensing_Split,NLR Signaling Pathways,52,1.5674,-1.1605,-1.1871,174.0450,175.7406
+geo_rnaseq5,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,151,1.6772,-3.6864,-3.5392,319.7947,311.0175
+geo_rnaseq5,C_Myeloid_Sensing_Split,Defensins,5,1.5214,0.1689,0.0304,88.8985,98.0027
+gtex14,A_Interferon_Inflammation,IFN-gamma Response,194,10.7383,6.3822,9.2719,40.5663,13.6561
+gtex14,A_Interferon_Inflammation,IFN-alpha Response,94,8.4720,5.9615,7.7351,29.6329,8.6983
+gtex14,A_Interferon_Inflammation,Inflammatory Response,182,8.2808,4.1676,6.8216,49.6718,17.6214
+gtex14,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,81,5.7734,2.8000,4.4764,51.5019,22.4646
+gtex14,B_Complement_Antimicrobial,Complement,182,4.0131,0.6545,2.9847,83.6901,25.6270
+gtex14,B_Complement_Antimicrobial,Defense Resp. to Bacterium,124,5.8252,3.3290,4.1566,42.8525,28.6445
+gtex14,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,66,5.2607,4.9905,4.2365,5.1362,19.4690
+gtex14,B_Complement_Antimicrobial,Antimicrobial Peptides,37,2.3312,0.6833,0.8727,70.6884,62.5639
+gtex14,C_Myeloid_Sensing_Split,Innate Immune System,881,-0.2470,-6.9332,-1.9692,-2706.8811,-697.2346
+gtex14,C_Myeloid_Sensing_Split,Neutrophil Degranulation,430,0.0617,-5.6956,-1.3701,9326.7319,2319.5682
+gtex14,C_Myeloid_Sensing_Split,Inflammasomes,21,1.6563,1.0423,1.5208,37.0664,8.1755
+gtex14,C_Myeloid_Sensing_Split,NLR Signaling Pathways,52,0.9912,-0.4555,0.6664,145.9596,32.7713
+gtex14,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,156,-0.6884,-3.8124,-1.8767,-453.8418,-172.6313
+gtex14,C_Myeloid_Sensing_Split,Defensins,11,1.7645,0.7134,1.4875,59.5665,15.6961
+matched_solid_GEO,A_Interferon_Inflammation,IFN-gamma Response,197,11.7034,3.3453,6.5018,71.4161,44.4452
+matched_solid_GEO,A_Interferon_Inflammation,IFN-alpha Response,94,6.9747,-0.0011,2.3015,100.0157,67.0024
+matched_solid_GEO,A_Interferon_Inflammation,Inflammatory Response,199,9.8324,3.9854,6.0675,59.4666,38.2912
+matched_solid_GEO,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,87,7.9360,3.4960,5.5325,55.9481,30.2856
+matched_solid_GEO,B_Complement_Antimicrobial,Complement,199,5.4053,0.0781,2.2293,98.5545,58.7580
+matched_solid_GEO,B_Complement_Antimicrobial,Defense Resp. to Bacterium,169,5.4104,3.6550,3.5035,32.4442,35.2441
+matched_solid_GEO,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,87,2.6572,2.5118,1.7415,5.4719,34.4613
+matched_solid_GEO,B_Complement_Antimicrobial,Antimicrobial Peptides,66,1.8447,2.2367,2.1373,-21.2521,-15.8671
+matched_solid_GEO,C_Myeloid_Sensing_Split,Innate Immune System,975,3.7418,-4.0975,-1.0812,209.5056,128.8943
+matched_solid_GEO,C_Myeloid_Sensing_Split,Neutrophil Degranulation,448,3.1580,-4.4610,-2.4555,241.2615,177.7574
+matched_solid_GEO,C_Myeloid_Sensing_Split,Inflammasomes,21,2.5270,0.6340,1.4761,74.9105,41.5872
+matched_solid_GEO,C_Myeloid_Sensing_Split,NLR Signaling Pathways,52,1.1481,-1.4619,-0.3763,227.3300,132.7762
+matched_solid_GEO,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,158,0.7805,-3.7487,-1.9764,580.2700,353.2062
+matched_solid_GEO,C_Myeloid_Sensing_Split,Defensins,24,0.2680,1.1197,1.2055,-317.7749,-349.8128
+matched_solid_GTEx,A_Interferon_Inflammation,IFN-gamma Response,193,11.5661,8.7901,9.8263,24.0011,15.0425
+matched_solid_GTEx,A_Interferon_Inflammation,IFN-alpha Response,94,9.3442,7.6335,8.4109,18.3079,9.9881
+matched_solid_GTEx,A_Interferon_Inflammation,Inflammatory Response,172,8.2316,5.4950,6.5281,33.2447,20.6938
+matched_solid_GTEx,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,77,6.4014,4.7212,5.1351,26.2484,19.7816
+matched_solid_GTEx,B_Complement_Antimicrobial,Complement,174,3.6468,1.2955,2.2126,64.4749,39.3271
+matched_solid_GTEx,B_Complement_Antimicrobial,Defense Resp. to Bacterium,117,6.4344,4.9359,4.8989,23.2882,23.8638
+matched_solid_GTEx,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,58,4.6701,4.5651,3.6892,2.2495,21.0036
+matched_solid_GTEx,B_Complement_Antimicrobial,Antimicrobial Peptides,34,2.3783,1.1036,1.2585,53.5967,47.0856
+matched_solid_GTEx,C_Myeloid_Sensing_Split,Innate Immune System,840,1.0313,-3.6558,-1.5674,454.4646,251.9805
+matched_solid_GTEx,C_Myeloid_Sensing_Split,Neutrophil Degranulation,409,0.9040,-3.3069,-1.5893,465.8225,275.8157
+matched_solid_GTEx,C_Myeloid_Sensing_Split,Inflammasomes,19,1.1090,0.7772,0.8751,29.9210,21.0886
+matched_solid_GTEx,C_Myeloid_Sensing_Split,NLR Signaling Pathways,50,0.8327,-0.1226,0.2937,114.7246,64.7301
+matched_solid_GTEx,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,152,0.5599,-1.2628,-0.6418,325.5322,214.6243
+matched_solid_GTEx,C_Myeloid_Sensing_Split,Defensins,10,1.9547,1.0959,1.8677,43.9367,4.4506
+matched_GEO_Skin,A_Interferon_Inflammation,IFN-gamma Response,198,6.1173,2.0040,5.9723,67.2411,2.3705
+matched_GEO_Skin,A_Interferon_Inflammation,IFN-alpha Response,95,3.7692,0.1698,3.3027,95.4964,12.3769
+matched_GEO_Skin,A_Interferon_Inflammation,Inflammatory Response,199,6.1102,3.7923,5.9900,37.9347,1.9660
+matched_GEO_Skin,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,87,5.4256,3.6395,5.4457,32.9188,-0.3715
+matched_GEO_Skin,B_Complement_Antimicrobial,Complement,200,2.6168,0.6487,2.5445,75.2118,2.7626
+matched_GEO_Skin,B_Complement_Antimicrobial,Defense Resp. to Bacterium,177,0.3614,1.5226,0.3757,-321.3211,-3.9565
+matched_GEO_Skin,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,89,-0.0546,1.9568,0.2352,3681.7348,530.4293
+matched_GEO_Skin,B_Complement_Antimicrobial,Antimicrobial Peptides,69,0.6478,1.2266,0.7451,-89.3512,-15.0194
+matched_GEO_Skin,C_Myeloid_Sensing_Split,Innate Immune System,993,0.1997,-3.7848,0.1261,1995.0778,36.8401
+matched_GEO_Skin,C_Myeloid_Sensing_Split,Neutrophil Degranulation,457,-2.1574,-5.2786,-2.3424,-144.6766,-8.5769
+matched_GEO_Skin,C_Myeloid_Sensing_Split,Inflammasomes,21,-0.1196,-1.1240,0.1913,-840.1332,260.0105
+matched_GEO_Skin,C_Myeloid_Sensing_Split,NLR Signaling Pathways,52,0.5704,-1.0281,0.9089,280.2385,-59.3521
+matched_GEO_Skin,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,160,0.9189,-1.5765,0.7833,271.5611,14.7554
+matched_GEO_Skin,C_Myeloid_Sensing_Split,Defensins,25,-0.4875,0.3578,-0.3618,173.3894,25.7954
+matched_GTEx_Skin,A_Interferon_Inflammation,IFN-gamma Response,191,8.4680,7.3273,8.4956,13.4715,-0.3250
+matched_GTEx_Skin,A_Interferon_Inflammation,IFN-alpha Response,94,6.8085,6.3841,6.9077,6.2335,-1.4577
+matched_GTEx_Skin,A_Interferon_Inflammation,Inflammatory Response,177,2.9519,1.1967,2.3566,59.4594,20.1674
+matched_GTEx_Skin,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,76,2.4471,1.3357,2.3257,45.4171,4.9618
+matched_GTEx_Skin,B_Complement_Antimicrobial,Complement,178,0.1544,-1.0988,-0.0465,811.4945,130.1262
+matched_GTEx_Skin,B_Complement_Antimicrobial,Defense Resp. to Bacterium,131,-0.4825,-0.4993,-1.2944,-3.4830,-168.2646
+matched_GTEx_Skin,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,63,-0.2433,1.1309,-0.5234,564.7576,-115.0914
+matched_GTEx_Skin,B_Complement_Antimicrobial,Antimicrobial Peptides,38,-1.1010,-1.0770,-1.7470,2.1838,-58.6700
+matched_GTEx_Skin,C_Myeloid_Sensing_Split,Innate Immune System,859,2.0174,-0.6035,1.1051,129.9141,45.2213
+matched_GTEx_Skin,C_Myeloid_Sensing_Split,Neutrophil Degranulation,419,-0.6578,-2.7439,-1.5828,-317.1150,-140.6018
+matched_GTEx_Skin,C_Myeloid_Sensing_Split,Inflammasomes,18,1.0591,1.5333,1.1922,-44.7816,-12.5684
+matched_GTEx_Skin,C_Myeloid_Sensing_Split,NLR Signaling Pathways,50,2.8621,2.7231,2.8080,4.8574,1.8892
+matched_GTEx_Skin,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,153,1.9688,0.6857,1.3205,65.1698,32.9315
+matched_GTEx_Skin,C_Myeloid_Sensing_Split,Defensins,12,-0.1855,-0.7816,-0.5392,-321.3407,-190.6706
+matched_GEO_Liver,A_Interferon_Inflammation,IFN-gamma Response,196,6.7399,-0.5612,4.5057,108.3268,33.1491
+matched_GEO_Liver,A_Interferon_Inflammation,IFN-alpha Response,93,2.2926,-2.8685,0.2393,225.1207,89.5618
+matched_GEO_Liver,A_Interferon_Inflammation,Inflammatory Response,199,8.2800,3.6831,6.8877,55.5182,16.8146
+matched_GEO_Liver,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,87,5.3902,1.7754,3.9796,67.0627,26.1696
+matched_GEO_Liver,B_Complement_Antimicrobial,Complement,197,4.3184,-1.6741,1.8098,138.7655,58.0907
+matched_GEO_Liver,B_Complement_Antimicrobial,Defense Resp. to Bacterium,169,3.3559,2.2091,2.7571,34.1718,17.8415
+matched_GEO_Liver,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,87,4.0889,3.8975,4.0240,4.6812,1.5869
+matched_GEO_Liver,B_Complement_Antimicrobial,Antimicrobial Peptides,66,3.3617,4.3382,3.9321,-29.0489,-16.9676
+matched_GEO_Liver,C_Myeloid_Sensing_Split,Innate Immune System,966,2.8026,-6.5678,-2.3122,334.3420,182.4996
+matched_GEO_Liver,C_Myeloid_Sensing_Split,Neutrophil Degranulation,443,1.1550,-6.1707,-3.2186,634.2419,378.6625
+matched_GEO_Liver,C_Myeloid_Sensing_Split,Inflammasomes,21,2.4906,0.7838,1.6582,68.5281,33.4192
+matched_GEO_Liver,C_Myeloid_Sensing_Split,NLR Signaling Pathways,51,1.5086,-1.5194,0.1555,200.7120,89.6955
+matched_GEO_Liver,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,158,1.4410,-3.9087,-1.0475,371.2409,172.6940
+matched_GEO_Liver,C_Myeloid_Sensing_Split,Defensins,24,2.8761,4.0975,3.7654,-42.4647,-30.9189
+matched_GTEx_Liver,A_Interferon_Inflammation,IFN-gamma Response,189,-9.0207,-7.6687,-6.7484,14.9883,25.1902
+matched_GTEx_Liver,A_Interferon_Inflammation,IFN-alpha Response,92,-4.9063,-4.0685,-3.7462,17.0762,23.6444
+matched_GTEx_Liver,A_Interferon_Inflammation,Inflammatory Response,155,-8.6553,-7.2974,-5.7266,15.6889,33.8375
+matched_GTEx_Liver,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,79,-5.9690,-5.2788,-3.2199,11.5630,46.0557
+matched_GTEx_Liver,B_Complement_Antimicrobial,Complement,180,-8.1878,-7.2084,-5.9672,11.9616,27.1206
+matched_GTEx_Liver,B_Complement_Antimicrobial,Defense Resp. to Bacterium,119,-5.7848,-5.2459,-4.3748,9.3160,24.3740
+matched_GTEx_Liver,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,62,-2.6655,-2.2393,-1.4491,15.9896,45.6344
+matched_GTEx_Liver,B_Complement_Antimicrobial,Antimicrobial Peptides,34,-4.1166,-3.9572,-3.5904,3.8718,12.7820
+matched_GTEx_Liver,C_Myeloid_Sensing_Split,Innate Immune System,853,-17.2679,-15.6790,-11.5167,9.2015,33.3058
+matched_GTEx_Liver,C_Myeloid_Sensing_Split,Neutrophil Degranulation,416,-13.6147,-12.6429,-8.9505,7.1376,34.2585
+matched_GTEx_Liver,C_Myeloid_Sensing_Split,Inflammasomes,19,-3.3583,-2.6687,-1.9287,20.5353,42.5686
+matched_GTEx_Liver,C_Myeloid_Sensing_Split,NLR Signaling Pathways,50,-4.5881,-3.8172,-2.6306,16.8030,42.6645
+matched_GTEx_Liver,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,146,-6.3388,-5.7467,-3.7791,9.3405,40.3810
+matched_GTEx_Liver,C_Myeloid_Sensing_Split,Defensins,9,-2.3887,-2.5115,-2.9266,-5.1422,-22.5179
+matched_GEO_Brain,A_Interferon_Inflammation,IFN-gamma Response,196,10.9685,7.2414,6.3171,33.9801,42.4070
+matched_GEO_Brain,A_Interferon_Inflammation,IFN-alpha Response,93,8.3478,5.6712,5.1110,32.0633,38.7735
+matched_GEO_Brain,A_Interferon_Inflammation,Inflammatory Response,199,7.9246,5.0505,4.8129,36.2686,39.2663
+matched_GEO_Brain,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,87,7.1073,5.1997,4.8836,26.8390,31.2869
+matched_GEO_Brain,B_Complement_Antimicrobial,Complement,197,5.8045,2.6441,2.3208,54.4471,60.0171
+matched_GEO_Brain,B_Complement_Antimicrobial,Defense Resp. to Bacterium,169,6.0510,4.7971,4.1866,20.7229,30.8116
+matched_GEO_Brain,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,87,2.6137,2.2277,1.6176,14.7677,38.1125
+matched_GEO_Brain,B_Complement_Antimicrobial,Antimicrobial Peptides,66,0.6667,0.5554,0.0360,16.6967,94.6054
+matched_GEO_Brain,C_Myeloid_Sensing_Split,Innate Immune System,966,5.6222,1.1878,-0.0964,78.8737,101.7150
+matched_GEO_Brain,C_Myeloid_Sensing_Split,Neutrophil Degranulation,443,6.8081,2.8961,0.9607,57.4609,85.8893
+matched_GEO_Brain,C_Myeloid_Sensing_Split,Inflammasomes,21,2.6035,1.5952,1.4169,38.7274,45.5786
+matched_GEO_Brain,C_Myeloid_Sensing_Split,NLR Signaling Pathways,51,2.0437,0.4625,0.3811,77.3701,81.3540
+matched_GEO_Brain,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,158,2.6055,0.0445,-0.1405,98.2922,105.3931
+matched_GEO_Brain,C_Myeloid_Sensing_Split,Defensins,24,-0.4245,-0.2810,0.0120,33.8040,102.8157
+matched_GTEx_Brain,A_Interferon_Inflammation,IFN-gamma Response,185,12.0167,10.5980,9.6897,11.8063,19.3646
+matched_GTEx_Brain,A_Interferon_Inflammation,IFN-alpha Response,92,9.4356,8.6494,8.2014,8.3317,13.0797
+matched_GTEx_Brain,A_Interferon_Inflammation,Inflammatory Response,163,9.1843,8.1782,7.2620,10.9551,20.9309
+matched_GTEx_Brain,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,76,8.4021,7.5672,6.8277,9.9361,18.7376
+matched_GTEx_Brain,B_Complement_Antimicrobial,Complement,170,4.8590,3.5314,3.1261,27.3235,35.6631
+matched_GTEx_Brain,B_Complement_Antimicrobial,Defense Resp. to Bacterium,114,9.0197,8.8482,7.9976,1.9019,11.3322
+matched_GTEx_Brain,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,54,6.3744,6.6549,5.8591,-4.4006,8.0840
+matched_GTEx_Brain,B_Complement_Antimicrobial,Antimicrobial Peptides,30,4.2374,4.3450,3.7527,-2.5411,11.4383
+matched_GTEx_Brain,C_Myeloid_Sensing_Split,Innate Immune System,822,4.6426,2.4520,1.6891,47.1855,63.6182
+matched_GTEx_Brain,C_Myeloid_Sensing_Split,Neutrophil Degranulation,406,4.8712,3.0412,2.4103,37.5667,50.5188
+matched_GTEx_Brain,C_Myeloid_Sensing_Split,Inflammasomes,19,2.0551,1.7832,1.6828,13.2300,18.1163
+matched_GTEx_Brain,C_Myeloid_Sensing_Split,NLR Signaling Pathways,49,0.8460,0.1720,-0.0491,79.6662,105.8006
+matched_GTEx_Brain,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,148,1.5685,0.2763,0.1446,82.3842,90.7816
+matched_GTEx_Brain,C_Myeloid_Sensing_Split,Defensins,6,1.9459,1.9751,2.0715,-1.5026,-6.4556
+matched_GEO_Heart_LV,A_Interferon_Inflammation,IFN-gamma Response,198,-4.8570,-5.1135,-4.8164,-5.2824,0.8360
+matched_GEO_Heart_LV,A_Interferon_Inflammation,IFN-alpha Response,97,-5.5536,-5.3201,-5.7347,4.2049,-3.2600
+matched_GEO_Heart_LV,A_Interferon_Inflammation,Inflammatory Response,195,-2.6338,-3.3165,-2.2989,-25.9207,12.7143
+matched_GEO_Heart_LV,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,83,-0.5492,-1.2165,-0.8895,-121.5052,-61.9569
+matched_GEO_Heart_LV,B_Complement_Antimicrobial,Complement,196,-4.9040,-5.2709,-4.3254,-7.4811,11.7985
+matched_GEO_Heart_LV,B_Complement_Antimicrobial,Defense Resp. to Bacterium,150,-3.0757,-3.6778,-2.7147,-19.5773,11.7381
+matched_GEO_Heart_LV,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,72,0.0916,-1.0316,-1.1419,1225.7724,1346.1410
+matched_GEO_Heart_LV,B_Complement_Antimicrobial,Antimicrobial Peptides,45,0.3986,-0.1105,0.6321,127.7276,-58.5803
+matched_GEO_Heart_LV,C_Myeloid_Sensing_Split,Innate Immune System,929,-10.6434,-10.1094,-6.6720,5.0169,37.3131
+matched_GEO_Heart_LV,C_Myeloid_Sensing_Split,Neutrophil Degranulation,440,-10.2780,-9.8713,-6.7612,3.9570,34.2166
+matched_GEO_Heart_LV,C_Myeloid_Sensing_Split,Inflammasomes,21,-0.2226,-0.0930,1.0164,58.2334,556.6391
+matched_GEO_Heart_LV,C_Myeloid_Sensing_Split,NLR Signaling Pathways,53,-1.9966,-1.7353,-0.5749,13.0875,71.2041
+matched_GEO_Heart_LV,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,158,-5.1978,-5.0473,-3.8295,2.8946,26.3240
+matched_GEO_Heart_LV,C_Myeloid_Sensing_Split,Defensins,16,-0.4288,-0.8719,-0.8985,-103.3290,-109.5382
+matched_GTEx_Heart_LV,A_Interferon_Inflammation,IFN-gamma Response,184,3.0908,2.3338,2.4367,24.4930,21.1629
+matched_GTEx_Heart_LV,A_Interferon_Inflammation,IFN-alpha Response,91,1.6951,1.2396,1.5274,26.8740,9.8918
+matched_GTEx_Heart_LV,A_Interferon_Inflammation,Inflammatory Response,153,5.5537,4.9059,4.7037,11.6652,15.3055
+matched_GTEx_Heart_LV,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,72,5.4311,4.6973,4.4119,13.5115,18.7660
+matched_GTEx_Heart_LV,B_Complement_Antimicrobial,Complement,164,4.4450,3.5945,3.4612,19.1342,22.1338
+matched_GTEx_Heart_LV,B_Complement_Antimicrobial,Defense Resp. to Bacterium,103,5.9452,5.8104,5.6963,2.2670,4.1865
+matched_GTEx_Heart_LV,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,51,4.7585,4.9500,4.9024,-4.0245,-3.0239
+matched_GTEx_Heart_LV,B_Complement_Antimicrobial,Antimicrobial Peptides,29,2.7870,2.7323,2.7295,1.9635,2.0650
+matched_GTEx_Heart_LV,C_Myeloid_Sensing_Split,Innate Immune System,794,2.5657,0.4728,-0.1977,81.5722,107.7073
+matched_GTEx_Heart_LV,C_Myeloid_Sensing_Split,Neutrophil Degranulation,396,1.9849,0.5179,-0.1279,73.9096,106.4417
+matched_GTEx_Heart_LV,C_Myeloid_Sensing_Split,Inflammasomes,18,1.3089,0.9172,0.8525,29.9252,34.8661
+matched_GTEx_Heart_LV,C_Myeloid_Sensing_Split,NLR Signaling Pathways,47,0.9161,0.0960,-0.0661,89.5200,107.2153
+matched_GTEx_Heart_LV,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,138,0.4986,-0.2931,-0.5293,158.7880,206.1667
+matched_GTEx_Heart_LV,C_Myeloid_Sensing_Split,Defensins,7,1.7181,1.8723,1.9946,-8.9738,-16.0949
+matched_GEO_Lung,A_Interferon_Inflammation,IFN-gamma Response,198,4.1162,3.7924,2.0675,7.8665,49.7709
+matched_GEO_Lung,A_Interferon_Inflammation,IFN-alpha Response,95,2.9041,2.6524,1.4858,8.6652,48.8358
+matched_GEO_Lung,A_Interferon_Inflammation,Inflammatory Response,195,-0.7733,-1.0091,-2.8210,-30.4904,-264.8103
+matched_GEO_Lung,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,85,-1.5907,-1.8459,-3.0091,-16.0465,-89.1704
+matched_GEO_Lung,B_Complement_Antimicrobial,Complement,194,2.0524,1.6698,0.1944,18.6403,90.5267
+matched_GEO_Lung,B_Complement_Antimicrobial,Defense Resp. to Bacterium,140,1.0165,1.0476,-0.4221,-3.0658,141.5277
+matched_GEO_Lung,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,66,0.3596,0.6789,-0.2884,-88.8028,180.2000
+matched_GEO_Lung,B_Complement_Antimicrobial,Antimicrobial Peptides,40,-0.5838,-0.4648,-1.3974,20.3852,-139.3662
+matched_GEO_Lung,C_Myeloid_Sensing_Split,Innate Immune System,917,2.6549,2.3105,-0.9000,12.9702,133.9005
+matched_GEO_Lung,C_Myeloid_Sensing_Split,Neutrophil Degranulation,442,3.1090,2.9230,-0.2085,5.9819,106.7072
+matched_GEO_Lung,C_Myeloid_Sensing_Split,Inflammasomes,21,0.8167,0.8780,0.3007,-7.5104,63.1785
+matched_GEO_Lung,C_Myeloid_Sensing_Split,NLR Signaling Pathways,52,-1.5830,-1.8120,-2.3997,-14.4643,-51.5914
+matched_GEO_Lung,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,157,-1.5669,-1.9466,-3.1670,-24.2384,-102.1255
+matched_GEO_Lung,C_Myeloid_Sensing_Split,Defensins,9,0.6593,0.7697,0.2541,-16.7429,61.4546
+matched_GTEx_Lung,A_Interferon_Inflammation,IFN-gamma Response,198,3.5075,-0.6320,2.1682,118.0185,38.1834
+matched_GTEx_Lung,A_Interferon_Inflammation,IFN-alpha Response,95,2.9709,0.6646,2.2925,77.6303,22.8323
+matched_GTEx_Lung,A_Interferon_Inflammation,Inflammatory Response,191,1.8565,-2.1104,0.1556,213.6782,91.6207
+matched_GTEx_Lung,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,85,1.4292,-1.0526,0.2468,173.6492,82.7352
+matched_GTEx_Lung,B_Complement_Antimicrobial,Complement,190,1.9956,-0.8435,0.6278,142.2693,68.5420
+matched_GTEx_Lung,B_Complement_Antimicrobial,Defense Resp. to Bacterium,138,1.2715,-0.4193,0.1749,132.9784,86.2486
+matched_GTEx_Lung,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,73,0.4242,-0.3289,-0.2421,177.5219,157.0649
+matched_GTEx_Lung,B_Complement_Antimicrobial,Antimicrobial Peptides,45,1.4504,0.4919,0.6865,66.0846,52.6656
+matched_GTEx_Lung,C_Myeloid_Sensing_Split,Innate Immune System,911,-3.6657,-8.5442,-6.4173,-133.0860,-75.0650
+matched_GTEx_Lung,C_Myeloid_Sensing_Split,Neutrophil Degranulation,443,-3.7441,-7.8818,-6.3196,-110.5109,-68.7859
+matched_GTEx_Lung,C_Myeloid_Sensing_Split,Inflammasomes,21,1.0820,-0.0759,0.5812,107.0177,46.2818
+matched_GTEx_Lung,C_Myeloid_Sensing_Split,NLR Signaling Pathways,52,1.2412,-0.6435,0.5033,151.8440,59.4546
+matched_GTEx_Lung,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,156,-0.3525,-2.4131,-1.4316,-584.5015,-306.0814
+matched_GTEx_Lung,C_Myeloid_Sensing_Split,Defensins,13,0.8722,0.1638,0.5328,81.2262,38.9171
+matched_GEO_Adipose,A_Interferon_Inflammation,IFN-gamma Response,183,5.2710,-4.0210,-4.8090,176.2843,191.2351
+matched_GEO_Adipose,A_Interferon_Inflammation,IFN-alpha Response,88,2.1119,-5.8217,-6.5300,375.6665,409.2049
+matched_GEO_Adipose,A_Interferon_Inflammation,Inflammatory Response,165,7.1916,0.9276,-0.4791,87.1020,106.6613
+matched_GEO_Adipose,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,71,3.6654,-0.7153,-1.7877,119.5141,148.7724
+matched_GEO_Adipose,B_Complement_Antimicrobial,Complement,164,5.7942,0.3461,0.7263,94.0267,87.4644
+matched_GEO_Adipose,B_Complement_Antimicrobial,Defense Resp. to Bacterium,96,3.2568,1.1379,0.2336,65.0610,92.8284
+matched_GEO_Adipose,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,37,2.5189,-0.1248,-1.4149,104.9546,156.1714
+matched_GEO_Adipose,B_Complement_Antimicrobial,Antimicrobial Peptides,25,3.2331,0.5171,-0.1127,84.0049,103.4867
+matched_GEO_Adipose,C_Myeloid_Sensing_Split,Innate Immune System,809,10.2701,-0.4058,-0.2721,103.9514,102.6490
+matched_GEO_Adipose,C_Myeloid_Sensing_Split,Neutrophil Degranulation,389,8.7225,0.7138,0.4618,91.8161,94.7062
+matched_GEO_Adipose,C_Myeloid_Sensing_Split,Inflammasomes,21,3.0109,1.2475,0.9853,58.5677,67.2774
+matched_GEO_Adipose,C_Myeloid_Sensing_Split,NLR Signaling Pathways,52,3.8457,0.5102,0.8029,86.7319,79.1222
+matched_GEO_Adipose,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,149,3.7935,-1.1582,-1.4416,130.5328,138.0014
+matched_GEO_Adipose,C_Myeloid_Sensing_Split,Defensins,6,2.5946,1.2618,1.1212,51.3687,56.7851
+matched_GTEx_Adipose,A_Interferon_Inflammation,IFN-gamma Response,194,4.7960,2.1471,3.1423,55.2311,34.4814
+matched_GTEx_Adipose,A_Interferon_Inflammation,IFN-alpha Response,94,4.1793,2.2021,3.2589,47.3100,22.0236
+matched_GTEx_Adipose,A_Interferon_Inflammation,Inflammatory Response,180,3.5729,0.7460,1.4045,79.1212,60.6899
+matched_GTEx_Adipose,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,79,0.5330,-1.1986,-1.0317,324.8736,293.5620
+matched_GTEx_Adipose,B_Complement_Antimicrobial,Complement,182,1.8450,-0.6424,0.0305,134.8173,98.3464
+matched_GTEx_Adipose,B_Complement_Antimicrobial,Defense Resp. to Bacterium,126,-1.3066,-2.8723,-2.8073,-119.8288,-114.8518
+matched_GTEx_Adipose,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,62,-0.2601,-0.3645,-1.0834,-40.1531,-316.5925
+matched_GTEx_Adipose,B_Complement_Antimicrobial,Antimicrobial Peptides,37,-2.1530,-3.0005,-3.0313,-39.3590,-40.7902
+matched_GTEx_Adipose,C_Myeloid_Sensing_Split,Innate Immune System,880,0.8005,-3.5530,-2.8271,543.8418,453.1640
+matched_GTEx_Adipose,C_Myeloid_Sensing_Split,Neutrophil Degranulation,431,-1.6157,-5.2871,-4.9426,-227.2321,-205.9130
+matched_GTEx_Adipose,C_Myeloid_Sensing_Split,Inflammasomes,21,1.0038,0.1501,0.2484,85.0451,75.2563
+matched_GTEx_Adipose,C_Myeloid_Sensing_Split,NLR Signaling Pathways,53,1.2393,0.0970,0.2846,92.1689,77.0329
+matched_GTEx_Adipose,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,155,0.9857,-0.4923,-0.2111,149.9502,121.4127
+matched_GTEx_Adipose,C_Myeloid_Sensing_Split,Defensins,11,-0.8315,-1.6745,-1.3062,-101.3737,-57.0850
+matched_GEO_Muscle,A_Interferon_Inflammation,IFN-gamma Response,196,-1.3509,1.5295,3.3002,213.2204,344.2964
+matched_GEO_Muscle,A_Interferon_Inflammation,IFN-alpha Response,93,-1.1148,1.2003,2.2501,207.6644,301.8332
+matched_GEO_Muscle,A_Interferon_Inflammation,Inflammatory Response,199,-1.3434,1.0878,3.3461,180.9766,349.0771
+matched_GEO_Muscle,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,87,-1.2425,0.3697,2.2993,129.7569,285.0475
+matched_GEO_Muscle,B_Complement_Antimicrobial,Complement,197,-0.5510,1.4607,3.2915,365.1295,697.4276
+matched_GEO_Muscle,B_Complement_Antimicrobial,Defense Resp. to Bacterium,169,1.8156,2.9535,4.5189,-62.6779,-148.9009
+matched_GEO_Muscle,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,87,-0.0959,0.2551,1.5392,365.9357,1704.8693
+matched_GEO_Muscle,B_Complement_Antimicrobial,Antimicrobial Peptides,66,0.0857,0.1685,1.3487,-96.6406,-1474.2896
+matched_GEO_Muscle,C_Myeloid_Sensing_Split,Innate Immune System,966,-3.1775,0.5104,4.0756,116.0644,228.2644
+matched_GEO_Muscle,C_Myeloid_Sensing_Split,Neutrophil Degranulation,443,-2.8403,0.5095,3.7354,117.9369,231.5160
+matched_GEO_Muscle,C_Myeloid_Sensing_Split,Inflammasomes,21,-2.0099,-1.1857,-0.6906,41.0069,65.6421
+matched_GEO_Muscle,C_Myeloid_Sensing_Split,NLR Signaling Pathways,51,-2.6727,-1.8589,-1.4810,30.4485,44.5882
+matched_GEO_Muscle,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,158,-6.1060,-4.9044,-3.3431,19.6780,45.2489
+matched_GEO_Muscle,C_Myeloid_Sensing_Split,Defensins,24,-0.3568,-0.4065,0.3084,-13.9289,186.4227
+matched_GTEx_Muscle,A_Interferon_Inflammation,IFN-gamma Response,178,6.9742,4.9408,6.8509,29.1549,1.7675
+matched_GTEx_Muscle,A_Interferon_Inflammation,IFN-alpha Response,89,6.0602,4.1865,5.8993,30.9184,2.6565
+matched_GTEx_Muscle,A_Interferon_Inflammation,Inflammatory Response,135,4.3842,2.3157,4.0718,47.1800,7.1254
+matched_GTEx_Muscle,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,68,2.4632,1.1256,2.2249,54.3058,9.6752
+matched_GTEx_Muscle,B_Complement_Antimicrobial,Complement,158,3.5323,1.8626,3.3129,47.2690,6.2108
+matched_GTEx_Muscle,B_Complement_Antimicrobial,Defense Resp. to Bacterium,100,2.4581,1.0443,1.9478,57.5147,20.7572
+matched_GTEx_Muscle,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,45,0.3204,0.2103,0.0164,34.3736,94.8782
+matched_GTEx_Muscle,B_Complement_Antimicrobial,Antimicrobial Peptides,24,-0.4447,-1.5535,-1.0058,-249.3525,-126.1698
+matched_GTEx_Muscle,C_Myeloid_Sensing_Split,Innate Immune System,760,1.3231,-2.3837,0.4423,280.1617,66.5717
+matched_GTEx_Muscle,C_Myeloid_Sensing_Split,Neutrophil Degranulation,378,2.6808,-0.2911,1.9611,110.8572,26.8444
+matched_GTEx_Muscle,C_Myeloid_Sensing_Split,Inflammasomes,17,0.0397,-0.6895,-0.1051,1838.5198,364.9967
+matched_GTEx_Muscle,C_Myeloid_Sensing_Split,NLR Signaling Pathways,46,-0.2491,-1.1950,-0.4607,-379.7287,-84.9599
+matched_GTEx_Muscle,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,138,-1.4827,-2.7339,-1.7914,-84.3882,-20.8244
+matched_GTEx_Muscle,C_Myeloid_Sensing_Split,Defensins,5,0.0825,-0.0788,0.1533,195.5090,-85.7396
+matched_GEO_Blood,A_Interferon_Inflammation,IFN-gamma Response,198,3.3397,2.8198,3.0625,15.5679,8.3006
+matched_GEO_Blood,A_Interferon_Inflammation,IFN-alpha Response,95,1.9166,1.0564,1.0217,44.8797,46.6928
+matched_GEO_Blood,A_Interferon_Inflammation,Inflammatory Response,200,4.2598,3.4484,4.7142,19.0479,-10.6686
+matched_GEO_Blood,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,87,3.5004,2.7726,2.0282,20.7924,42.0581
+matched_GEO_Blood,B_Complement_Antimicrobial,Complement,200,2.8351,1.9548,2.7417,31.0511,3.2952
+matched_GEO_Blood,B_Complement_Antimicrobial,Defense Resp. to Bacterium,175,2.2603,3.3159,0.0324,-46.7020,98.5652
+matched_GEO_Blood,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,90,3.9605,4.6097,0.9642,-16.3920,75.6551
+matched_GEO_Blood,B_Complement_Antimicrobial,Antimicrobial Peptides,67,3.2621,3.6487,0.7395,-11.8506,77.3307
+matched_GEO_Blood,C_Myeloid_Sensing_Split,Innate Immune System,994,1.4903,0.8860,0.5325,40.5503,64.2674
+matched_GEO_Blood,C_Myeloid_Sensing_Split,Neutrophil Degranulation,457,1.9883,1.7326,0.5514,12.8634,72.2687
+matched_GEO_Blood,C_Myeloid_Sensing_Split,Inflammasomes,21,0.4904,0.3221,-0.0953,34.3292,119.4275
+matched_GEO_Blood,C_Myeloid_Sensing_Split,NLR Signaling Pathways,53,-0.0338,-0.3132,-0.2376,-827.3792,-603.7211
+matched_GEO_Blood,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,161,-1.5418,-1.3955,-1.3879,9.4887,9.9809
+matched_GEO_Blood,C_Myeloid_Sensing_Split,Defensins,24,1.3298,2.4642,-0.5518,-85.3133,141.4954
+matched_GTEx_Blood,A_Interferon_Inflammation,IFN-gamma Response,192,4.5045,4.5583,5.9747,-1.1960,-32.6385
+matched_GTEx_Blood,A_Interferon_Inflammation,IFN-alpha Response,92,1.6522,1.5239,1.4801,7.7681,10.4193
+matched_GTEx_Blood,A_Interferon_Inflammation,Inflammatory Response,158,5.6543,6.1310,9.0859,-8.4311,-60.6915
+matched_GTEx_Blood,A_Interferon_Inflammation,IL-6/JAK/STAT3 Signaling,75,1.1240,1.3546,3.6335,-20.5134,-223.2628
+matched_GTEx_Blood,B_Complement_Antimicrobial,Complement,174,3.4363,3.3362,6.5832,2.9113,-91.5796
+matched_GTEx_Blood,B_Complement_Antimicrobial,Defense Resp. to Bacterium,121,3.5481,2.8388,3.7442,19.9913,-5.5289
+matched_GTEx_Blood,B_Complement_Antimicrobial,Antimicrobial Humoral Resp.,60,5.2077,3.8280,2.9356,26.4929,43.6289
+matched_GTEx_Blood,B_Complement_Antimicrobial,Antimicrobial Peptides,35,2.7019,1.9562,2.3850,27.6000,11.7292
+matched_GTEx_Blood,C_Myeloid_Sensing_Split,Innate Immune System,860,-4.2243,-4.6372,4.7568,-9.7741,212.6037
+matched_GTEx_Blood,C_Myeloid_Sensing_Split,Neutrophil Degranulation,434,-5.2389,-5.6836,3.4734,-8.4872,166.3000
+matched_GTEx_Blood,C_Myeloid_Sensing_Split,Inflammasomes,21,1.2282,1.5011,1.9294,-22.2226,-57.0898
+matched_GTEx_Blood,C_Myeloid_Sensing_Split,NLR Signaling Pathways,52,0.5428,0.7765,2.6193,-43.0698,-382.5991
+matched_GTEx_Blood,C_Myeloid_Sensing_Split,Toll-like Receptor Cascades,149,-2.2312,-2.1933,1.6098,1.6985,172.1494
+matched_GTEx_Blood,C_Myeloid_Sensing_Split,Defensins,10,2.0094,1.6168,1.4926,19.5376,25.7183

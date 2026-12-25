@@ -1,0 +1,594 @@
+[
+  {
+    "cohort": "GSE11882_individual_level",
+    "n_samples": 57,
+    "n_genes": 21753,
+    "df_unadj": 54,
+    "df_ptprc": 53,
+    "df_comp": 53,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 21753,
+    "baseline_max_abs_dt": 4.999704593888765e-06
+  },
+  {
+    "cohort": "GSE53890",
+    "n_samples": 41,
+    "n_genes": 21753,
+    "df_unadj": 38,
+    "df_ptprc": 37,
+    "df_comp": 37,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 21753,
+    "baseline_max_abs_dt": 4.652648669534187e-05
+  },
+  {
+    "cohort": "GSE107037",
+    "n_samples": 33,
+    "n_genes": 21753,
+    "df_unadj": 30,
+    "df_ptprc": 29,
+    "df_comp": 29,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 21753,
+    "baseline_max_abs_dt": 4.999144972206437e-06
+  },
+  {
+    "cohort": "GSE133815",
+    "n_samples": 23,
+    "n_genes": 21753,
+    "df_unadj": 20,
+    "df_ptprc": 19,
+    "df_comp": 19,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 21753,
+    "baseline_max_abs_dt": 4.999005219108454e-06
+  },
+  {
+    "cohort": "GSE32719",
+    "n_samples": 27,
+    "n_genes": 21753,
+    "df_unadj": 25,
+    "df_ptprc": 24,
+    "df_comp": 24,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 21753,
+    "baseline_max_abs_dt": 4.998639092201884e-06
+  },
+  {
+    "cohort": "GSE67098",
+    "n_samples": 16,
+    "n_genes": 21753,
+    "df_unadj": 12,
+    "df_ptprc": 11,
+    "df_comp": 11,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 21753,
+    "baseline_max_abs_dt": 4.999913890468832e-06
+  },
+  {
+    "cohort": "GSE18876",
+    "n_samples": 98,
+    "n_genes": 17324,
+    "df_unadj": 96,
+    "df_ptprc": 95,
+    "df_comp": 95,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 17324,
+    "baseline_max_abs_dt": 4.998157071778309e-06
+  },
+  {
+    "cohort": "GSE96750_age_ge18",
+    "n_samples": 52,
+    "n_genes": 13884,
+    "df_unadj": 49,
+    "df_ptprc": 48,
+    "df_comp": 48,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 13884,
+    "baseline_max_abs_dt": 4.999076113954004e-06
+  },
+  {
+    "cohort": "GSE106940",
+    "n_samples": 20,
+    "n_genes": 21753,
+    "df_unadj": 17,
+    "df_ptprc": 16,
+    "df_comp": 16,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 21753,
+    "baseline_max_abs_dt": 4.9999866127414805e-06
+  },
+  {
+    "cohort": "GSE152738",
+    "n_samples": 58,
+    "n_genes": 5131,
+    "df_unadj": 56,
+    "df_ptprc": 55,
+    "df_comp": 55,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 5131,
+    "baseline_max_abs_dt": 4.999743571598714e-06
+  },
+  {
+    "cohort": "GSE237029",
+    "n_samples": 9,
+    "n_genes": 21753,
+    "df_unadj": 7,
+    "df_ptprc": 6,
+    "df_comp": 6,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 21753,
+    "baseline_max_abs_dt": 4.7530232526682425e-05
+  },
+  {
+    "cohort": "GSE38718",
+    "n_samples": 22,
+    "n_genes": 21753,
+    "df_unadj": 19,
+    "df_ptprc": 18,
+    "df_comp": 18,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 21753,
+    "baseline_max_abs_dt": 3.4749696206759495e-05
+  },
+  {
+    "cohort": "GSE165192",
+    "n_samples": 85,
+    "n_genes": 23928,
+    "df_unadj": 83,
+    "df_ptprc": 82,
+    "df_comp": 82,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 23928,
+    "baseline_max_abs_dt": 4.999036887776143e-06
+  },
+  {
+    "cohort": "GSE175495",
+    "n_samples": 22,
+    "n_genes": 20168,
+    "df_unadj": 20,
+    "df_ptprc": 19,
+    "df_comp": 19,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 20168,
+    "baseline_max_abs_dt": 4.9990289092693985e-06
+  },
+  {
+    "cohort": "GSE214476",
+    "n_samples": 12,
+    "n_genes": 17994,
+    "df_unadj": 10,
+    "df_ptprc": -1,
+    "df_comp": -1,
+    "has_ptprc": false,
+    "comp_markers": [],
+    "baseline_overlap_genes": 17994,
+    "baseline_max_abs_dt": 4.993136305131429e-05
+  },
+  {
+    "cohort": "GSE263566",
+    "n_samples": 16,
+    "n_genes": 14906,
+    "df_unadj": 14,
+    "df_ptprc": 13,
+    "df_comp": 13,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 14906,
+    "baseline_max_abs_dt": 4.999395643467963e-06
+  },
+  {
+    "cohort": "GSE293163",
+    "n_samples": 15,
+    "n_genes": 16863,
+    "df_unadj": 13,
+    "df_ptprc": 12,
+    "df_comp": 12,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 16863,
+    "baseline_max_abs_dt": 3.428682346040546e-05
+  },
+  {
+    "cohort": "GTEx_v8_Whole_Blood",
+    "tissue": "Whole Blood",
+    "n_samples": 746,
+    "n_v10_reassigned": 0,
+    "n_genes": 15506,
+    "df_unadj": 742,
+    "df_ptprc": 741,
+    "df_comp": 741,
+    "df_v10_unadj": 742,
+    "df_v10_ptprc": 741,
+    "df_v10_comp": 741,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 15506,
+    "baseline_max_abs_dt": 5.749761603389029
+  },
+  {
+    "cohort": "GTEx_v8_Muscle_Skeletal",
+    "tissue": "Muscle - Skeletal",
+    "n_samples": 796,
+    "n_v10_reassigned": 0,
+    "n_genes": 15864,
+    "df_unadj": 792,
+    "df_ptprc": 791,
+    "df_comp": 791,
+    "df_v10_unadj": 792,
+    "df_v10_ptprc": 791,
+    "df_v10_comp": 791,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 15864,
+    "baseline_max_abs_dt": 6.430936256661633
+  },
+  {
+    "cohort": "GTEx_v8_Skin_Sun_Exposed_Lower_leg",
+    "tissue": "Skin - Sun Exposed (Lower leg)",
+    "n_samples": 667,
+    "n_v10_reassigned": 0,
+    "n_genes": 20603,
+    "df_unadj": 663,
+    "df_ptprc": 662,
+    "df_comp": 662,
+    "df_v10_unadj": 663,
+    "df_v10_ptprc": 662,
+    "df_v10_comp": 662,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 20603,
+    "baseline_max_abs_dt": 7.451941077382793
+  },
+  {
+    "cohort": "GTEx_v8_Skin_Not_Sun_Exposed_Suprapubic",
+    "tissue": "Skin - Not Sun Exposed (Suprapubic)",
+    "n_samples": 568,
+    "n_v10_reassigned": 0,
+    "n_genes": 20561,
+    "df_unadj": 564,
+    "df_ptprc": 563,
+    "df_comp": 563,
+    "df_v10_unadj": 564,
+    "df_v10_ptprc": 563,
+    "df_v10_comp": 563,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 20561,
+    "baseline_max_abs_dt": 6.239619331573596
+  },
+  {
+    "cohort": "GTEx_v8_Artery_Tibial",
+    "tissue": "Artery - Tibial",
+    "n_samples": 619,
+    "n_v10_reassigned": 0,
+    "n_genes": 19327,
+    "df_unadj": 615,
+    "df_ptprc": 614,
+    "df_comp": 614,
+    "df_v10_unadj": 615,
+    "df_v10_ptprc": 614,
+    "df_v10_comp": 614,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 19327,
+    "baseline_max_abs_dt": 6.971780965402125
+  },
+  {
+    "cohort": "GTEx_v8_Artery_Aorta",
+    "tissue": "Artery - Aorta",
+    "n_samples": 393,
+    "n_v10_reassigned": 0,
+    "n_genes": 19985,
+    "df_unadj": 389,
+    "df_ptprc": 388,
+    "df_comp": 388,
+    "df_v10_unadj": 389,
+    "df_v10_ptprc": 388,
+    "df_v10_comp": 388,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 19985,
+    "baseline_max_abs_dt": 3.258134014589404
+  },
+  {
+    "cohort": "GTEx_v8_Adipose_Subcutaneous",
+    "tissue": "Adipose - Subcutaneous",
+    "n_samples": 592,
+    "n_v10_reassigned": 0,
+    "n_genes": 20176,
+    "df_unadj": 588,
+    "df_ptprc": 587,
+    "df_comp": 587,
+    "df_v10_unadj": 588,
+    "df_v10_ptprc": 587,
+    "df_v10_comp": 587,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 20176,
+    "baseline_max_abs_dt": 5.36830241026467
+  },
+  {
+    "cohort": "GTEx_v8_Lung",
+    "tissue": "Lung",
+    "n_samples": 528,
+    "n_v10_reassigned": 1,
+    "n_genes": 22018,
+    "df_unadj": 524,
+    "df_ptprc": 523,
+    "df_comp": 523,
+    "df_v10_unadj": 523,
+    "df_v10_ptprc": 522,
+    "df_v10_comp": 522,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 22018,
+    "baseline_max_abs_dt": 4.961775767329281
+  },
+  {
+    "cohort": "GTEx_v8_Heart_Left_Ventricle",
+    "tissue": "Heart - Left Ventricle",
+    "n_samples": 369,
+    "n_v10_reassigned": 0,
+    "n_genes": 15874,
+    "df_unadj": 365,
+    "df_ptprc": 364,
+    "df_comp": 364,
+    "df_v10_unadj": 365,
+    "df_v10_ptprc": 364,
+    "df_v10_comp": 364,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 15874,
+    "baseline_max_abs_dt": 1.2798733345088087
+  },
+  {
+    "cohort": "GTEx_v8_Brain_Cortex",
+    "tissue": "Brain - Cortex",
+    "n_samples": 217,
+    "n_v10_reassigned": 1,
+    "n_genes": 19613,
+    "df_unadj": 213,
+    "df_ptprc": 212,
+    "df_comp": 212,
+    "df_v10_unadj": 212,
+    "df_v10_ptprc": 211,
+    "df_v10_comp": 211,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 19613,
+    "baseline_max_abs_dt": 8.146192034729689
+  },
+  {
+    "cohort": "GTEx_v8_Brain_Frontal_Cortex_BA9",
+    "tissue": "Brain - Frontal Cortex (BA9)",
+    "n_samples": 186,
+    "n_v10_reassigned": 0,
+    "n_genes": 19541,
+    "df_unadj": 182,
+    "df_ptprc": 181,
+    "df_comp": 181,
+    "df_v10_unadj": 182,
+    "df_v10_ptprc": 181,
+    "df_v10_comp": 181,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 19541,
+    "baseline_max_abs_dt": 3.1708432099174155
+  },
+  {
+    "cohort": "GTEx_v8_Brain_Hippocampus",
+    "tissue": "Brain - Hippocampus",
+    "n_samples": 164,
+    "n_v10_reassigned": 0,
+    "n_genes": 19100,
+    "df_unadj": 160,
+    "df_ptprc": 159,
+    "df_comp": 159,
+    "df_v10_unadj": 160,
+    "df_v10_ptprc": 159,
+    "df_v10_comp": 159,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 19100,
+    "baseline_max_abs_dt": 4.166795999531185
+  },
+  {
+    "cohort": "GTEx_v8_Liver",
+    "tissue": "Liver",
+    "n_samples": 193,
+    "n_v10_reassigned": 0,
+    "n_genes": 16828,
+    "df_unadj": 189,
+    "df_ptprc": 188,
+    "df_comp": 188,
+    "df_v10_unadj": 189,
+    "df_v10_ptprc": 188,
+    "df_v10_comp": 188,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 16828,
+    "baseline_max_abs_dt": 2.402103912460599
+  },
+  {
+    "cohort": "GTEx_v8_Kidney_Cortex",
+    "tissue": "Kidney - Cortex",
+    "n_samples": 53,
+    "n_v10_reassigned": 0,
+    "n_genes": 19898,
+    "df_unadj": 49,
+    "df_ptprc": 48,
+    "df_comp": 48,
+    "df_v10_unadj": 49,
+    "df_v10_ptprc": 48,
+    "df_v10_comp": 48,
+    "has_ptprc": true,
+    "comp_markers": [
+      "PTPRC",
+      "S100A8",
+      "S100A9",
+      "LYZ"
+    ],
+    "baseline_overlap_genes": 19898,
+    "baseline_max_abs_dt": 3.870907494743742
+  }
+]

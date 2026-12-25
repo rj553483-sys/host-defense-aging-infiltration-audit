@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "author": "Jacob J. Rasmussen",
+  "orcid": "0009-0009-7084-6523",
+  "files": {
+    "results/cohort_regression_summary.json": {
+      "sha256": "f7c423f7faaaac72cec3c97f1bcbb67c3d040002fe7128d0b1c46c06fbee1a19",
+      "bytes": 12461
+    },
+    "results/table1_pathway_attenuation.csv": {
+      "sha256": "254648ae235179149cbc2fa3b7706a81e38ea9d65f3b6cc54bdbbbd878384939",
+      "bytes": 4800
+    },
+    "results/table2_cohort_tissue_strata.csv": {
+      "sha256": "bdbe9f552b2be1dd1c68f1a2b6c52758714b47fe94040e8d9ccc3caab7ef73a9",
+      "bytes": 35653
+    },
+    "results/table3_qc_and_external_validation.csv": {
+      "sha256": "eb3efc16b65a8387b008d72817c0badb2a577b2b5de15fd45ab460d57e108721",
+      "bytes": 1487
+    },
+    "results/loto_stability_solid28.csv": {
+      "sha256": "b1d9634ff36108deab5406f627641f145e3b45bae6e14582037014b9fc9ec726",
+      "bytes": 19395
+    },
+    "results/loco_stability_solid28.csv": {
+      "sha256": "e5c2596dd1f01809948076c7a8e56135cb39f53eaf13fc8634a6835d6144428c",
+      "bytes": 60914
+    },
+    "results/gene_level_decomposition.csv": {
+      "sha256": "ad4d7cbf186d30388ec8a4e75acbee8a292179986303a0414399395ac2b6614e",
+      "bytes": 88451
+    },
+    "results/qc_protein_coding_sensitivity.csv": {
+      "sha256": "e36cfd2dd7abac8ec372acb4a1ad6ea0680824375fbb7b9d491dd8d962178539",
+      "bytes": 1305
+    },
+    "results/benchmark_pathway_crosscheck.csv": {
+      "sha256": "a16def75fa72ff74d7bce989392eda3b0b81a752eef68b638dc90d26b3eac2d5",
+      "bytes": 2103
+    },
+    "results/meta/meta_solid28.csv": {
+      "sha256": "b8b7a9999f2d27f72aed6bdc480a3912dbaff0b8815919745a7e66be1af8a5d8",
+      "bytes": 5169995
+    },
+    "results/meta/meta_all31.csv": {
+      "sha256": "3600057ced97abd6458e9a3d81ca555e86f7072f3d285900071d77d980e1c9ee",
+      "bytes": 5443615
+    },
+    "figures/fig1_infiltration_attenuation.png": {
+      "sha256": "53f3a4d5900665cd295db2f2ba90a82b7b6fb3f336935bcc0f2d04391bfb5c6b",
+      "bytes": 363189
+    },
+    "figures/fig2_tissue_and_consortium_stability.png": {
+      "sha256": "05fbd3e520447f0e30abef6ff4cd1c69a651ea930508dd11f941e4c54f11584c",
+      "bytes": 323215
+    },
+    "figures/fig3_qc_and_2026_benchmark.png": {
+      "sha256": "6a5fd5ca7556ceba42a48df85df604e02ef933c786d5fa9a56b669034ebc6dcc",
+      "bytes": 298913
+    }
+  }
+}

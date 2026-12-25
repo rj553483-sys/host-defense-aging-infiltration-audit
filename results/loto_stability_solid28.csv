@@ -1,0 +1,463 @@
+left_out_tissue,model,pathway,rank_z
+Adipose,unadj,IFN-gamma Response,13.6230
+Adipose,unadj,IFN-alpha Response,10.1909
+Adipose,unadj,Inflammatory Response,10.1770
+Adipose,unadj,IL-6/JAK/STAT3 Signaling,8.2885
+Adipose,unadj,Complement,5.1724
+Adipose,unadj,Defense Resp. to Bacterium,6.4472
+Adipose,unadj,Antimicrobial Humoral Resp.,4.5934
+Adipose,unadj,Antimicrobial Peptides,2.5439
+Adipose,unadj,Innate Immune System,3.1307
+Adipose,unadj,Neutrophil Degranulation,3.1811
+Adipose,unadj,Inflammasomes,2.2566
+Adipose,unadj,NLR Signaling Pathways,1.0595
+Adipose,unadj,Toll-like Receptor Cascades,0.7467
+Adipose,unadj,Defensins,0.6030
+Adipose,ptprc,IFN-gamma Response,6.3821
+Adipose,ptprc,IFN-alpha Response,5.5492
+Adipose,ptprc,Inflammatory Response,4.4819
+Adipose,ptprc,IL-6/JAK/STAT3 Signaling,4.0418
+Adipose,ptprc,Complement,0.4283
+Adipose,ptprc,Defense Resp. to Bacterium,4.8129
+Adipose,ptprc,Antimicrobial Humoral Resp.,5.1084
+Adipose,ptprc,Antimicrobial Peptides,2.8482
+Adipose,ptprc,Innate Immune System,-6.2166
+Adipose,ptprc,Neutrophil Degranulation,-5.6976
+Adipose,ptprc,Inflammasomes,0.8895
+Adipose,ptprc,NLR Signaling Pathways,-1.5289
+Adipose,ptprc,Toll-like Receptor Cascades,-4.4796
+Adipose,ptprc,Defensins,1.3819
+Adipose,comp,IFN-gamma Response,10.1205
+Adipose,comp,IFN-alpha Response,7.8168
+Adipose,comp,Inflammatory Response,7.4153
+Adipose,comp,IL-6/JAK/STAT3 Signaling,5.8349
+Adipose,comp,Complement,2.8969
+Adipose,comp,Defense Resp. to Bacterium,4.5977
+Adipose,comp,Antimicrobial Humoral Resp.,3.9414
+Adipose,comp,Antimicrobial Peptides,2.1336
+Adipose,comp,Innate Immune System,-1.6120
+Adipose,comp,Neutrophil Degranulation,-2.0935
+Adipose,comp,Inflammasomes,1.6621
+Adipose,comp,NLR Signaling Pathways,-0.0452
+Adipose,comp,Toll-like Receptor Cascades,-2.1465
+Adipose,comp,Defensins,1.2580
+Artery,unadj,IFN-gamma Response,14.3183
+Artery,unadj,IFN-alpha Response,10.4908
+Artery,unadj,Inflammatory Response,10.8593
+Artery,unadj,IL-6/JAK/STAT3 Signaling,8.5669
+Artery,unadj,Complement,5.5584
+Artery,unadj,Defense Resp. to Bacterium,6.1202
+Artery,unadj,Antimicrobial Humoral Resp.,4.1454
+Artery,unadj,Antimicrobial Peptides,2.2003
+Artery,unadj,Innate Immune System,3.9773
+Artery,unadj,Neutrophil Degranulation,3.2371
+Artery,unadj,Inflammasomes,2.4774
+Artery,unadj,NLR Signaling Pathways,1.4593
+Artery,unadj,Toll-like Receptor Cascades,1.6043
+Artery,unadj,Defensins,0.3199
+Artery,ptprc,IFN-gamma Response,7.4571
+Artery,ptprc,IFN-alpha Response,5.7080
+Artery,ptprc,Inflammatory Response,6.0105
+Artery,ptprc,IL-6/JAK/STAT3 Signaling,5.0993
+Artery,ptprc,Complement,0.9894
+Artery,ptprc,Defense Resp. to Bacterium,5.2615
+Artery,ptprc,Antimicrobial Humoral Resp.,4.7968
+Artery,ptprc,Antimicrobial Peptides,2.9267
+Artery,ptprc,Innate Immune System,-4.8810
+Artery,ptprc,Neutrophil Degranulation,-5.4561
+Artery,ptprc,Inflammasomes,1.1189
+Artery,ptprc,NLR Signaling Pathways,-0.9238
+Artery,ptprc,Toll-like Receptor Cascades,-3.0278
+Artery,ptprc,Defensins,1.2800
+Artery,comp,IFN-gamma Response,10.2309
+Artery,comp,IFN-alpha Response,7.5770
+Artery,comp,Inflammatory Response,7.6166
+Artery,comp,IL-6/JAK/STAT3 Signaling,6.0748
+Artery,comp,Complement,2.7301
+Artery,comp,Defense Resp. to Bacterium,4.3737
+Artery,comp,Antimicrobial Humoral Resp.,3.4176
+Artery,comp,Antimicrobial Peptides,2.0122
+Artery,comp,Innate Immune System,-1.5961
+Artery,comp,Neutrophil Degranulation,-2.8979
+Artery,comp,Inflammasomes,1.6617
+Artery,comp,NLR Signaling Pathways,0.2513
+Artery,comp,Toll-like Receptor Cascades,-1.3158
+Artery,comp,Defensins,1.0240
+BoneMarrow_HSC,unadj,IFN-gamma Response,13.5323
+BoneMarrow_HSC,unadj,IFN-alpha Response,10.1176
+BoneMarrow_HSC,unadj,Inflammatory Response,10.1560
+BoneMarrow_HSC,unadj,IL-6/JAK/STAT3 Signaling,7.8664
+BoneMarrow_HSC,unadj,Complement,5.1114
+BoneMarrow_HSC,unadj,Defense Resp. to Bacterium,5.9210
+BoneMarrow_HSC,unadj,Antimicrobial Humoral Resp.,4.4138
+BoneMarrow_HSC,unadj,Antimicrobial Peptides,2.3134
+BoneMarrow_HSC,unadj,Innate Immune System,3.2195
+BoneMarrow_HSC,unadj,Neutrophil Degranulation,3.1510
+BoneMarrow_HSC,unadj,Inflammasomes,2.4754
+BoneMarrow_HSC,unadj,NLR Signaling Pathways,1.2997
+BoneMarrow_HSC,unadj,Toll-like Receptor Cascades,0.7699
+BoneMarrow_HSC,unadj,Defensins,0.5855
+BoneMarrow_HSC,ptprc,IFN-gamma Response,6.3464
+BoneMarrow_HSC,ptprc,IFN-alpha Response,5.3720
+BoneMarrow_HSC,ptprc,Inflammatory Response,4.7173
+BoneMarrow_HSC,ptprc,IL-6/JAK/STAT3 Signaling,3.8117
+BoneMarrow_HSC,ptprc,Complement,0.4775
+BoneMarrow_HSC,ptprc,Defense Resp. to Bacterium,4.5984
+BoneMarrow_HSC,ptprc,Antimicrobial Humoral Resp.,5.1689
+BoneMarrow_HSC,ptprc,Antimicrobial Peptides,2.5754
+BoneMarrow_HSC,ptprc,Innate Immune System,-5.4147
+BoneMarrow_HSC,ptprc,Neutrophil Degranulation,-5.1396
+BoneMarrow_HSC,ptprc,Inflammasomes,1.1083
+BoneMarrow_HSC,ptprc,NLR Signaling Pathways,-1.1545
+BoneMarrow_HSC,ptprc,Toll-like Receptor Cascades,-4.0203
+BoneMarrow_HSC,ptprc,Defensins,1.2869
+BoneMarrow_HSC,comp,IFN-gamma Response,9.6163
+BoneMarrow_HSC,comp,IFN-alpha Response,7.4416
+BoneMarrow_HSC,comp,Inflammatory Response,7.1911
+BoneMarrow_HSC,comp,IL-6/JAK/STAT3 Signaling,5.2617
+BoneMarrow_HSC,comp,Complement,2.6910
+BoneMarrow_HSC,comp,Defense Resp. to Bacterium,4.1807
+BoneMarrow_HSC,comp,Antimicrobial Humoral Resp.,3.8799
+BoneMarrow_HSC,comp,Antimicrobial Peptides,1.9096
+BoneMarrow_HSC,comp,Innate Immune System,-1.6213
+BoneMarrow_HSC,comp,Neutrophil Degranulation,-2.2022
+BoneMarrow_HSC,comp,Inflammasomes,1.7442
+BoneMarrow_HSC,comp,NLR Signaling Pathways,0.0983
+BoneMarrow_HSC,comp,Toll-like Receptor Cascades,-2.1223
+BoneMarrow_HSC,comp,Defensins,1.2744
+Brain,unadj,IFN-gamma Response,10.2302
+Brain,unadj,IFN-alpha Response,7.6216
+Brain,unadj,Inflammatory Response,6.6261
+Brain,unadj,IL-6/JAK/STAT3 Signaling,4.5484
+Brain,unadj,Complement,3.0734
+Brain,unadj,Defense Resp. to Bacterium,2.0909
+Brain,unadj,Antimicrobial Humoral Resp.,2.1103
+Brain,unadj,Antimicrobial Peptides,0.9003
+Brain,unadj,Innate Immune System,0.2392
+Brain,unadj,Neutrophil Degranulation,0.1026
+Brain,unadj,Inflammasomes,1.8976
+Brain,unadj,NLR Signaling Pathways,1.4961
+Brain,unadj,Toll-like Receptor Cascades,-0.5228
+Brain,unadj,Defensins,0.4965
+Brain,ptprc,IFN-gamma Response,2.8784
+Brain,ptprc,IFN-alpha Response,2.4479
+Brain,ptprc,Inflammatory Response,0.9974
+Brain,ptprc,IL-6/JAK/STAT3 Signaling,0.0592
+Brain,ptprc,Complement,-1.4778
+Brain,ptprc,Defense Resp. to Bacterium,0.4473
+Brain,ptprc,Antimicrobial Humoral Resp.,2.8309
+Brain,ptprc,Antimicrobial Peptides,0.2743
+Brain,ptprc,Innate Immune System,-9.5070
+Brain,ptprc,Neutrophil Degranulation,-8.6199
+Brain,ptprc,Inflammasomes,0.3471
+Brain,ptprc,NLR Signaling Pathways,-1.3053
+Brain,ptprc,Toll-like Receptor Cascades,-5.2394
+Brain,ptprc,Defensins,0.1353
+Brain,comp,IFN-gamma Response,7.5621
+Brain,comp,IFN-alpha Response,5.5635
+Brain,comp,Inflammatory Response,4.3610
+Brain,comp,IL-6/JAK/STAT3 Signaling,2.5089
+Brain,comp,Complement,1.5840
+Brain,comp,Defense Resp. to Bacterium,0.4865
+Brain,comp,Antimicrobial Humoral Resp.,1.1662
+Brain,comp,Antimicrobial Peptides,-0.3193
+Brain,comp,Innate Immune System,-3.8088
+Brain,comp,Neutrophil Degranulation,-3.8657
+Brain,comp,Inflammasomes,1.3054
+Brain,comp,NLR Signaling Pathways,0.6627
+Brain,comp,Toll-like Receptor Cascades,-2.3281
+Brain,comp,Defensins,0.2900
+Endothelial,unadj,IFN-gamma Response,13.6553
+Endothelial,unadj,IFN-alpha Response,10.0029
+Endothelial,unadj,Inflammatory Response,10.1268
+Endothelial,unadj,IL-6/JAK/STAT3 Signaling,7.7935
+Endothelial,unadj,Complement,5.3427
+Endothelial,unadj,Defense Resp. to Bacterium,5.7715
+Endothelial,unadj,Antimicrobial Humoral Resp.,4.0262
+Endothelial,unadj,Antimicrobial Peptides,1.9173
+Endothelial,unadj,Innate Immune System,2.9720
+Endothelial,unadj,Neutrophil Degranulation,3.0603
+Endothelial,unadj,Inflammasomes,2.3934
+Endothelial,unadj,NLR Signaling Pathways,1.2579
+Endothelial,unadj,Toll-like Receptor Cascades,0.8377
+Endothelial,unadj,Defensins,0.1068
+Endothelial,ptprc,IFN-gamma Response,6.1306
+Endothelial,ptprc,IFN-alpha Response,5.1976
+Endothelial,ptprc,Inflammatory Response,4.4064
+Endothelial,ptprc,IL-6/JAK/STAT3 Signaling,3.6566
+Endothelial,ptprc,Complement,0.1054
+Endothelial,ptprc,Defense Resp. to Bacterium,4.1331
+Endothelial,ptprc,Antimicrobial Humoral Resp.,4.7689
+Endothelial,ptprc,Antimicrobial Peptides,2.2094
+Endothelial,ptprc,Innate Immune System,-6.6466
+Endothelial,ptprc,Neutrophil Degranulation,-6.0611
+Endothelial,ptprc,Inflammasomes,1.0621
+Endothelial,ptprc,NLR Signaling Pathways,-1.3163
+Endothelial,ptprc,Toll-like Receptor Cascades,-4.4516
+Endothelial,ptprc,Defensins,0.9379
+Endothelial,comp,IFN-gamma Response,9.9264
+Endothelial,comp,IFN-alpha Response,7.6448
+Endothelial,comp,Inflammatory Response,7.1613
+Endothelial,comp,IL-6/JAK/STAT3 Signaling,5.3360
+Endothelial,comp,Complement,2.6234
+Endothelial,comp,Defense Resp. to Bacterium,3.8434
+Endothelial,comp,Antimicrobial Humoral Resp.,3.4449
+Endothelial,comp,Antimicrobial Peptides,1.3955
+Endothelial,comp,Innate Immune System,-2.1264
+Endothelial,comp,Neutrophil Degranulation,-2.4918
+Endothelial,comp,Inflammasomes,1.7385
+Endothelial,comp,NLR Signaling Pathways,0.1530
+Endothelial,comp,Toll-like Receptor Cascades,-2.1524
+Endothelial,comp,Defensins,0.7215
+Heart_LV,unadj,IFN-gamma Response,14.7941
+Heart_LV,unadj,IFN-alpha Response,11.2349
+Heart_LV,unadj,Inflammatory Response,10.7909
+Heart_LV,unadj,IL-6/JAK/STAT3 Signaling,8.1757
+Heart_LV,unadj,Complement,6.0226
+Heart_LV,unadj,Defense Resp. to Bacterium,5.9538
+Heart_LV,unadj,Antimicrobial Humoral Resp.,4.0465
+Heart_LV,unadj,Antimicrobial Peptides,1.8714
+Heart_LV,unadj,Innate Immune System,4.7618
+Heart_LV,unadj,Neutrophil Degranulation,4.8551
+Heart_LV,unadj,Inflammasomes,2.6130
+Heart_LV,unadj,NLR Signaling Pathways,1.8114
+Heart_LV,unadj,Toll-like Receptor Cascades,1.6437
+Heart_LV,unadj,Defensins,0.1731
+Heart_LV,ptprc,IFN-gamma Response,7.1873
+Heart_LV,ptprc,IFN-alpha Response,6.3098
+Heart_LV,ptprc,Inflammatory Response,4.5588
+Heart_LV,ptprc,IL-6/JAK/STAT3 Signaling,3.5449
+Heart_LV,ptprc,Complement,0.4749
+Heart_LV,ptprc,Defense Resp. to Bacterium,4.2500
+Heart_LV,ptprc,Antimicrobial Humoral Resp.,4.6468
+Heart_LV,ptprc,Antimicrobial Peptides,2.1683
+Heart_LV,ptprc,Innate Immune System,-5.7792
+Heart_LV,ptprc,Neutrophil Degranulation,-5.1716
+Heart_LV,ptprc,Inflammasomes,1.0778
+Heart_LV,ptprc,NLR Signaling Pathways,-1.0653
+Heart_LV,ptprc,Toll-like Receptor Cascades,-4.0687
+Heart_LV,ptprc,Defensins,0.9390
+Heart_LV,comp,IFN-gamma Response,10.9588
+Heart_LV,comp,IFN-alpha Response,8.7216
+Heart_LV,comp,Inflammatory Response,7.4308
+Heart_LV,comp,IL-6/JAK/STAT3 Signaling,5.3597
+Heart_LV,comp,Complement,2.9951
+Heart_LV,comp,Defense Resp. to Bacterium,3.8461
+Heart_LV,comp,Antimicrobial Humoral Resp.,3.1778
+Heart_LV,comp,Antimicrobial Peptides,1.2265
+Heart_LV,comp,Innate Immune System,-1.2534
+Heart_LV,comp,Neutrophil Degranulation,-1.5878
+Heart_LV,comp,Inflammasomes,1.6857
+Heart_LV,comp,NLR Signaling Pathways,0.4782
+Heart_LV,comp,Toll-like Receptor Cascades,-1.7257
+Heart_LV,comp,Defensins,0.6599
+Kidney,unadj,IFN-gamma Response,14.0673
+Kidney,unadj,IFN-alpha Response,10.4901
+Kidney,unadj,Inflammatory Response,10.2958
+Kidney,unadj,IL-6/JAK/STAT3 Signaling,8.0546
+Kidney,unadj,Complement,5.2658
+Kidney,unadj,Defense Resp. to Bacterium,5.9744
+Kidney,unadj,Antimicrobial Humoral Resp.,4.2909
+Kidney,unadj,Antimicrobial Peptides,2.0612
+Kidney,unadj,Innate Immune System,3.4455
+Kidney,unadj,Neutrophil Degranulation,3.5768
+Kidney,unadj,Inflammasomes,2.5240
+Kidney,unadj,NLR Signaling Pathways,1.3750
+Kidney,unadj,Toll-like Receptor Cascades,0.9305
+Kidney,unadj,Defensins,0.3039
+Kidney,ptprc,IFN-gamma Response,6.3718
+Kidney,ptprc,IFN-alpha Response,5.4009
+Kidney,ptprc,Inflammatory Response,4.2933
+Kidney,ptprc,IL-6/JAK/STAT3 Signaling,3.7208
+Kidney,ptprc,Complement,-0.0028
+Kidney,ptprc,Defense Resp. to Bacterium,4.1503
+Kidney,ptprc,Antimicrobial Humoral Resp.,4.5968
+Kidney,ptprc,Antimicrobial Peptides,2.1139
+Kidney,ptprc,Innate Immune System,-6.4054
+Kidney,ptprc,Neutrophil Degranulation,-5.8852
+Kidney,ptprc,Inflammasomes,1.1414
+Kidney,ptprc,NLR Signaling Pathways,-1.2413
+Kidney,ptprc,Toll-like Receptor Cascades,-4.3730
+Kidney,ptprc,Defensins,0.9694
+Kidney,comp,IFN-gamma Response,10.2129
+Kidney,comp,IFN-alpha Response,7.8706
+Kidney,comp,Inflammatory Response,7.1540
+Kidney,comp,IL-6/JAK/STAT3 Signaling,5.4499
+Kidney,comp,Complement,2.5593
+Kidney,comp,Defense Resp. to Bacterium,3.9412
+Kidney,comp,Antimicrobial Humoral Resp.,3.3486
+Kidney,comp,Antimicrobial Peptides,1.3401
+Kidney,comp,Innate Immune System,-1.7637
+Kidney,comp,Neutrophil Degranulation,-2.1686
+Kidney,comp,Inflammasomes,1.8013
+Kidney,comp,NLR Signaling Pathways,0.2443
+Kidney,comp,Toll-like Receptor Cascades,-2.0124
+Kidney,comp,Defensins,0.7351
+Liver,unadj,IFN-gamma Response,14.1863
+Liver,unadj,IFN-alpha Response,10.6174
+Liver,unadj,Inflammatory Response,10.3168
+Liver,unadj,IL-6/JAK/STAT3 Signaling,8.1303
+Liver,unadj,Complement,5.7472
+Liver,unadj,Defense Resp. to Bacterium,6.4028
+Liver,unadj,Antimicrobial Humoral Resp.,4.3743
+Liver,unadj,Antimicrobial Peptides,2.4436
+Liver,unadj,Innate Immune System,4.6877
+Liver,unadj,Neutrophil Degranulation,4.6920
+Liver,unadj,Inflammasomes,2.6892
+Liver,unadj,NLR Signaling Pathways,1.7856
+Liver,unadj,Toll-like Receptor Cascades,1.2743
+Liver,unadj,Defensins,1.0757
+Liver,ptprc,IFN-gamma Response,7.9141
+Liver,ptprc,IFN-alpha Response,6.4892
+Liver,ptprc,Inflammatory Response,5.5924
+Liver,ptprc,IL-6/JAK/STAT3 Signaling,4.6203
+Liver,ptprc,Complement,1.6105
+Liver,ptprc,Defense Resp. to Bacterium,5.3353
+Liver,ptprc,Antimicrobial Humoral Resp.,5.2924
+Liver,ptprc,Antimicrobial Peptides,2.1877
+Liver,ptprc,Innate Immune System,-3.3888
+Liver,ptprc,Neutrophil Degranulation,-2.9369
+Liver,ptprc,Inflammasomes,1.3923
+Liver,ptprc,NLR Signaling Pathways,-0.4635
+Liver,ptprc,Toll-like Receptor Cascades,-2.9516
+Liver,ptprc,Defensins,1.1009
+Liver,comp,IFN-gamma Response,10.4132
+Liver,comp,IFN-alpha Response,8.0765
+Liver,comp,Inflammatory Response,7.2733
+Liver,comp,IL-6/JAK/STAT3 Signaling,5.4997
+Liver,comp,Complement,3.2299
+Liver,comp,Defense Resp. to Bacterium,4.5349
+Liver,comp,Antimicrobial Humoral Resp.,3.6678
+Liver,comp,Antimicrobial Peptides,1.4637
+Liver,comp,Innate Immune System,-0.5291
+Liver,comp,Neutrophil Degranulation,-0.8582
+Liver,comp,Inflammasomes,1.8002
+Liver,comp,NLR Signaling Pathways,0.5406
+Liver,comp,Toll-like Receptor Cascades,-1.5987
+Liver,comp,Defensins,1.2422
+Lung,unadj,IFN-gamma Response,14.3505
+Lung,unadj,IFN-alpha Response,10.6294
+Lung,unadj,Inflammatory Response,11.2008
+Lung,unadj,IL-6/JAK/STAT3 Signaling,8.5991
+Lung,unadj,Complement,5.5947
+Lung,unadj,Defense Resp. to Bacterium,6.4322
+Lung,unadj,Antimicrobial Humoral Resp.,4.7737
+Lung,unadj,Antimicrobial Peptides,2.2278
+Lung,unadj,Innate Immune System,4.2681
+Lung,unadj,Neutrophil Degranulation,4.2420
+Lung,unadj,Inflammasomes,2.6158
+Lung,unadj,NLR Signaling Pathways,1.5694
+Lung,unadj,Toll-like Receptor Cascades,1.2348
+Lung,unadj,Defensins,0.1998
+Lung,ptprc,IFN-gamma Response,6.6869
+Lung,ptprc,IFN-alpha Response,5.4817
+Lung,ptprc,Inflammatory Response,5.7939
+Lung,ptprc,IL-6/JAK/STAT3 Signaling,4.5059
+Lung,ptprc,Complement,0.4318
+Lung,ptprc,Defense Resp. to Bacterium,4.7817
+Lung,ptprc,Antimicrobial Humoral Resp.,5.3902
+Lung,ptprc,Antimicrobial Peptides,2.5635
+Lung,ptprc,Innate Immune System,-5.6232
+Lung,ptprc,Neutrophil Degranulation,-5.2524
+Lung,ptprc,Inflammasomes,1.1450
+Lung,ptprc,NLR Signaling Pathways,-1.0494
+Lung,ptprc,Toll-like Receptor Cascades,-4.0807
+Lung,ptprc,Defensins,1.0543
+Lung,comp,IFN-gamma Response,10.4349
+Lung,comp,IFN-alpha Response,7.9861
+Lung,comp,Inflammatory Response,8.5289
+Lung,comp,IL-6/JAK/STAT3 Signaling,6.2342
+Lung,comp,Complement,3.0918
+Lung,comp,Defense Resp. to Bacterium,4.5117
+Lung,comp,Antimicrobial Humoral Resp.,4.0084
+Lung,comp,Antimicrobial Peptides,1.8004
+Lung,comp,Innate Immune System,-0.8552
+Lung,comp,Neutrophil Degranulation,-1.4077
+Lung,comp,Inflammasomes,1.8210
+Lung,comp,NLR Signaling Pathways,0.3266
+Lung,comp,Toll-like Receptor Cascades,-1.7043
+Lung,comp,Defensins,0.9420
+Muscle,unadj,IFN-gamma Response,13.6953
+Muscle,unadj,IFN-alpha Response,10.0112
+Muscle,unadj,Inflammatory Response,10.3679
+Muscle,unadj,IL-6/JAK/STAT3 Signaling,8.0653
+Muscle,unadj,Complement,5.4348
+Muscle,unadj,Defense Resp. to Bacterium,5.8854
+Muscle,unadj,Antimicrobial Humoral Resp.,4.5916
+Muscle,unadj,Antimicrobial Peptides,2.4472
+Muscle,unadj,Innate Immune System,3.6329
+Muscle,unadj,Neutrophil Degranulation,3.4795
+Muscle,unadj,Inflammasomes,2.7365
+Muscle,unadj,NLR Signaling Pathways,1.7252
+Muscle,unadj,Toll-like Receptor Cascades,1.6270
+Muscle,unadj,Defensins,0.8328
+Muscle,ptprc,IFN-gamma Response,6.1031
+Muscle,ptprc,IFN-alpha Response,5.0376
+Muscle,ptprc,Inflammatory Response,4.7259
+Muscle,ptprc,IL-6/JAK/STAT3 Signaling,3.8845
+Muscle,ptprc,Complement,0.3963
+Muscle,ptprc,Defense Resp. to Bacterium,4.6104
+Muscle,ptprc,Antimicrobial Humoral Resp.,5.4662
+Muscle,ptprc,Antimicrobial Peptides,2.7630
+Muscle,ptprc,Innate Immune System,-5.4503
+Muscle,ptprc,Neutrophil Degranulation,-5.2067
+Muscle,ptprc,Inflammasomes,1.2328
+Muscle,ptprc,NLR Signaling Pathways,-0.9311
+Muscle,ptprc,Toll-like Receptor Cascades,-3.5105
+Muscle,ptprc,Defensins,1.4441
+Muscle,comp,IFN-gamma Response,9.2220
+Muscle,comp,IFN-alpha Response,7.0670
+Muscle,comp,Inflammatory Response,6.7850
+Muscle,comp,IL-6/JAK/STAT3 Signaling,5.0308
+Muscle,comp,Complement,2.5256
+Muscle,comp,Defense Resp. to Bacterium,3.7455
+Muscle,comp,Antimicrobial Humoral Resp.,3.8134
+Muscle,comp,Antimicrobial Peptides,1.7573
+Muscle,comp,Innate Immune System,-2.0859
+Muscle,comp,Neutrophil Degranulation,-2.6977
+Muscle,comp,Inflammasomes,1.8591
+Muscle,comp,NLR Signaling Pathways,0.3965
+Muscle,comp,Toll-like Receptor Cascades,-1.6739
+Muscle,comp,Defensins,1.2406
+Skin,unadj,IFN-gamma Response,12.7838
+Skin,unadj,IFN-alpha Response,9.5745
+Skin,unadj,Inflammatory Response,9.9582
+Skin,unadj,IL-6/JAK/STAT3 Signaling,7.6539
+Skin,unadj,Complement,5.6644
+Skin,unadj,Defense Resp. to Bacterium,7.7182
+Skin,unadj,Antimicrobial Humoral Resp.,6.1255
+Skin,unadj,Antimicrobial Peptides,3.2668
+Skin,unadj,Innate Immune System,4.4800
+Skin,unadj,Neutrophil Degranulation,4.7220
+Skin,unadj,Inflammasomes,2.6922
+Skin,unadj,NLR Signaling Pathways,1.2551
+Skin,unadj,Toll-like Receptor Cascades,0.9204
+Skin,unadj,Defensins,2.0113
+Skin,ptprc,IFN-gamma Response,5.8136
+Skin,ptprc,IFN-alpha Response,4.9792
+Skin,ptprc,Inflammatory Response,4.5353
+Skin,ptprc,IL-6/JAK/STAT3 Signaling,3.7916
+Skin,ptprc,Complement,1.2703
+Skin,ptprc,Defense Resp. to Bacterium,4.9871
+Skin,ptprc,Antimicrobial Humoral Resp.,5.5559
+Skin,ptprc,Antimicrobial Peptides,2.1301
+Skin,ptprc,Innate Immune System,-4.1848
+Skin,ptprc,Neutrophil Degranulation,-3.0277
+Skin,ptprc,Inflammasomes,1.2910
+Skin,ptprc,NLR Signaling Pathways,-1.1780
+Skin,ptprc,Toll-like Receptor Cascades,-3.3622
+Skin,ptprc,Defensins,1.4254
+Skin,comp,IFN-gamma Response,8.4973
+Skin,comp,IFN-alpha Response,6.6777
+Skin,comp,Inflammatory Response,6.5047
+Skin,comp,IL-6/JAK/STAT3 Signaling,4.9719
+Skin,comp,Complement,3.1322
+Skin,comp,Defense Resp. to Bacterium,5.3642
+Skin,comp,Antimicrobial Humoral Resp.,4.7531
+Skin,comp,Antimicrobial Peptides,1.8296
+Skin,comp,Innate Immune System,-1.0099
+Skin,comp,Neutrophil Degranulation,-0.7794
+Skin,comp,Inflammasomes,1.8677
+Skin,comp,NLR Signaling Pathways,0.0060
+Skin,comp,Toll-like Receptor Cascades,-1.9992
+Skin,comp,Defensins,1.6746

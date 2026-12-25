@@ -1,0 +1,15 @@
+category,metric,value,detail
+Annotation_QC,GEO_vs_GTEx_signflip_genes_total,203.0,Published cross-platform opposite-sign significant genes
+Annotation_QC,Signflip_missing_all_12_microarrays,157.0,77.3% absent from all 12 GEO microarrays
+Annotation_QC,Signflip_clone_named_RP11_AC0_etc,108.0,53.2% unmapped clone-style locus names
+Annotation_QC,Signflip_protein_coding,45.0,22.2% NCBI protein-coding
+Annotation_QC,Signflip_nominal_both_GEO_and_GTEx,2.0,GTEx-only nominal: 201
+Annotation_QC,Multiplatform_protein_coding_universe,15889.0,"Genes in solid28, NCBI protein-coding, and GEO microarrays"
+Tyshkovskiy_2026,Gene_Spearman_rho_unadjusted,0.2397,n=8172 overlapping genes (p=4.16e-107)
+Tyshkovskiy_2026,Gene_Spearman_rho_PTPRC_adjusted,0.2293,n=8172 overlapping genes (p=6.69e-98)
+Tyshkovskiy_2026,Gene_Spearman_rho_Composite_adjusted,0.225,n=8172 overlapping genes (p=2.63e-94)
+Tyshkovskiy_2026,Tysh_sig_up_genes_replicated_unadj_vs_ptprc_vs_comp,293.0,"Of 3252 Tyshkovskiy up genes: unadj=293, PTPRC-adj=158, Comp-adj=245"
+Allen_Gong_2025,Gene_Spearman_rho_PBMC_scRNA_unadjusted,-0.0296,n=10839 overlapping genes (p=2.08e-03)
+Allen_Gong_2025,Gene_Spearman_rho_PBMC_scRNA_PTPRC_adjusted,-0.0042,n=10839 overlapping genes (p=6.64e-01)
+Allen_Gong_2025,Gene_Spearman_rho_PBMC_scRNA_Composite_adjusted,-0.0309,n=10839 overlapping genes (p=1.28e-03)
+HCATA_2025,Host_defense_terms_in_HCATA_tissue_and_celltype,36.0,"Tissue-level rows=36 (mean NES=-0.43), Cell-type rows=30 (mean NES=-0.36)"
