@@ -162,7 +162,7 @@ def make_fig2(results_root: Path, fig_dir: Path) -> Path:
     t2 = pd.read_csv(results_root / "table2_cohort_tissue_strata.csv")
     t1 = pd.read_csv(results_root / "table1_pathway_attenuation.csv")
 
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.4, 5.4), gridspec_kw={"width_ratios": [1.22, 1.0]})
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.8, 5.4), gridspec_kw={"width_ratios": [1.32, 1.0]})
 
     show_paths = [
         "IFN-gamma Response",
@@ -180,8 +180,8 @@ def make_fig2(results_root: Path, fig_dir: Path) -> Path:
         ("matched_solid_GEO", "ptprc_z", "GEO\n+PTPRC"),
         ("matched_solid_GTEx", "ptprc_z", "GTEx\n+PTPRC"),
         ("geo_microarray12", "ptprc_z", "Array\n+PTPRC"),
-        ("geo_rnaseq5", "ptprc_z", "GEO-Seq\n+PTPRC"),
-        ("gtex14", "ptprc_z", "GTEx-All\n+PTPRC"),
+        ("geo_rnaseq5", "ptprc_z", "RNA-seq\n+PTPRC"),
+        ("gtex14", "ptprc_z", "GTEx-14\n+PTPRC"),
     ]
     mat = np.zeros((len(show_paths), len(strata_cols)))
     for r_i, p in enumerate(show_paths):
@@ -191,7 +191,7 @@ def make_fig2(results_root: Path, fig_dir: Path) -> Path:
 
     im = ax1.imshow(mat, cmap="RdBu_r", vmin=-8, vmax=12, aspect="auto")
     ax1.set_xticks(range(len(strata_cols)))
-    ax1.set_xticklabels([x[2] for x in strata_cols], fontsize=8.0)
+    ax1.set_xticklabels([x[2] for x in strata_cols], fontsize=7.4)
     ax1.set_yticks(range(len(show_paths)))
     ax1.set_yticklabels(show_paths, fontsize=8.4)
     ax1.axvline(1.5, color="#111111", lw=1.8)

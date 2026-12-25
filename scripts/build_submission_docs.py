@@ -552,6 +552,8 @@ def build_preprint_pdf():
 
     tex_parts = [
         r"\documentclass[10pt,a4paper]{article}",
+        r"\input{glyphtounicode}",
+        r"\pdfgentounicode=1",
         r"\usepackage[margin=2.0cm,top=2.2cm,bottom=2.2cm]{geometry}",
         r"\usepackage[T1]{fontenc}",
         r"\usepackage[utf8]{inputenc}",
@@ -583,7 +585,7 @@ def build_preprint_pdf():
         f"{{\\Large\\bfseries\\color{{navy}} {title}}}\\par\\vspace{{6pt}}",
         r"{\normalsize\bfseries Jacob J. Rasmussen}\par",
         r"{\small Independent Researcher, Wisconsin, USA \quad $|$ \quad ORCID: 0009-0009-7084-6523 \quad $|$ \quad \texttt{rj553483@gmail.com}}\par",
-        r"{\small\itshape Target Venue: Biology Letters (Royal Society) \quad $|$ \quad Preprint Companion (v1.0.2), 25 December 2026}\par",
+        r"{\small\itshape Target Venue: Biology Letters (Royal Society) \quad $|$ \quad Preprint Companion (v1.0.3), 25 December 2026}\par",
         r"\vspace{4pt}\hrule\vspace{8pt}",
     ]
 

@@ -28,9 +28,9 @@ ESM_README = """Electronic Supplementary Material
 Sample-level leukocyte adjustment separates parenchymal-intrinsic from infiltration-driven host-defence ageing across human solid organs
 Jacob J. Rasmussen, Independent Researcher, Wisconsin, USA (ORCID: 0009-0009-7084-6523)
 
-Repository: https://github.com/rj553483-sys/host-defense-aging-infiltration-audit (release v1.0.2)
+Repository: https://github.com/rj553483-sys/host-defense-aging-infiltration-audit (release v1.0.3)
 Zenodo concept DOI (all versions): https://doi.org/10.5281/zenodo.25632262
-Zenodo version 1.0.2 DOI: https://doi.org/10.5281/zenodo.25635104
+Zenodo version 1.0.3 DOI: https://doi.org/10.5281/zenodo.25635432
 Licence: CC BY 4.0 (tables and figures); MIT (code, in the repository)
 
 Contents
@@ -131,16 +131,16 @@ def main() -> None:
 
 ## Manuscript facts
 
-- Word count: **3,338 / 3,500** (abstract 198 + body 2,821 + table legends 138 + figure legends 181)
+- Word count: **3,360 / 3,500** (abstract 198 + body 2,843 + table legends 138 + figure legends 181)
 - Abstract: **198 / 200** words
 - Displays: 3 figures, 3 tables; 17 Vancouver references; British English
 - Keywords (6): human ageing, inflammaging, leukocyte infiltration, host defence, bulk transcriptomics, cross-platform audit
 
 ## Data links
 
-- GitHub: https://github.com/rj553483-sys/host-defense-aging-infiltration-audit (release v1.0.2)
+- GitHub: https://github.com/rj553483-sys/host-defense-aging-infiltration-audit (release v1.0.3)
 - Zenodo concept DOI (all versions): https://doi.org/10.5281/zenodo.25632262
-- Zenodo version 1.0.2 DOI: https://doi.org/10.5281/zenodo.25635104
+- Zenodo version 1.0.3 DOI: https://doi.org/10.5281/zenodo.25635432
 
 ## Bundle contents (SHA-256 prefix)
 

@@ -10,9 +10,9 @@ Sample-level OLS adjustment for pan-leukocyte abundance (`PTPRC`/CD45) and a 4-m
 3. **Complete collapse & sign inversion of myeloid/TLR bulk signatures:** Innate Immune System (`+4.14 -> -4.53`, 209% attenuation), Neutrophil Degranulation (`+3.93 -> -4.20`, 207%), and Toll-like Receptor Cascades (`+1.24 -> -3.32`, `q = 0.0031`) invert to significantly *negative* aging once leukocyte abundance is held constant—resolving the apparent living-GEO vs. postmortem-GTEx disagreement (`matched GEO -4.46`, `matched GTEx -3.31`).
 
 ## Archival Record
-- **GitHub repository:** https://github.com/rj553483-sys/host-defense-aging-infiltration-audit (release `v1.0.2`)
+- **GitHub repository:** https://github.com/rj553483-sys/host-defense-aging-infiltration-audit (release `v1.0.3`)
 - **Zenodo Concept DOI (all versions):** [https://doi.org/10.5281/zenodo.25632262](https://doi.org/10.5281/zenodo.25632262)
-- **Zenodo Version DOI (v1.0.2):** [https://doi.org/10.5281/zenodo.25635104](https://doi.org/10.5281/zenodo.25635104)
+- **Zenodo Version DOI (v1.0.3):** [https://doi.org/10.5281/zenodo.25635432](https://doi.org/10.5281/zenodo.25635432)
 - **Zenodo Version DOI (v1.0.0):** [https://doi.org/10.5281/zenodo.25632263](https://doi.org/10.5281/zenodo.25632263)
 
 ## Licensing
@@ -26,7 +26,7 @@ Sample-level OLS adjustment for pan-leukocyte abundance (`PTPRC`/CD45) and a 4-m
 - `submission_bundle/` — complete Royal Society *Biology Letters* ScholarOne upload set, including `Electronic_Supplementary_Material.zip` and `SUBMISSION_CHECKLIST.md`
 - `src/`, `scripts/`, `tests/` — analysis pipeline, document builders, manifest validator, manuscript-to-CSV number verifier, and unit tests
 
-## v1.0.2 Changes
+## v1.0.3 Changes
 - Cover letter tightened to a single A4 page.
 - Figure 1: family headers moved into the gap above each shaded band (the Family C header previously overlapped the Innate Immune System markers).
 - Figure 2: pathway labels added to panel (b).

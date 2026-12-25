@@ -18,7 +18,7 @@ Recent multi-organ bulk transcriptomic atlases have reinforced interferon, compl
 
 In addition, an annotation quality-control audit shows that 99.0% (201/203) of previously flagged GEO-versus-GTEx sign-flipping genes are GTEx-only nominal hits dominated by microarray-absent clone loci.
 
-The manuscript adheres to *Biology Letters* limits (under 3,500 words, 3 figures, 3 tables, British English, Vancouver references) and fits the journal's welcome for rigorous replication and methodological audit studies. The work is original, has not been published or submitted elsewhere, and I am its sole author, with no competing financial or non-financial interests. All analysis code, derived tables, and SHA-256 verification manifests are openly archived on GitHub at https://github.com/rj553483-sys/host-defense-aging-infiltration-audit (release v1.0.2) and on Zenodo under the concept DOI https://doi.org/10.5281/zenodo.25632262 (version 1.0.2 DOI: https://doi.org/10.5281/zenodo.25635104).
+The manuscript adheres to *Biology Letters* limits (under 3,500 words, 3 figures, 3 tables, British English, Vancouver references) and fits the journal's welcome for rigorous replication and methodological audit studies. The work is original, has not been published or submitted elsewhere, and I am its sole author, with no competing financial or non-financial interests. All analysis code, derived tables, and SHA-256 verification manifests are openly archived on GitHub at https://github.com/rj553483-sys/host-defense-aging-infiltration-audit (release v1.0.3) and on Zenodo under the concept DOI https://doi.org/10.5281/zenodo.25632262 (version 1.0.3 DOI: https://doi.org/10.5281/zenodo.25635432).
 
 Thank you for your time and consideration.
 
