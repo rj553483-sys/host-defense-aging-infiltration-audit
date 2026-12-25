@@ -28,6 +28,8 @@ plt.rcParams.update(
         "axes.spines.right": False,
         "figure.dpi": 300,
         "savefig.dpi": 300,
+        "pdf.fonttype": 42,
+        "ps.fonttype": 42,
     }
 )
 
@@ -74,14 +76,16 @@ def make_fig1(results_root: Path, fig_dir: Path) -> Path:
     for fam, (flab, fcol) in fam_labels.items():
         ys = [y_pos[i] for i in range(len(t1)) if t1.loc[i, "family"] == fam]
         ax.axhspan(min(ys) - 0.42, max(ys) + 0.72, color=fcol, alpha=0.60, zorder=0)
+        # Place each family header in the gap ABOVE its shaded band so it never
+        # collides with the leftmost markers of the family's first row (Family C).
         ax.text(
             -6.2,
-            max(ys) + 0.62,
+            max(ys) + 0.76,
             flab,
             fontsize=8.2,
             fontweight="bold",
             color="#222222",
-            va="top",
+            va="bottom",
             ha="left",
         )
 
@@ -123,7 +127,7 @@ def make_fig1(results_root: Path, fig_dir: Path) -> Path:
     ax.set_yticks(y_pos)
     ax.set_yticklabels(t1["pathway"].tolist())
     ax.set_xlim(-6.5, 19.8)
-    ax.set_ylim(-0.65, y_pos.max() + 1.05)
+    ax.set_ylim(-0.65, y_pos.max() + 1.25)
     ax.set_xlabel("Pathway Aging Rank-Enrichment z-score (28 Non-Blood Human Solid-Organ Cohorts, n = 5,927)")
     ax.set_title("Sample-Level Leukocyte Adjustment Separates Parenchymal-Intrinsic vs. Infiltration-Driven Aging", pad=12)
     ax.text(15.0, y_pos.max() + 0.85, "PTPRC shift", fontsize=8.2, fontweight="bold", color="#222222", ha="left")
@@ -147,6 +151,8 @@ def make_fig1(results_root: Path, fig_dir: Path) -> Path:
     fig.tight_layout()
     out = fig_dir / "fig1_infiltration_attenuation.png"
     fig.savefig(out, bbox_inches="tight")
+    # Vector PDF companion (embedded TrueType fonts) for journal upload
+    fig.savefig(out.with_suffix(".pdf"), bbox_inches="tight")
     plt.close(fig)
     return out
 
@@ -221,7 +227,10 @@ def make_fig2(results_root: Path, fig_dir: Path) -> Path:
         ax2.text(9.0, yi, f"+{u_cnt} / -{d_cnt}", va="center", ha="left", fontsize=8.0, color="#222222")
 
     ax2.set_yticks(y)
-    ax2.set_yticklabels([""] * len(show_paths))
+    # Repeat pathway labels on panel (b) so rows stay identifiable without tracing
+    # across the panel (a) colour bar.
+    ax2.set_yticklabels(show_paths, fontsize=8.0)
+    ax2.tick_params(axis="y", length=0, pad=3)
     ax2.set_xlim(-10.5, 14.5)
     ax2.set_ylim(-0.6, len(show_paths) + 0.15)
     ax2.set_xlabel("PTPRC-Adjusted Rank-z (Point = All 28; Bar = LOTO Range)")
@@ -231,6 +240,8 @@ def make_fig2(results_root: Path, fig_dir: Path) -> Path:
     fig.tight_layout(w_pad=1.8)
     out = fig_dir / "fig2_tissue_and_consortium_stability.png"
     fig.savefig(out, bbox_inches="tight")
+    # Vector PDF companion (embedded TrueType fonts) for journal upload
+    fig.savefig(out.with_suffix(".pdf"), bbox_inches="tight")
     plt.close(fig)
     return out
 
@@ -314,6 +325,8 @@ def make_fig3(results_root: Path, fig_dir: Path) -> Path:
     fig.tight_layout(w_pad=1.8)
     out = fig_dir / "fig3_qc_and_2026_benchmark.png"
     fig.savefig(out, bbox_inches="tight")
+    # Vector PDF companion (embedded TrueType fonts) for journal upload
+    fig.savefig(out.with_suffix(".pdf"), bbox_inches="tight")
     plt.close(fig)
     return out
 

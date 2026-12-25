@@ -48,12 +48,12 @@
       "bytes": 5443615
     },
     "figures/fig1_infiltration_attenuation.png": {
-      "sha256": "53f3a4d5900665cd295db2f2ba90a82b7b6fb3f336935bcc0f2d04391bfb5c6b",
-      "bytes": 363189
+      "sha256": "ec3d4f4455f1feed58d73d4c8a0db5aad3e39a5e9e03812d7e75a17e53b5330c",
+      "bytes": 362039
     },
     "figures/fig2_tissue_and_consortium_stability.png": {
-      "sha256": "05fbd3e520447f0e30abef6ff4cd1c69a651ea930508dd11f941e4c54f11584c",
-      "bytes": 323215
+      "sha256": "fca7a272718c53e78cbe528badbc66acebc16e9f6d4e2405e58f741268853fa7",
+      "bytes": 372366
     },
     "figures/fig3_qc_and_2026_benchmark.png": {
       "sha256": "6a5fd5ca7556ceba42a48df85df604e02ef933c786d5fa9a56b669034ebc6dcc",

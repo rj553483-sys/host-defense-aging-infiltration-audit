@@ -196,6 +196,24 @@ def add_styled_table(doc: Document, rows: list[list[str]], col_widths_in: list[f
     return table
 
 
+
+def fix_zoom_percent(path):
+    """python-docx 1.2.0 writes <w:zoom w:val="bestFit"/> without the schema-required
+    w:percent attribute; restore it so the .docx passes strict OOXML validation."""
+    import zipfile, shutil, os
+    path = str(path)
+    tmp = path + ".tmp"
+    with zipfile.ZipFile(path) as zin, zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zout:
+        for item in zin.infolist():
+            data = zin.read(item.filename)
+            if item.filename == "word/settings.xml":
+                txt = data.decode("utf-8")
+                txt = txt.replace('<w:zoom w:val="bestFit"/>', '<w:zoom w:val="bestFit" w:percent="100"/>')
+                data = txt.encode("utf-8")
+            zout.writestr(item, data)
+    shutil.move(tmp, path)
+
+
 def build_manuscript_docx():
     ms_text = (MS_DIR / "manuscript_biology_letters.md").read_text(encoding="utf-8")
     doc = Document()
@@ -263,7 +281,9 @@ def build_manuscript_docx():
             continue
         if s.startswith("## "):
             heading = s[3:].strip()
-            if heading in ("Tables", "Figure Legends"):
+            # Tables follow the Discussion directly (a forced break left a nearly
+            # blank page carrying only the closing Discussion lines).
+            if heading == "Figure Legends":
                 doc.add_page_break()
             if heading == "References":
                 in_refs = True
@@ -276,6 +296,10 @@ def build_manuscript_docx():
             continue
         if s.startswith("### "):
             sub = s[4:].strip()
+            # Keep Table 3 and its legend together on one page instead of
+            # splitting the table across a page boundary.
+            if sub.startswith("Table 3."):
+                doc.add_page_break()
             p = doc.add_paragraph()
             p.paragraph_format.space_before = Pt(9)
             p.paragraph_format.space_after = Pt(4)
@@ -341,10 +365,12 @@ def build_manuscript_docx():
 
     out_path = MS_DIR / "Rasmussen_2026_Biology_Letters_Submission.docx"
     doc.save(str(out_path))
+    fix_zoom_percent(out_path)
     print(f"Wrote {out_path}")
 
 
 def build_cover_letter_docx():
+    """Cover letter laid out to fit on exactly one A4 page with balanced margins."""
     cl_text = (MS_DIR / "Cover_Letter_Biology_Letters.md").read_text(encoding="utf-8")
     doc = Document()
     doc.core_properties.title = "Cover Letter — Biology Letters Submission"
@@ -353,29 +379,45 @@ def build_cover_letter_docx():
     section = doc.sections[0]
     section.page_width = Mm(210)
     section.page_height = Mm(297)
-    section.top_margin = Inches(1.0)
-    section.bottom_margin = Inches(1.0)
-    section.left_margin = Inches(1.0)
-    section.right_margin = Inches(1.0)
+    section.top_margin = Inches(0.8)
+    section.bottom_margin = Inches(0.7)
+    section.left_margin = Inches(0.85)
+    section.right_margin = Inches(0.85)
 
     normal = doc.styles["Normal"]
     normal.font.name = "Georgia"
     normal.font.size = Pt(10.5)
 
-    for block in cl_text.strip().split("\n\n"):
+    blocks = cl_text.strip().split("\n\n")
+    for bi, block in enumerate(blocks):
         p = doc.add_paragraph()
-        p.paragraph_format.space_before = Pt(0)
-        p.paragraph_format.space_after = Pt(7)
-        p.paragraph_format.line_spacing = 1.25
-        # Handle soft line breaks inside address / signature blocks
         sublines = [ln.rstrip() for ln in block.splitlines()]
+        is_list_item = bool(re.match(r"^\d+\.\s", sublines[0]))
+        is_address = bi == 1
+        is_signature = bi >= len(blocks) - 1
+        compact = is_address or is_signature or block.strip() in ("Dear Editor,", "Yours sincerely,")
+        p.paragraph_format.space_before = Pt(0)
+        p.paragraph_format.space_after = Pt(2 if compact else (4 if is_list_item else 6))
+        p.paragraph_format.line_spacing = 1.06 if compact else 1.12
+        if is_list_item:
+            p.paragraph_format.left_indent = Inches(0.25)
+            p.paragraph_format.first_line_indent = Inches(-0.25)
+        if block.strip() == "Dear Editor,":
+            p.paragraph_format.space_before = Pt(6)
+        if bi == 2:
+            p.paragraph_format.space_before = Pt(6)
+        if block.strip() == "Yours sincerely,":
+            p.paragraph_format.space_before = Pt(2)
+            p.paragraph_format.space_after = Pt(8)
+        # Handle soft line breaks inside address / signature blocks
         for idx_l, ln in enumerate(sublines):
             if idx_l > 0:
                 p.add_run().add_break()
-            add_formatted_runs(p, ln, font_size=10.5)
+            add_formatted_runs(p, ln, font_size=10.0)
 
     out_path = MS_DIR / "Cover_Letter_Biology_Letters.docx"
     doc.save(str(out_path))
+    fix_zoom_percent(out_path)
     print(f"Wrote {out_path}")
 
 

@@ -6,15 +6,18 @@ authors:
     given-names: "Jacob J."
     affiliation: "Independent Researcher, Wisconsin, USA"
     orcid: "https://orcid.org/0009-0009-7084-6523"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-25"
 license: "MIT"
 repository-code: "https://github.com/rj553483-sys/host-defense-aging-infiltration-audit"
-doi: "10.5281/zenodo.25632263"
+doi: "10.5281/zenodo.25632489"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25632262"
     description: "Concept DOI representing all versions"
+  - type: doi
+    value: "10.5281/zenodo.25632489"
+    description: "Version DOI for v1.0.1"
   - type: doi
     value: "10.5281/zenodo.25632263"
     description: "Version DOI for v1.0.0"
